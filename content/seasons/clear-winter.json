@@ -1,0 +1,298 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "clear-winter",
+  "family": "winter",
+  "name": "Klarer Winter",
+  "tagline": "Leuchtend, kühl und brillant.",
+  "description": "Dich machen klare, brillante Farben mit kühlem Einschlag lebendig. Du kannst Neonpink und Kobaltblau tragen, ohne dass sie dich überstrahlen. Gedämpfte, staubige Töne lassen dich dagegen müde wirken.",
+  "nature": [
+    "Eisvogel",
+    "Polarlicht",
+    "Bergsee im Winter",
+    "Rubine"
+  ],
+  "dimensions": {
+    "undertone": -1,
+    "lightness": -0.5,
+    "intensity": 2,
+    "contrast": 2
+  },
+  "primaryDimension": "intensity",
+  "neighbors": [
+    "cool-winter",
+    "deep-winter"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Klares Marine",
+        "hex": "#1F2E6E"
+      },
+      {
+        "name": "Anthrazit",
+        "hex": "#2F3035"
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Kühles Mittelgrau",
+        "hex": "#7A7E87"
+      },
+      {
+        "name": "Kobaltblau",
+        "hex": "#0047AB"
+      },
+      {
+        "name": "Kühles Hellgrau",
+        "hex": "#C4C7CC"
+      },
+      {
+        "name": "Leuchtendes Pink",
+        "hex": "#E0218A"
+      },
+      {
+        "name": "Klares Smaragd",
+        "hex": "#00A36C"
+      },
+      {
+        "name": "Kühles Zitronengelb",
+        "hex": "#F4EA3B"
+      },
+      {
+        "name": "Echtrot",
+        "hex": "#D2042D"
+      },
+      {
+        "name": "Klares Türkis",
+        "hex": "#00B3B8"
+      },
+      {
+        "name": "Klares Violett",
+        "hex": "#7B2FBF"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#D6E8F5"
+      },
+      {
+        "name": "Bitterschokolade",
+        "hex": "#3A2A2A"
+      },
+      {
+        "name": "Schwarzbraun",
+        "hex": "#2B1F21"
+      },
+      {
+        "name": "Türkisblau",
+        "hex": "#00A0C6"
+      },
+      {
+        "name": "Kühles Grasgrün",
+        "hex": "#00A651"
+      },
+      {
+        "name": "Türkisgrün",
+        "hex": "#00B39F"
+      },
+      {
+        "name": "Eisminze",
+        "hex": "#CFEDE4"
+      },
+      {
+        "name": "Kirschrot",
+        "hex": "#B3122E"
+      },
+      {
+        "name": "Klare Wassermelone",
+        "hex": "#F0466E"
+      },
+      {
+        "name": "Eisrosa",
+        "hex": "#F5D3E4"
+      },
+      {
+        "name": "Tiefes Indigo",
+        "hex": "#2D2A6E"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Anthrazit",
+        "hex": "#2F3035"
+      },
+      {
+        "name": "Klares Marine",
+        "hex": "#1F2E6E"
+      },
+      {
+        "name": "Kühles Mittelgrau",
+        "hex": "#7A7E87"
+      },
+      {
+        "name": "Kühles Hellgrau",
+        "hex": "#C4C7CC"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Leuchtendes Pink",
+        "hex": "#E0218A"
+      },
+      {
+        "name": "Kobaltblau",
+        "hex": "#0047AB"
+      },
+      {
+        "name": "Klares Smaragd",
+        "hex": "#00A36C"
+      },
+      {
+        "name": "Kühles Zitronengelb",
+        "hex": "#F4EA3B"
+      },
+      {
+        "name": "Echtrot",
+        "hex": "#D2042D"
+      },
+      {
+        "name": "Klares Türkis",
+        "hex": "#00B3B8"
+      },
+      {
+        "name": "Klares Violett",
+        "hex": "#7B2FBF"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#D6E8F5"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Staubrosa",
+        "hex": "#C9A6A6",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Gedecktes Camel",
+        "hex": "#B49773",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Mauve",
+        "hex": "#9C7F92",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Gedeckter Senf",
+        "hex": "#B39A5A",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Warmes Taupe",
+        "hex": "#A69986",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "silver"
+    ],
+    "ok": [
+      "gold"
+    ],
+    "avoid": [],
+    "tip": "Poliertes Silber, Platin, Chrom. Es darf glänzen."
+  },
+  "contrast": {
+    "level": "sehr hoch",
+    "tip": "Je klarer der Kontrast, desto besser: Schwarz mit Weiß, Kobalt mit Pink."
+  },
+  "makeup": "Klares Pink, kühles Rot, Fuchsia, schwarzer Lidstrich.",
+  "hair": "Schwarz, kühles Dunkelbraun, eventuell mit klarem Glanz.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kirschrot",
+        "Echtrot",
+        "Klare Wassermelone"
+      ],
+      "example": "Kirschrot für die Hose, Echtrot für Jacke oder Pullover, Klare Wassermelone für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Klares Marine",
+        "Klares Violett",
+        "Leuchtendes Pink"
+      ],
+      "example": "Klares Marine für die Hose, Klares Violett für Jacke oder Pullover, Leuchtendes Pink für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Klares Smaragd",
+        "Klares Türkis",
+        "Türkisblau"
+      ],
+      "example": "Klares Smaragd für die Hose, Türkisblau für Jacke oder Pullover, Klares Türkis für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Reinweiß",
+        "Tiefes Indigo",
+        "Kühles Zitronengelb"
+      ],
+      "example": "Tiefes Indigo für die Hose, Kühles Zitronengelb für Jacke oder Pullover, Reinweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Schwarz",
+        "Eisrosa",
+        "Eisminze"
+      ],
+      "example": "Schwarz für die Hose, Eisrosa für Jacke oder Pullover, Eisminze für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Schwarz",
+        "Reinweiß",
+        "Leuchtendes Pink"
+      ],
+      "example": "Hose in Schwarz, Shirt in Reinweiß und ein Pullover oder Schal in Leuchtendes Pink als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Anthrazit",
+        "Kühles Hellgrau",
+        "Kühles Zitronengelb"
+      ],
+      "example": "Hose in Anthrazit, Shirt in Kühles Hellgrau und ein Pullover oder Schal in Kühles Zitronengelb als Hingucker."
+    }
+  ]
+}

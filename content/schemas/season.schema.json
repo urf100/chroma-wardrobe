@@ -1,0 +1,328 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "enum": [
+        "light-spring",
+        "warm-spring",
+        "clear-spring",
+        "light-summer",
+        "cool-summer",
+        "soft-summer",
+        "soft-autumn",
+        "warm-autumn",
+        "deep-autumn",
+        "deep-winter",
+        "cool-winter",
+        "clear-winter"
+      ]
+    },
+    "family": {
+      "type": "string",
+      "enum": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "nature": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "undertone": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "lightness": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "intensity": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "contrast": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 2
+        }
+      },
+      "required": [
+        "undertone",
+        "lightness",
+        "intensity",
+        "contrast"
+      ]
+    },
+    "primaryDimension": {
+      "type": "string",
+      "enum": [
+        "undertone",
+        "lightness",
+        "intensity",
+        "contrast"
+      ]
+    },
+    "neighbors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "light-spring",
+          "warm-spring",
+          "clear-spring",
+          "light-summer",
+          "cool-summer",
+          "soft-summer",
+          "soft-autumn",
+          "warm-autumn",
+          "deep-autumn",
+          "deep-winter",
+          "cool-winter",
+          "clear-winter"
+        ]
+      }
+    },
+    "palette": {
+      "type": "object",
+      "properties": {
+        "core": {
+          "minItems": 20,
+          "maxItems": 32,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              }
+            },
+            "required": [
+              "name",
+              "hex"
+            ]
+          }
+        },
+        "neutrals": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              }
+            },
+            "required": [
+              "name",
+              "hex"
+            ]
+          }
+        },
+        "accents": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              }
+            },
+            "required": [
+              "name",
+              "hex"
+            ]
+          }
+        },
+        "avoid": {
+          "minItems": 3,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              },
+              "why": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "hex",
+              "why"
+            ]
+          }
+        }
+      },
+      "required": [
+        "core",
+        "neutrals",
+        "accents",
+        "avoid"
+      ]
+    },
+    "metals": {
+      "type": "object",
+      "properties": {
+        "best": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "gold",
+              "silver",
+              "rosegold"
+            ]
+          }
+        },
+        "ok": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "gold",
+              "silver",
+              "rosegold"
+            ]
+          }
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "gold",
+              "silver",
+              "rosegold"
+            ]
+          }
+        },
+        "tip": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "best",
+        "ok",
+        "avoid",
+        "tip"
+      ]
+    },
+    "contrast": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string"
+        },
+        "tip": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "level",
+        "tip"
+      ]
+    },
+    "makeup": {
+      "type": "string"
+    },
+    "hair": {
+      "type": "string"
+    },
+    "combinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "type": "string",
+            "enum": [
+              "tonal",
+              "analog",
+              "complementary",
+              "neutralAccent"
+            ]
+          },
+          "colors": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "example": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule",
+          "colors",
+          "example"
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "family",
+    "name",
+    "tagline",
+    "description",
+    "nature",
+    "dimensions",
+    "primaryDimension",
+    "neighbors",
+    "palette",
+    "metals",
+    "contrast",
+    "makeup",
+    "hair",
+    "combinations"
+  ]
+}

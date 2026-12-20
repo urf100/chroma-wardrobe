@@ -1,137 +1,251 @@
-# ChromaWardrobe
+# Farbtyp – Farben, die dir stehen
 
-**Personal Color Analysis & Wardrobe Studio** – eine eigenständige, lokal laufende Web-App für persönliche Farbberatung, digitalen Kleiderschrank, Outfitplanung und verständliche Farbtheorie.
+Mobile Web-App (PWA), mit der Menschen ohne Vorwissen
 
-ChromaWardrobe hilft dabei,
+1. ihren **Farbtyp** bestimmen (12-Typen-System, per Quiz und optionalem Selfie),
+2. **Looks, Farbpalette und Kombinationen** in ihren Farben sehen,
+3. im **Shop** gezielt passende Teile finden („Ich suche eine Jacke“) – mit Vorschlägen von Colorful Standard, Armedangels und Uniqlo,
+4. optional ihren **Kleiderschrank** erfassen und daraus **Outfits** zusammenstellen lassen.
 
-- den eigenen Farbtyp zu entdecken (12 saisonale Typen, ausführlich erklärt),
-- den Kleiderschrank mit den **tatsächlichen Farben** zu erfassen (Farbfeld, Paletten, HEX, Foto- oder Kamera-Scanner),
-- vorhandene Kleidungsstücke neu zu kombinieren (Outfit-Studio mit SVG-Figur und nachvollziehbaren Empfehlungen),
-- Kaufideen virtuell auszuprobieren, bevor man kauft,
-- Farbtheorie Schritt für Schritt zu verstehen (Farbakademie mit interaktiven Experimenten).
+Kein Konto, kein Server, kein Tracking. Alle Daten bleiben im Browser (IndexedDB), Fotos verlassen nie das Gerät.
 
-Die App richtet sich ausdrücklich auch an Menschen ohne Vorwissen. Saisonale Farbtypen werden als **ästhetisches Orientierungssystem** dargestellt, nicht als wissenschaftliche Diagnose.
-
-> Status: **Phase 1 (MVP)** ist umgesetzt, Teile von Phase 2 und 3 ebenfalls. Was fehlt, ist in der App als „Noch nicht implementiert“ gekennzeichnet und in [ROADMAP.md](ROADMAP.md) beschrieben.
+**Online:** https://urf100.github.io/chroma-wardrobe/ (siehe [Deployment](#deployment))
 
 ---
 
-## Funktionsumfang (aktueller Stand)
+## Inhalt
 
-| Bereich | Stand |
-| --- | --- |
-| Mehrere lokale Profile (anlegen, bearbeiten, duplizieren inkl. Kleiderschrank, löschen mit Rückgängig, wechseln) | ✅ |
-| Vorausgefülltes Startprofil „Warmer Herbst“ (als Beispieldaten gekennzeichnet) + anonymes Demo-Profil | ✅ |
-| 12 Farbtypen mit kuratierten Paletten (Grund-, Akzent-, Neutral-, Weiß-, Braun-, Blau-, Grün-, Rottöne, Metalle, weniger harmonische Farben), Beispieloutfits, Abgrenzung | ✅ |
-| Farbtyp manuell wählen, ändern, Alternativen merken oder bewusst offenlassen | ✅ |
-| Geführter Farbtyp-Fragebogen | ⏳ Phase 2 (Bewertungsmodell dokumentiert) |
-| Kleiderschrank: ~60 Unterkategorien, eigene Silhouetten, Muster, mehrfarbige Teile mit Anteilen, Status (vorhanden/geplant/Wunsch/archiviert/aussortiert), Fotos, Links, Filter, Suche | ✅ |
-| Geführter Erfassungs-Workflow mit Live-Vorschau und anschließenden Kombinationsvorschlägen | ✅ |
-| Farbbestimmung: Farbfeld, Paletten, HEX, Foto-Scanner (Bereichsmessung, Zoom, dominante Farben, Graukarten-Weißabgleich) | ✅ |
-| Kamera-Scanner (Rückkamera, Zielkreis, Live-Messung, Stream wird beim Verlassen beendet) | ✅ |
-| Outfit-Studio: Schichten, Jacken offen/geschlossen, Muster, Hautton/Haar/Bart, A/B-Vergleich, Paletten, Farbcodes kopieren, PNG-Export, speichern/duplizieren/favorisieren, kuratierte Beispiele | ✅ |
-| Mehrdimensionale Outfit-Analyse (Harmonie, Helligkeitskontrast, Temperatur, Sättigung, Farbtyp, Proportionen) – ohne „Schönheitsnote“ | ✅ |
-| Outfit-Empfehlungen aus dem Bestand, umgekehrte Suche, Vielseitigkeit, Feedback „hilfreich/unpassend“ | ✅ (erste Version) |
-| Wunschliste mit Farbtyp-Eignung, Partnern, möglichen Outfits, Dubletten-Hinweis und Vergleich | ✅ (erste Version) |
-| Farbakademie: 14 interaktive Module (u. a. HEX, Farbkreis, warm/kühl, Helligkeit, Sättigung, Grau & Braun, Kontrast) | ✅ (1 Modul geplant) |
-| Backup/Import (validiert), Profil-Export, Paletten-Export (JSON/CSS), Outfit-Export | ✅ |
-| Light/Dark Mode, Tastaturbedienung, mobile Navigation | ✅ |
-| PWA, Mehrsprachigkeit, Cloud-Sync | ⏳ Phase 4 |
+- [Schnellstart](#schnellstart)
+- [Inhalte pflegen (ohne Programmierkenntnisse)](#inhalte-pflegen-ohne-programmierkenntnisse)
+- [Funktionen](#funktionen)
+- [Wie der Farbtyp berechnet wird](#wie-der-farbtyp-berechnet-wird)
+- [Deployment](#deployment)
+- [Projektstruktur](#projektstruktur)
+- [Tests & Qualität](#tests--qualität)
+- [Offene Punkte](#offene-punkte)
 
-## Voraussetzungen
+## Schnellstart
 
-- **Node.js ≥ 20.19** (empfohlen 22 LTS, siehe `.nvmrc`)
-- npm (wird mit Node.js installiert)
-- Ein aktueller Browser (Chrome, Edge, Firefox, Safari)
-
-## Installation & Start
+Voraussetzung: **Node.js ≥ 20.19** (empfohlen 22, siehe `.nvmrc`).
 
 ```bash
-npm install        # installiert exakt die Versionen aus package-lock.json
-npm run dev        # Entwicklungsserver: http://localhost:5173
+npm install      # installiert alles und kopiert die Gesichtserkennung nach public/mediapipe
+npm run dev      # Entwicklungsserver auf http://localhost:5173
 ```
-
-Beim ersten Start wird automatisch das Startprofil „Warmer Herbst“ mit Beispiel-Kleiderschrank angelegt.
-
-### Weitere Befehle
 
 | Befehl | Zweck |
 | --- | --- |
 | `npm run build` | Typprüfung + Produktionsbuild nach `dist/` |
-| `npm run preview` | Produktionsbuild lokal ansehen |
-| `npm run test` | Unit-Tests (Vitest) |
-| `npm run test:e2e` | End-to-End-Tests (Playwright, Desktop + Mobil) |
-| `npm run typecheck` | Nur TypeScript prüfen |
+| `npm run preview` | Produktionsbuild lokal ansehen (inkl. PWA/Offline) |
+| `npm test` | Unit-Tests (Vitest): Farbtyp-Berechnung, Farb-Matching, Selfie-Auswertung, Outfits, Inhalte |
+| `npm run test:e2e` | End-to-End- und Barrierefreiheitstests (Playwright + axe, mobil & Desktop) |
+| `npm run check-links` | Prüft alle Produkt- und Markenlinks auf Erreichbarkeit |
+| `npm run schemas` | Erzeugt die JSON-Schemas in `content/schemas/` neu (nach Änderungen an `src/content/schemas.ts`) |
 
-Für die E2E-Tests einmalig den Browser installieren: `npx playwright install chromium`.
+Kamera und Selfie funktionieren nur über **HTTPS** oder `localhost`.
 
-## Wie werden Daten gespeichert?
+## Inhalte pflegen (ohne Programmierkenntnisse)
 
-- Alle Daten (Profile, Kleidungsstücke, Outfits, Fotos, Feedback) liegen **ausschließlich lokal** im Browser in **IndexedDB** (Datenbank `chromawardrobe`).
-- Es gibt **kein Tracking**, keine externen Dienste, keine KI-APIs. Kamera- und Fotodaten werden nur lokal ausgewertet.
-- Daten bleiben nach einem Neustart erhalten – gehen aber verloren, wenn der Browserspeicher gelöscht wird. In den Einstellungen kann man den Browser um **dauerhafte Speicherung** bitten.
-- Lokale Profile sind **keine abgesicherten Konten**: Wer Zugriff auf den Browser hat, sieht alle Profile.
+Alle Inhalte liegen als JSON im Ordner **`content/`** – getrennt vom Code. Wenn du die Dateien in **VS Code** öffnest, zeigt der Editor dank der Schemas automatisch Hilfe und Fehler an (Einstellung liegt in `.vscode/settings.json`). `npm test` prüft zusätzlich alle Dateien und meldet genau, was nicht stimmt.
 
-## Backups
+| Datei | Inhalt |
+| --- | --- |
+| `content/seasons/*.json` | Die 12 Farbtypen: Beschreibung, Naturbeispiele, Palette (24–30 Farben), Neutraltöne, Akzente, Meiden-Farben (mit Begründung), Metalle, Kontrast, Make-up, Haarfarbe, Kombinationsbeispiele |
+| `content/quiz.json` | Quizfragen, Antworten und ihre Gewichtung |
+| `content/products.json` | Produktvorschläge |
+| `content/brands.json` | Marken, Suchlinks, Affiliate-Vorlagen |
+| `content/looks.json` | Beispiel-Looks je Typ (Damen/Herren × Alltag/Büro/Abend), optional mit Foto |
+| `src/i18n/de.json` | Alle Texte der Oberfläche |
 
-**Einstellungen → Backup & Wiederherstellung**
+### Farbtyp anpassen (`content/seasons/<id>.json`)
 
-- „Alle Profile sichern“ erzeugt eine JSON-Datei inklusive Fotos.
-- Einzelne Profile lassen sich im Profilbereich oder in den Einstellungen exportieren.
-- Beim Import wird die Datei vollständig validiert (Schema, Farbcodes, Links, Bildformate, Verweise). Modi:
-  - **Hinzufügen**: Profile werden mit neuen IDs ergänzt, nichts wird überschrieben.
-  - **Alles ersetzen**: Wiederherstellung – alle lokalen Daten werden durch das Backup ersetzt.
+- `palette.core`: die ganze Palette (24–30 Farben, je `name` + `hex`).
+- `palette.neutrals` / `palette.accents`: Basis- und Akzentfarben (dürfen in `core` vorkommen).
+- `palette.avoid`: Farben zum Meiden, mit `why` (Begründung in einfachen Worten).
+- `dimensions`: Profil des Typs auf den vier Achsen von −2 bis +2 (siehe unten). `primaryDimension` zählt bei der Berechnung doppelt.
+- `combinations`: Beispiele je Regel (`tonal`, `analog`, `complementary`, `neutralAccent`). Die Farbnamen müssen in der Palette vorkommen.
 
-Backups enthalten persönliche Daten. **Lege sie nicht ins Git-Repository** (die `.gitignore` schließt typische Backup-Dateinamen aus).
+### Quiz anpassen (`content/quiz.json`)
 
-## Grenzen des Farbscanners
+Jede Antwort hat `effects` auf die Dimensionen:
 
-Ein Kamera- oder Fotoscan ist eine **Schätzung der wahrgenommenen Farbe**, keine farbmetrische Messung. Licht (warm/kalt), Schatten, Spiegelungen, Kamerasensor, automatischer Weißabgleich, Stoffstruktur sowie Über- und Unterbelichtung verändern das Ergebnis. Die App misst deshalb einen Bereich (getrimmter Mittelwert in linearem RGB), warnt bei Problemen und bietet einen Weißabgleich über eine neutrale Grau- oder Weißkarte. Der Kamerazugriff erfordert HTTPS oder `localhost`; der Foto-Upload funktioniert immer.
+| Dimension | + bedeutet | − bedeutet |
+| --- | --- | --- |
+| `undertone` (Unterton) | warm | kühl |
+| `lightness` (Helligkeit) | hell | dunkel |
+| `intensity` (Intensität) | klar | gedämpft |
+| `contrast` (Kontrast) | hoch | niedrig |
 
-## Online öffnen
+- `weight` der Frage = wie wichtig sie ist (Vergleichsfragen am Gesicht zählen mehr als Merkmalsfragen).
+- `reason` vervollständigt den Satz auf der Ergebnisseite: „Dein Unterton wirkt eher warm, weil **dir Gold besser steht als Silber**“.
+- `level` (0–100) bei Haut-, Haar- und Augenfragen: daraus wird der Kontrast berechnet (`contrastFromLevels`).
+- `kind: "compare"` zeigt zwei große Farbflächen (mit Selfie: das eigene Foto mit Farbrand).
 
-**https://urf100.github.io/chroma-wardrobe/**
+### Produkte & Marken
 
-Die App wird bei jedem Push automatisch gebaut und über GitHub Pages veröffentlicht (`.github/workflows/deploy-pages.yml`). Einmalig muss dafür in den Repository-Einstellungen unter **Settings → Pages → Build and deployment → Source** die Option **„GitHub Actions“** gewählt werden.
+**⚠ Alle Produktdaten sind Beispieldaten.** Hex-Werte, Preise und Links sind Platzhalter (`"placeholder": { "hex": true, "url": true, "price": true }`). Bitte mit den echten Produktseiten abgleichen und das Feld danach entfernen. Aktuell zeigen die Produktlinks auf die Suchseite der jeweiligen Marke.
 
-Der Quellcode ist öffentlich, persönliche Daten nicht: Sie bleiben im Browser des jeweiligen Geräts.
+Schema eines Produkts:
 
-## Hosting
+```json
+{
+  "id": "uq-ultra-light-down-jacke-herren-navy-blue",
+  "brand": "uniqlo",
+  "name": "Ultra Light Down Jacke",
+  "category": "jacket",
+  "type": "jacket",
+  "gender": "men",
+  "colorName": "Navy Blue",
+  "hex": "#2B3450",
+  "url": "https://www.uniqlo.com/de/de/…",
+  "priceEUR": 80,
+  "tags": ["basic", "leicht"],
+  "seasonTypes": ["deep-winter", "cool-winter"],
+  "image": "https://… (optional)"
+}
+```
 
-Der Build in `dist/` ist rein statisch und kann auf jedem statischen Hoster liegen (GitHub Pages, Netlify, Cloudflare Pages …). Dank Hash-Routing und `base: './'` ist keine Server-Konfiguration nötig. Für den Kamerazugriff muss die Seite per HTTPS ausgeliefert werden.
+- `category`: `top`, `bottom`, `dress`, `jacket`, `shoes`, `accessory`; `type` ist die genauere Art (z. B. `coat`, `jeans`, `sneakers`).
+- `gender`: `women`, `men` oder `unisex`.
+- `seasonTypes`: Typen, für die das Produkt kuratiert empfohlen wird (wird zuerst angezeigt). Zusätzlich prüft die App jedes Produkt selbst über den Farbabstand zur Palette – auch ohne Eintrag hier.
+
+**Affiliate-Links ohne Codeänderung:** In `content/brands.json` bei der Marke `affiliateTemplate` setzen, z. B.
+
+```json
+"affiliateTemplate": "https://partner.example.com/click?u={url}"
+```
+
+`{url}` wird durch den (URL-kodierten) Produkt- bzw. Suchlink ersetzt. Leer lassen = normale Links.
+
+**Links prüfen:** `npm run check-links` (auf einem Rechner mit normaler Internetverbindung). Ergebnis je Link: ✓ OK, ⚠ blockiert (Shop wehrt automatische Abfragen ab – im Browser prüfen), ✗ kaputt. Bei kaputten Links endet das Skript mit Fehlercode 1 (praktisch für CI).
+
+### Fotos für Looks
+
+In `content/looks.json` kann jeder Look ein `photo` bekommen:
+
+```json
+"photo": {
+  "url": "https://images.unsplash.com/photo-…?w=800&q=70&auto=format",
+  "alt": "Kurze Bildbeschreibung für Screenreader",
+  "credit": "Name der Fotografin / des Fotografen",
+  "source": "https://unsplash.com/photos/…",
+  "license": "Unsplash-Lizenz"
+}
+```
+
+Nur frei lizenzierte Fotos verwenden (z. B. Unsplash) und die Quelle angeben. Ohne Foto zeigt die App ein „Flat Lay“ aus Silhouetten in den echten Farben.
+
+## Funktionen
+
+**Mein Typ**
+- Onboarding in drei Bildschirmen (inkl. „Für wen suchen wir?“ – Damen, Herren oder beides).
+- Quiz mit 13 bebilderten Fragen, „Weiß ich nicht“ ist immer möglich.
+- Optionales Selfie: Hinweise vorab, Gesichtserkennung (MediaPipe Face Landmarker) komplett im Browser, Farbproben an Wangen/Stirn (Haut), Iris (Augen) und über der Stirn (Haare), Weißabgleich per weißem Papier, Korrektur jeder erkannten Farbe (im Foto antippen, Voreinstellungen, Farbwähler).
+- Ergebnis: Wahrscheinlichkeit pro Typ, Haupt- und Nachbartyp, Begründung je Dimension, Sicherheit.
+- Drapier-Test am Bildschirm (eigenes Foto mit wechselnden Farbrändern: eigene Farben, Nachbartyp, Meiden-Farben).
+- Palette mit Name + Hex (antippen kopiert), Kombinationsregeln mit Beispielen, Metalle, Make-up, Haarfarbe, Kontrast.
+- Typ jederzeit manuell änderbar; alle 12 Typen zum Stöbern.
+- Die Oberfläche übernimmt dezent eine Akzentfarbe aus der eigenen Palette.
+
+**Shop**
+- Freitextsuche („grüne Jacke“, „Pullover“) oder Kategorien.
+- „Farben, nach denen du suchen kannst“ je Kategorie + direkte Suchlinks zu den Marken.
+- Nur Produkte in den eigenen Farben (ΔE2000), Filter nach Damen/Herren, Marke, Preis; Merkliste.
+- Lücken im Kleiderschrank führen direkt zu passenden Vorschlägen.
+
+**Outfits**
+- „Für dich“: 6 Beispiel-Looks je Typ (Damen/Herren × Alltag/Büro/Abend); jedes Teil lässt sich nachshoppen.
+- „Mein Schrank“: Outfit-Generator nach den Kombinationsregeln, Filter nach Anlass, Jahreszeit und Lieblingsteil, Vorschlag für fehlende Teile mit Link zum Shop.
+- Favoriten.
+
+**Schrank**
+- Teile anlegen (Kategorie, Art, Farbe per Palette / Farbwähler / Foto antippen, Foto, Material, Saison).
+- Bewertung „passt perfekt / okay / eher nicht“ über ΔE2000 zur nächsten Palettenfarbe, mit Tipps, wie man unpassende Teile trotzdem trägt.
+- Capsule-Analyse: Abdeckung der Grundgarderobe (Basics, Neutraltöne, Akzente) und was als Nächstes am meisten bringt.
+
+**Extras**
+- Farbpass als Bild im Story-Format (1080 × 1920) zum Speichern/Teilen + Link mit `?typ=<id>` (keine persönlichen Daten).
+- Einkaufsmodus: Kamera aufs Kleidungsstück halten → sofortige Bewertung.
+- Lernbereich: Farbkreis, warm/kühl, Kontrast, Helligkeit & Intensität, die 12 Typen, kleines Lexikon.
+- Backup: Export/Import als JSON-Datei (inkl. Kleidungsfotos, ohne Selfies), mit Prüfung beim Import.
+- PWA: installierbar, offlinefähig (die Gesichtserkennung wird beim ersten Gebrauch geladen und dann offline gespeichert).
+
+## Wie der Farbtyp berechnet wird
+
+Kurz (Details als Kommentare in `src/domain/typing/scoring.ts` und `src/domain/face/analysis.ts`):
+
+1. Jede Quiz-Antwort und – falls vorhanden – das Selfie liefern Hinweise auf die vier Dimensionen (−2 … +2) mit einem Gewicht.
+2. Pro Dimension entsteht ein gewichteter Mittelwert. Wenige Hinweise werden Richtung „neutral“ gezogen.
+3. Jeder Typ hat ein Profil auf denselben Achsen. Aus dem Abstand (Hauptdimension doppelt) entsteht per Softmax eine Wahrscheinlichkeit pro Typ.
+4. Die Begründung nennt pro Dimension die zwei Hinweise mit dem größten Einfluss.
+
+Selfie: Umrechnung der Farbproben in CIELAB. Unterton aus dem Farbton der Haut (gelblicher = wärmer, rosiger = kühler) plus Buntheit der Haare; Helligkeit aus Haut, Haaren und Augen; Kontrast aus dem Helligkeitsunterschied Haut ↔ Haare/Augen; Intensität (schwacher Hinweis) aus der Buntheit der Iris. Ohne Weißabgleich zählen Selfie-Hinweise weniger. Kalibrierwerte stehen gesammelt in `FACE_CALIBRATION`.
+
+Farbbewertung: ΔE2000 zur nächsten Palettenfarbe – bis 7 „passt perfekt“, bis 13 „okay“, darüber „eher nicht“ (Grenzen in `FIT_THRESHOLDS`, `src/domain/color`).
+
+> Die Farbanalyse ist eine Orientierung und keine exakte Wissenschaft. Licht, Kamera und Bildschirm beeinflussen das Ergebnis – das sagt die App auch deutlich.
+
+## Deployment
+
+Der Build in `dist/` ist rein statisch. Dank Hash-Routing und `base: './'` braucht es keine Server-Konfiguration und die App läuft in jedem Unterordner. HTTPS ist Pflicht für Kamera und Installation (bieten alle drei Anbieter automatisch).
+
+### GitHub Pages (eingerichtet)
+
+1. Einmalig: Repository → **Settings → Pages → Build and deployment → Source: „GitHub Actions“**.
+2. Jeder Push auf `main` (oder den Arbeits-Branch, siehe `.github/workflows/deploy-pages.yml`) baut, testet und veröffentlicht automatisch.
+3. Adresse: `https://<nutzer>.github.io/<repository>/`
+
+### Netlify
+
+1. Auf netlify.com „Add new site → Import an existing project“ und das Repository wählen.
+2. Build-Einstellungen kommen aus `netlify.toml` (Befehl `npm run build`, Ordner `dist`). Fertig.
+
+### Vercel
+
+1. Auf vercel.com „Add New → Project“ und das Repository importieren.
+2. Einstellungen kommen aus `vercel.json` (Framework Vite, Ausgabe `dist`). Fertig.
+
+### Manuell
+
+`npm run build` und den Inhalt von `dist/` auf einen beliebigen statischen Webspace (HTTPS) hochladen.
 
 ## Projektstruktur
 
 ```
+content/                 ← Inhalte als JSON (ohne Programmierkenntnisse pflegbar)
+  seasons/*.json         12 Farbtypen
+  quiz.json  products.json  brands.json  looks.json
+  schemas/*.schema.json  Editor-Hilfe (generiert)
 src/
-  app/            App-Shell, Navigation, Profil-Kontext, Theme
-  components/     UI-Bausteine, Farbauswahl, Kleidungskarten, Formulare
-  data/           IndexedDB (Dexie), Repository-Schnittstellen, Backup, Seed-Daten
-  domain/         Reine Logik ohne UI:
-    color/          Farbräume, Delta E, Farbnamen, Farbeigenschaften
-    seasons/        12 Farbtypen (datengetrieben) + Eignungsmodell
-    garments/       Kategorien, Unterkategorien, Outfit-Slots
-    recommendation/ Kombinierbarkeit, Outfit-Vorschläge, Outfit-Analyse
-    image/          Farbmessung aus Bildern, Weißabgleich, k-Means
-    examples/       Kuratierte Farbbeispiele
-    profile/        Fabriken, Erscheinungs-Presets
-  illustrations/  Parametrische SVG-Silhouetten und Figur
-  i18n/           Übersetzungen (Deutsch)
-  pages/          Seiten (lazy geladen)
-e2e/              Playwright-Tests
-docs/             Architektur, Datenmodell, Farbtheorie, Fragebogen-Modell, Lizenzentscheidung
+  content/               Laden & Prüfen der Inhalte (zod-Schemas)
+  domain/                reine Logik ohne Oberfläche (komplett getestet)
+    color/               culori: CIELAB, OKLCH, ΔE2000, Paletten-Abgleich, Kontrast
+    typing/              Quiz + Selfie → Dimensionen → Wahrscheinlichkeit pro Typ
+    face/                Gesichtspunkte → Farbproben, Weißabgleich, Selfie-Auswertung
+    wardrobe/            Bewertung, Capsule-Analyse
+    outfits/             Outfit-Generator
+    shop/                Produktauswahl, Suchlinks, Affiliate
+  data/                  IndexedDB (Dexie), Backup
+  features/              Bildschirme: onboarding, test, type, shop, outfits, wardrobe, scan, learn, settings
+  components/            UI-Bausteine, Kleidungs-Silhouetten, Looks, Produkte
+  i18n/de.json           alle Texte (für Englisch: en.json ergänzen, siehe src/i18n/index.ts)
+  lib/                   Bilder, MediaPipe, Farbpass
+public/models/           Face-Landmarker-Modell (lokal ausgeliefert, kein CDN)
+scripts/                 check-links, copy-mediapipe, generate-schemas
+e2e/                     Playwright-Tests inkl. axe-Barrierefreiheitsprüfung
 ```
 
-## Weiterentwicklung
+Technik: Vite, React, TypeScript, Tailwind CSS, vite-plugin-pwa, Dexie, culori, MediaPipe Tasks Vision, zod, Vitest, Playwright.
 
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) – Architektur und technische Entscheidungen
-- [docs/DATA_MODEL.md](docs/DATA_MODEL.md) – Datenmodelle, Migrationen, Backup-Format
-- [docs/COLOR_THEORY.md](docs/COLOR_THEORY.md) – Farbräume, Heuristiken und Empfehlungslogik
-- [docs/QUESTIONNAIRE_MODEL.md](docs/QUESTIONNAIRE_MODEL.md) – Bewertungsmodell des geplanten Fragebogens
-- [ROADMAP.md](ROADMAP.md) · [CHANGELOG.md](CHANGELOG.md)
+## Tests & Qualität
 
-Neue Farbtyp-Systeme, Kleidungsarten, Sprachen oder ein Backend lassen sich über die jeweiligen Registries bzw. Schnittstellen ergänzen – Details in der Architektur-Dokumentation.
+- **Unit-Tests** (`npm test`): Farbtyp-Berechnung (jedes Typprofil führt zu seinem Typ, typische Antwortmuster, Selfie-Einfluss, Begründungen), Farb-Matching (ΔE2000, Palettenbewertung, Gegensätze), Selfie-Auswertung (Farbproben, Weißabgleich, Kontrast), Outfit-Generator, Capsule-Analyse, Shop-Filter, Affiliate-Links, Backup, Gültigkeit aller Inhalte.
+- **End-to-End** (`npm run test:e2e`): Quiz → Ergebnis → Looks, Shop-Suche, Kleiderschrank, geteilter Link, Gesichtserkennung lädt lokal ohne fremde Server, axe-Prüfung (WCAG 2 AA) auf allen Hauptseiten – mobil und Desktop.
+- **Barrierefreiheit**: Jede Farbe zeigt Name und Hex-Wert, Bewertungen haben Text + Symbol (nicht nur Farbe), Kontraste geprüft, Bedienung per Tastatur und Screenreader (Landmarks, Labels, Live-Regionen), „Zum Inhalt springen“, reduzierte Bewegung wird respektiert.
 
-## Lizenz
+## Offene Punkte
 
-Noch nicht festgelegt – siehe [docs/LICENSE_DECISION.md](docs/LICENSE_DECISION.md). Bis zur Entscheidung gilt: alle Rechte vorbehalten.
+- Produktdaten (Hex, Preise, Links) mit den echten Shops abgleichen und `placeholder` entfernen.
+- Fotos für die Beispiel-Looks ergänzen (siehe oben).
+- Englische Übersetzung (`src/i18n/en.json` + englische Inhalte).
+- Selfie-Kalibrierung (`FACE_CALIBRATION`) mit echten Testfotos feinjustieren.

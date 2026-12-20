@@ -1,0 +1,175 @@
+{
+  "$schema": "./schemas/quiz.schema.json",
+  "_info": "Jede Antwort zählt auf vier Dimensionen ein: undertone (+ warm / − kühl), lightness (+ hell / − dunkel), intensity (+ klar / − gedämpft), contrast (+ hoch / − niedrig). Werte von −2 bis +2. 'weight' sagt, wie wichtig die Frage ist. 'reason' ergänzt den Satz „…, weil …“ auf der Ergebnisseite. 'level' (0–100) beschreibt die Helligkeit von Haut, Haar und Augen; daraus wird der Kontrast berechnet.",
+  "contrastFromLevels": { "weight": 1.2, "lowDiff": 20, "highDiff": 55 },
+  "questions": [
+    {
+      "id": "skin",
+      "kind": "choice",
+      "title": "Wie hell ist deine Haut?",
+      "help": "Schau auf die Innenseite deines Unterarms – dort ist die Haut am wenigsten gebräunt.",
+      "weight": 0.5,
+      "levelKey": "skin",
+      "answers": [
+        { "id": "very-light", "label": "Sehr hell", "swatch": "#F6E3D6", "level": 88, "effects": { "lightness": 1.5 }, "reason": "deine Haut sehr hell ist" },
+        { "id": "light", "label": "Hell", "swatch": "#EDCDB4", "level": 78, "effects": { "lightness": 1 }, "reason": "deine Haut hell ist" },
+        { "id": "medium", "label": "Mittel", "swatch": "#D4A784", "level": 64, "effects": { "lightness": 0 }, "reason": "deine Haut einen mittleren Ton hat" },
+        { "id": "tan", "label": "Mitteldunkel", "swatch": "#B07D58", "level": 50, "effects": { "lightness": -0.7 }, "reason": "deine Haut mitteldunkel ist" },
+        { "id": "dark", "label": "Dunkel", "swatch": "#7D5236", "level": 36, "effects": { "lightness": -1.3 }, "reason": "deine Haut dunkel ist" },
+        { "id": "very-dark", "label": "Sehr dunkel", "swatch": "#4E3222", "level": 24, "effects": { "lightness": -1.7 }, "reason": "deine Haut sehr dunkel ist" }
+      ]
+    },
+    {
+      "id": "hair",
+      "kind": "choice",
+      "title": "Welche natürliche Haarfarbe hast du?",
+      "help": "Gemeint ist deine Naturfarbe ohne Färben. Wenn du graue Haare hast: Wie war die Farbe früher?",
+      "weight": 0.8,
+      "levelKey": "hair",
+      "answers": [
+        { "id": "platinum", "label": "Hellblond / Platin", "swatch": "#E6D9B8", "level": 85, "effects": { "lightness": 2, "contrast": -0.5 }, "reason": "dein Haar sehr hell ist" },
+        { "id": "golden-blond", "label": "Goldblond", "swatch": "#D2A55E", "level": 70, "effects": { "lightness": 1.3, "undertone": 1 }, "reason": "dein Haar einen goldenen Schimmer hat" },
+        { "id": "ash-blond", "label": "Aschblond", "swatch": "#A89A82", "level": 62, "effects": { "lightness": 0.8, "undertone": -1, "intensity": -0.7 }, "reason": "dein Haar aschig und kühl wirkt" },
+        { "id": "red", "label": "Rot / Kupfer", "swatch": "#A6512B", "level": 45, "effects": { "undertone": 2, "intensity": 0.5 }, "reason": "rote Haare fast immer zu einem warmen Unterton gehören" },
+        { "id": "warm-brown", "label": "Braun mit warmem Schimmer", "swatch": "#7A5030", "level": 35, "effects": { "undertone": 0.8, "lightness": -0.3 }, "reason": "dein Haar einen warmen Schimmer hat" },
+        { "id": "ash-brown", "label": "Braun, eher aschig", "swatch": "#5E5248", "level": 33, "effects": { "undertone": -0.8, "lightness": -0.3, "intensity": -0.5 }, "reason": "dein Haar eher aschig wirkt" },
+        { "id": "dark-brown", "label": "Dunkelbraun", "swatch": "#3B2A20", "level": 20, "effects": { "lightness": -1.5 }, "reason": "dein Haar dunkel ist" },
+        { "id": "black", "label": "Schwarz", "swatch": "#18140F", "level": 8, "effects": { "lightness": -2, "contrast": 0.5 }, "reason": "dein Haar schwarz ist" }
+      ]
+    },
+    {
+      "id": "eyes",
+      "kind": "choice",
+      "title": "Welche Farbe haben deine Augen?",
+      "help": "Schau bei Tageslicht in einen Spiegel. Wähle die Farbe, die am ehesten passt.",
+      "weight": 0.5,
+      "levelKey": "eyes",
+      "answers": [
+        { "id": "light-blue", "label": "Hellblau / Grau", "swatch": "#9DB3C4", "level": 65, "effects": { "lightness": 1, "undertone": -0.5 }, "reason": "deine Augen hell und kühl sind" },
+        { "id": "bright-blue", "label": "Klares Blau / Türkis", "swatch": "#3E86B8", "level": 50, "effects": { "intensity": 1.5 }, "reason": "deine Augen klar und leuchtend blau sind" },
+        { "id": "green-hazel", "label": "Grün / Haselnuss", "swatch": "#7E8150", "level": 45, "effects": { "undertone": 0.5, "intensity": -0.8 }, "reason": "deine Augen eine weiche Mischfarbe haben" },
+        { "id": "light-brown", "label": "Hellbraun / Goldbraun", "swatch": "#9A6A35", "level": 38, "effects": { "undertone": 1 }, "reason": "deine Augen goldbraun sind" },
+        { "id": "dark-brown", "label": "Dunkelbraun", "swatch": "#4A2E1B", "level": 20, "effects": { "lightness": -1 }, "reason": "deine Augen dunkelbraun sind" },
+        { "id": "black-brown", "label": "Fast schwarz", "swatch": "#21160F", "level": 10, "effects": { "lightness": -1.5, "intensity": 0.7 }, "reason": "deine Augen sehr dunkel sind" }
+      ]
+    },
+    {
+      "id": "eye-clarity",
+      "kind": "choice",
+      "title": "Wie wirken deine Augen?",
+      "help": "Klar heißt: deutlicher Rand um die Iris, die Farbe „leuchtet“. Weich heißt: mehrere Farben vermischt, sanfte Übergänge.",
+      "weight": 0.8,
+      "answers": [
+        { "id": "clear", "label": "Klar und leuchtend", "effects": { "intensity": 1.5 }, "reason": "deine Augen klar und leuchtend wirken" },
+        { "id": "soft", "label": "Weich und vermischt", "effects": { "intensity": -1.5 }, "reason": "deine Augen weich und vermischt wirken" }
+      ]
+    },
+    {
+      "id": "veins",
+      "kind": "choice",
+      "title": "Welche Farbe haben die Venen an deinem Handgelenk?",
+      "help": "Halte dein Handgelenk ins Tageslicht. Auf sehr dunkler Haut sind Venen oft schwer zu erkennen – dann wähle „Weiß ich nicht“.",
+      "weight": 0.6,
+      "answers": [
+        { "id": "green", "label": "Eher grünlich", "swatch": "#6E8B5E", "effects": { "undertone": 1.5 }, "reason": "deine Venen eher grünlich wirken" },
+        { "id": "blue", "label": "Eher blau oder lila", "swatch": "#5D6EA8", "effects": { "undertone": -1.5 }, "reason": "deine Venen eher bläulich wirken" },
+        { "id": "both", "label": "Beides / schwer zu sagen", "effects": { "undertone": 0 }, "reason": "deine Venen weder klar grün noch blau sind" }
+      ]
+    },
+    {
+      "id": "sun",
+      "kind": "choice",
+      "title": "Was passiert mit deiner Haut in der Sonne?",
+      "help": "Denk an den ersten sonnigen Tag im Jahr, ohne Sonnencreme.",
+      "weight": 0.5,
+      "answers": [
+        { "id": "burns", "label": "Ich verbrenne schnell und werde kaum braun", "effects": { "lightness": 1, "undertone": -0.5 }, "reason": "deine Haut schnell rot wird und kaum bräunt" },
+        { "id": "red-then-tan", "label": "Erst rot, dann leicht braun", "effects": { "lightness": 0.5 }, "reason": "deine Haut erst rot und dann leicht braun wird" },
+        { "id": "golden", "label": "Ich werde leicht goldbraun", "effects": { "undertone": 1 }, "reason": "du in der Sonne goldbraun wirst" },
+        { "id": "deep-tan", "label": "Ich werde schnell tief braun", "effects": { "lightness": -1, "undertone": 0.5 }, "reason": "du schnell tief braun wirst" },
+        { "id": "rarely-changes", "label": "Meine Haut ist von Natur aus dunkel", "effects": { "lightness": -1.2 }, "reason": "deine Haut von Natur aus dunkel ist" }
+      ]
+    },
+    {
+      "id": "metal",
+      "kind": "compare",
+      "title": "Was steht dir besser: Gold oder Silber?",
+      "help": "Halte Schmuck oder Alufolie und etwas Goldenes ans Gesicht. Wo wirkt deine Haut ebenmäßiger und frischer?",
+      "weight": 0.8,
+      "answers": [
+        { "id": "gold", "label": "Gold", "color": "#D4AF37", "effects": { "undertone": 1.5 }, "reason": "dir Gold besser steht als Silber" },
+        { "id": "silver", "label": "Silber", "color": "#C0C4CA", "effects": { "undertone": -1.5 }, "reason": "dir Silber besser steht als Gold" }
+      ]
+    },
+    {
+      "id": "white",
+      "kind": "compare",
+      "title": "Welches Weiß lässt dich frischer aussehen?",
+      "help": "Halte ein reinweißes und ein cremefarbenes Shirt oder Blatt Papier unter dein Kinn.",
+      "weight": 1.2,
+      "answers": [
+        { "id": "pure", "label": "Reinweiß", "color": "#FFFFFF", "effects": { "undertone": -1, "intensity": 0.5 }, "reason": "dir Reinweiß besser steht als Creme" },
+        { "id": "cream", "label": "Cremeweiß", "color": "#F3E6CC", "effects": { "undertone": 1, "intensity": -0.5 }, "reason": "dir Cremeweiß besser steht als Reinweiß" }
+      ]
+    },
+    {
+      "id": "peach-rose",
+      "kind": "compare",
+      "title": "Welche dieser zwei Farben lässt dich frischer aussehen?",
+      "help": "Achte auf deine Haut: Wirkt sie ebenmäßig und rosig – oder eher fahl, gelblich oder gerötet?",
+      "weight": 1.5,
+      "answers": [
+        { "id": "peach", "label": "Pfirsich", "color": "#F2A27E", "effects": { "undertone": 1.5 }, "reason": "dich Pfirsich frischer macht als Rosé" },
+        { "id": "rose", "label": "Rosé", "color": "#E39BB4", "effects": { "undertone": -1.5 }, "reason": "dich Rosé frischer macht als Pfirsich" }
+      ]
+    },
+    {
+      "id": "clear-muted",
+      "kind": "compare",
+      "title": "Welches Blau passt besser zu dir?",
+      "help": "Klare Farben lassen manche Menschen strahlen – andere wirken daneben blass. Gedämpfte Farben wirken bei manchen edel, bei anderen grau.",
+      "weight": 1.5,
+      "answers": [
+        { "id": "cobalt", "label": "Kräftiges Kobaltblau", "color": "#1F4FD1", "effects": { "intensity": 1.5, "contrast": 0.5 }, "reason": "dir kräftige, klare Farben stehen" },
+        { "id": "smoke", "label": "Sanftes Rauchblau", "color": "#7D93A8", "effects": { "intensity": -1.5 }, "reason": "dir sanfte, gedämpfte Farben stehen" }
+      ]
+    },
+    {
+      "id": "light-dark",
+      "kind": "compare",
+      "title": "Hell oder dunkel – was steht dir näher am Gesicht?",
+      "help": "Stell dir einen Pullover in beiden Farben vor. Bei welchem ist dein Gesicht der Mittelpunkt?",
+      "weight": 1.2,
+      "answers": [
+        { "id": "light", "label": "Helles Steingrau", "color": "#D8D3CB", "effects": { "lightness": 1.5 }, "reason": "dir helle Farben näher am Gesicht stehen" },
+        { "id": "dark", "label": "Dunkles Espresso", "color": "#3A302B", "effects": { "lightness": -1.5 }, "reason": "dir dunkle Farben näher am Gesicht stehen" }
+      ]
+    },
+    {
+      "id": "black",
+      "kind": "choice",
+      "title": "Wie wirkt Schwarz direkt an deinem Gesicht?",
+      "help": "Denk an einen schwarzen Rollkragen oder ein schwarzes T-Shirt.",
+      "weight": 0.8,
+      "answers": [
+        { "id": "great", "label": "Ich sehe damit stark und klar aus", "swatch": "#111111", "effects": { "contrast": 1.5, "lightness": -0.5, "intensity": 0.5 }, "reason": "dir Schwarz am Gesicht gut steht" },
+        { "id": "ok", "label": "Geht so", "swatch": "#111111", "effects": { "contrast": 0 }, "reason": "Schwarz an dir in Ordnung ist" },
+        { "id": "harsh", "label": "Wirkt hart, ich sehe müde aus", "swatch": "#111111", "effects": { "contrast": -1.2, "lightness": 0.5 }, "reason": "Schwarz an dir eher hart wirkt" }
+      ]
+    },
+    {
+      "id": "compliments",
+      "kind": "choice",
+      "title": "Bei welchen Farben bekommst du die meisten Komplimente?",
+      "help": "Oder: In welchen Farben fühlst du dich am wohlsten?",
+      "weight": 0.6,
+      "answers": [
+        { "id": "pastel", "label": "Zarte Pastelltöne", "swatches": ["#F6C9B8", "#BFD8EE", "#E7D2F0"], "effects": { "lightness": 1.5, "intensity": -0.3 }, "reason": "dir zarte, helle Farben Komplimente bringen" },
+        { "id": "earth", "label": "Erdtöne wie Camel, Olive, Rost", "swatches": ["#B9875A", "#6F6B3A", "#A2502F"], "effects": { "undertone": 1.2, "intensity": -0.8 }, "reason": "dir Erdtöne Komplimente bringen" },
+        { "id": "bright", "label": "Leuchtende Farben", "swatches": ["#E8336D", "#00A6A6", "#FFC20E"], "effects": { "intensity": 1.5 }, "reason": "dir leuchtende Farben Komplimente bringen" },
+        { "id": "deep", "label": "Tiefe, dunkle Farben", "swatches": ["#5B1A2E", "#1D3B33", "#24324F"], "effects": { "lightness": -1.5 }, "reason": "dir tiefe, dunkle Farben Komplimente bringen" },
+        { "id": "cool", "label": "Kühle Blau-, Grau- und Rosétöne", "swatches": ["#7C93B8", "#9AA0A8", "#D3A2B8"], "effects": { "undertone": -1.2 }, "reason": "dir kühle Farben Komplimente bringen" }
+      ]
+    }
+  ]
+}

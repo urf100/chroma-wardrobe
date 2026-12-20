@@ -1,0 +1,2238 @@
+{
+  "$schema": "./schemas/looks.schema.json",
+  "_info": "Beispiel-Looks pro Farbtyp (6 je Typ: Damen/Herren × Alltag/Büro/Abend). Farben stammen aus der Palette des Typs. Optional: photo (url, alt, credit, source, license) mit einem frei lizenzierten Foto, z. B. von Unsplash.",
+  "looks": [
+    {
+      "id": "light-spring-women-casual",
+      "season": "light-spring",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Pfirsich & Helles Taupe",
+      "description": "T-Shirt in Pfirsich, Jeans in Helles Taupe, Sneaker in Helles Taupe und Tasche in Hellcamel. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Pfirsich",
+          "hex": "#F6B897"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        },
+        {
+          "type": "bag",
+          "colorName": "Hellcamel",
+          "hex": "#D1AE80"
+        }
+      ]
+    },
+    {
+      "id": "light-spring-women-office",
+      "season": "light-spring",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Butterblume & Goldbraun",
+      "description": "Bluse in Butterblume, Stoffhose in Goldbraun, Blazer in Hellcamel und Schuhe in Helles Taupe. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Butterblume",
+          "hex": "#F4D86B"
+        },
+        {
+          "type": "pants",
+          "colorName": "Goldbraun",
+          "hex": "#A8784A"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Hellcamel",
+          "hex": "#D1AE80"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        }
+      ]
+    },
+    {
+      "id": "light-spring-women-evening",
+      "season": "light-spring",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Helles Taupe & Mittleres Jeansblau",
+      "description": "Kleid in Helles Taupe, Mantel in Mittleres Jeansblau, Stiefel in Helles Taupe und Tasche in Pfirsich. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        },
+        {
+          "type": "coat",
+          "colorName": "Mittleres Jeansblau",
+          "hex": "#6E8DB8"
+        },
+        {
+          "type": "boots",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        },
+        {
+          "type": "bag",
+          "colorName": "Pfirsich",
+          "hex": "#F6B897"
+        }
+      ]
+    },
+    {
+      "id": "light-spring-men-casual",
+      "season": "light-spring",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Aqua & Hellcamel",
+      "description": "Pullover in Aqua, Chino in Hellcamel, Sneaker in Helles Taupe und Mütze in Pfirsich. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Aqua",
+          "hex": "#7FD3CB"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Hellcamel",
+          "hex": "#D1AE80"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Pfirsich",
+          "hex": "#F6B897"
+        }
+      ]
+    },
+    {
+      "id": "light-spring-men-office",
+      "season": "light-spring",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Butterblume & Hellcamel",
+      "description": "Hemd in Butterblume, Stoffhose in Hellcamel, Blazer in Butterweiß und Schuhe in Helles Taupe. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Butterblume",
+          "hex": "#F4D86B"
+        },
+        {
+          "type": "pants",
+          "colorName": "Hellcamel",
+          "hex": "#D1AE80"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Butterweiß",
+          "hex": "#F7EFCF"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        }
+      ]
+    },
+    {
+      "id": "light-spring-men-evening",
+      "season": "light-spring",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Klares Hellblau & Hellmarine",
+      "description": "T-Shirt in Klares Hellblau, Jeans in Hellmarine, Mantel in Kornblume und Stiefel in Helles Taupe. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Klares Hellblau",
+          "hex": "#8EC3EA"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Hellmarine",
+          "hex": "#4D6A99"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kornblume",
+          "hex": "#7193D3"
+        },
+        {
+          "type": "boots",
+          "colorName": "Helles Taupe",
+          "hex": "#B5A591"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-women-casual",
+      "season": "warm-spring",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Orangekoralle & Warmes Grau",
+      "description": "T-Shirt in Orangekoralle, Jeans in Warmes Grau, Sneaker in Warmes Grau und Tasche in Camel. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Orangekoralle",
+          "hex": "#F26B4A"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        },
+        {
+          "type": "bag",
+          "colorName": "Camel",
+          "hex": "#C19A6B"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-women-office",
+      "season": "warm-spring",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Vanille & Kaffee",
+      "description": "Bluse in Vanille, Stoffhose in Kaffee, Blazer in Mandarine und Schuhe in Warmes Grau. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Vanille",
+          "hex": "#F2E0B0"
+        },
+        {
+          "type": "pants",
+          "colorName": "Kaffee",
+          "hex": "#8A6446"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Mandarine",
+          "hex": "#F5913B"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-women-evening",
+      "season": "warm-spring",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Türkisblau & Tomatenrot",
+      "description": "Kleid in Türkisblau, Mantel in Tomatenrot, Stiefel in Warmes Grau und Tasche in Orangekoralle. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Türkisblau",
+          "hex": "#1E9CB0"
+        },
+        {
+          "type": "coat",
+          "colorName": "Tomatenrot",
+          "hex": "#E04A33"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        },
+        {
+          "type": "bag",
+          "colorName": "Orangekoralle",
+          "hex": "#F26B4A"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-men-casual",
+      "season": "warm-spring",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Camel & Helles Oliv",
+      "description": "Pullover in Camel, Chino in Helles Oliv, Sneaker in Warmes Grau und Mütze in Orangekoralle. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Camel",
+          "hex": "#C19A6B"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Helles Oliv",
+          "hex": "#8F8A4E"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Orangekoralle",
+          "hex": "#F26B4A"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-men-office",
+      "season": "warm-spring",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Grasgrün & Camel",
+      "description": "Hemd in Grasgrün, Stoffhose in Camel, Blazer in Cremeweiß und Schuhe in Warmes Grau. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Grasgrün",
+          "hex": "#6DB33F"
+        },
+        {
+          "type": "pants",
+          "colorName": "Camel",
+          "hex": "#C19A6B"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Cremeweiß",
+          "hex": "#F4E7CE"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        }
+      ]
+    },
+    {
+      "id": "warm-spring-men-evening",
+      "season": "warm-spring",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Vanille & Goldbraun",
+      "description": "T-Shirt in Vanille, Jeans in Goldbraun, Mantel in Hellkhaki und Stiefel in Warmes Grau. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Vanille",
+          "hex": "#F2E0B0"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Goldbraun",
+          "hex": "#9C6B3C"
+        },
+        {
+          "type": "coat",
+          "colorName": "Hellkhaki",
+          "hex": "#BFAE84"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Grau",
+          "hex": "#A39A88"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-women-casual",
+      "season": "clear-spring",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Klares Rot & Warmes Anthrazit",
+      "description": "T-Shirt in Klares Rot, Jeans in Warmes Anthrazit, Sneaker in Warmes Anthrazit und Tasche in Klares Marine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Klares Rot",
+          "hex": "#E8322E"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        },
+        {
+          "type": "bag",
+          "colorName": "Klares Marine",
+          "hex": "#253D73"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-women-office",
+      "season": "clear-spring",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Helles Zitronengelb & Kaffee",
+      "description": "Bluse in Helles Zitronengelb, Stoffhose in Kaffee, Blazer in Mango und Schuhe in Warmes Anthrazit. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Helles Zitronengelb",
+          "hex": "#FFE9A8"
+        },
+        {
+          "type": "pants",
+          "colorName": "Kaffee",
+          "hex": "#6E4B36"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Mango",
+          "hex": "#F7A23B"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-women-evening",
+      "season": "clear-spring",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Elfenbein & Klares Marine",
+      "description": "Kleid in Elfenbein, Mantel in Klares Marine, Stiefel in Warmes Anthrazit und Tasche in Klares Rot. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Elfenbein",
+          "hex": "#F8F0DE"
+        },
+        {
+          "type": "coat",
+          "colorName": "Klares Marine",
+          "hex": "#253D73"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        },
+        {
+          "type": "bag",
+          "colorName": "Klares Rot",
+          "hex": "#E8322E"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-men-casual",
+      "season": "clear-spring",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Zitronengelb & Kaffee",
+      "description": "Pullover in Zitronengelb, Chino in Kaffee, Sneaker in Warmes Anthrazit und Mütze in Klares Rot. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Zitronengelb",
+          "hex": "#F5D63D"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Kaffee",
+          "hex": "#6E4B36"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Klares Rot",
+          "hex": "#E8322E"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-men-office",
+      "season": "clear-spring",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Zitronengelb & Klares Marine",
+      "description": "Hemd in Zitronengelb, Stoffhose in Klares Marine, Blazer in Elfenbein und Schuhe in Warmes Anthrazit. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Zitronengelb",
+          "hex": "#F5D63D"
+        },
+        {
+          "type": "pants",
+          "colorName": "Klares Marine",
+          "hex": "#253D73"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Elfenbein",
+          "hex": "#F8F0DE"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        }
+      ]
+    },
+    {
+      "id": "clear-spring-men-evening",
+      "season": "clear-spring",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Klares Hellbeige & Kaffee",
+      "description": "T-Shirt in Klares Hellbeige, Jeans in Kaffee, Mantel in Camel und Stiefel in Warmes Anthrazit. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Klares Hellbeige",
+          "hex": "#E2CFA8"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Kaffee",
+          "hex": "#6E4B36"
+        },
+        {
+          "type": "coat",
+          "colorName": "Camel",
+          "hex": "#C2965E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3E3B38"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-women-casual",
+      "season": "light-summer",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Puderrosa & Weiches Marine",
+      "description": "T-Shirt in Puderrosa, Jeans in Weiches Marine, Sneaker in Weiches Marine und Tasche in Taubengrau. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Puderrosa",
+          "hex": "#E8C4CC"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "bag",
+          "colorName": "Taubengrau",
+          "hex": "#9A9CA3"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-women-office",
+      "season": "light-summer",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Himmelblau & Weiches Marine",
+      "description": "Bluse in Himmelblau, Stoffhose in Weiches Marine, Blazer in Periwinkle und Schuhe in Weiches Marine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Himmelblau",
+          "hex": "#9EC3E6"
+        },
+        {
+          "type": "pants",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Periwinkle",
+          "hex": "#9AA5DE"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-women-evening",
+      "season": "light-summer",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Puderrosa & Kühles Mint",
+      "description": "Kleid in Puderrosa, Mantel in Kühles Mint, Stiefel in Weiches Marine und Tasche in Rosé. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Puderrosa",
+          "hex": "#E8C4CC"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kühles Mint",
+          "hex": "#A9D9CF"
+        },
+        {
+          "type": "boots",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "bag",
+          "colorName": "Rosé",
+          "hex": "#E5A9B6"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-men-casual",
+      "season": "light-summer",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Lavendel & Weiches Marine",
+      "description": "Pullover in Lavendel, Chino in Weiches Marine, Sneaker in Weiches Marine und Mütze in Puderrosa. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Lavendel",
+          "hex": "#B9A8D6"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Puderrosa",
+          "hex": "#E8C4CC"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-men-office",
+      "season": "light-summer",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Flieder & Taubengrau",
+      "description": "Hemd in Flieder, Stoffhose in Taubengrau, Blazer in Kühles Graubeige und Schuhe in Weiches Marine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Flieder",
+          "hex": "#C6A9D1"
+        },
+        {
+          "type": "pants",
+          "colorName": "Taubengrau",
+          "hex": "#9A9CA3"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Kühles Graubeige",
+          "hex": "#C9C2BB"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        }
+      ]
+    },
+    {
+      "id": "light-summer-men-evening",
+      "season": "light-summer",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Rosé & Weiche Erdbeere",
+      "description": "T-Shirt in Rosé, Jeans in Weiche Erdbeere, Mantel in Weiche Wassermelone und Stiefel in Weiches Marine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Rosé",
+          "hex": "#E5A9B6"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Weiche Erdbeere",
+          "hex": "#DC6B7F"
+        },
+        {
+          "type": "coat",
+          "colorName": "Weiche Wassermelone",
+          "hex": "#E88A9A"
+        },
+        {
+          "type": "boots",
+          "colorName": "Weiches Marine",
+          "hex": "#4E5F7E"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-women-casual",
+      "season": "cool-summer",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Himbeere & Kühles Marine",
+      "description": "T-Shirt in Himbeere, Jeans in Kühles Marine, Sneaker in Kühles Marine und Tasche in Schiefergrau. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Himbeere",
+          "hex": "#C2456E"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "bag",
+          "colorName": "Schiefergrau",
+          "hex": "#6B707A"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-women-office",
+      "season": "cool-summer",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Himmelblau & Kühles Marine",
+      "description": "Bluse in Himmelblau, Stoffhose in Kühles Marine, Blazer in Taubenblau und Schuhe in Kühles Marine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Himmelblau",
+          "hex": "#7FAEDB"
+        },
+        {
+          "type": "pants",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Taubenblau",
+          "hex": "#6E84A3"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-women-evening",
+      "season": "cool-summer",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Meergrün & Himbeere",
+      "description": "Kleid in Meergrün, Mantel in Himbeere, Stiefel in Kühles Marine und Tasche in Kirschrosa. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Meergrün",
+          "hex": "#5E9E95"
+        },
+        {
+          "type": "coat",
+          "colorName": "Himbeere",
+          "hex": "#C2456E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "bag",
+          "colorName": "Kirschrosa",
+          "hex": "#D45D7E"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-men-casual",
+      "season": "cool-summer",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Lavendel & Kühles Marine",
+      "description": "Pullover in Lavendel, Chino in Kühles Marine, Sneaker in Kühles Marine und Mütze in Himbeere. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Lavendel",
+          "hex": "#A89BD0"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Himbeere",
+          "hex": "#C2456E"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-men-office",
+      "season": "cool-summer",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Weiche Pflaume & Schiefergrau",
+      "description": "Hemd in Weiche Pflaume, Stoffhose in Schiefergrau, Blazer in Hellgrau und Schuhe in Kühles Marine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Weiche Pflaume",
+          "hex": "#8A5C82"
+        },
+        {
+          "type": "pants",
+          "colorName": "Schiefergrau",
+          "hex": "#6B707A"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Hellgrau",
+          "hex": "#C4C7CC"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        }
+      ]
+    },
+    {
+      "id": "cool-summer-men-evening",
+      "season": "cool-summer",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Rosé & Kühles Kirschrot",
+      "description": "T-Shirt in Rosé, Jeans in Kühles Kirschrot, Mantel in Kirschrosa und Stiefel in Kühles Marine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Rosé",
+          "hex": "#E0A3B5"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Kühles Kirschrot",
+          "hex": "#B0304E"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kirschrosa",
+          "hex": "#D45D7E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Kühles Marine",
+          "hex": "#2F3E5C"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-women-casual",
+      "season": "soft-summer",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Altrosa & Graumarine",
+      "description": "T-Shirt in Altrosa, Jeans in Graumarine, Sneaker in Graumarine und Tasche in Dunkles Taupe. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Altrosa",
+          "hex": "#C89A9C"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        },
+        {
+          "type": "bag",
+          "colorName": "Dunkles Taupe",
+          "hex": "#5E5655"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-women-office",
+      "season": "soft-summer",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Altrosa & Gedeckte Beere",
+      "description": "Bluse in Altrosa, Stoffhose in Gedeckte Beere, Blazer in Rosenholz und Schuhe in Graumarine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Altrosa",
+          "hex": "#C89A9C"
+        },
+        {
+          "type": "pants",
+          "colorName": "Gedeckte Beere",
+          "hex": "#8A4E62"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Rosenholz",
+          "hex": "#A97A7F"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-women-evening",
+      "season": "soft-summer",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Gedecktes Seegrün & Mauvebraun",
+      "description": "Kleid in Gedecktes Seegrün, Mantel in Mauvebraun, Stiefel in Graumarine und Tasche in Altrosa. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Gedecktes Seegrün",
+          "hex": "#6E9A90"
+        },
+        {
+          "type": "coat",
+          "colorName": "Mauvebraun",
+          "hex": "#7F6A6C"
+        },
+        {
+          "type": "boots",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        },
+        {
+          "type": "bag",
+          "colorName": "Altrosa",
+          "hex": "#C89A9C"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-men-casual",
+      "season": "soft-summer",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Altrosa & Gedeckte Pflaume",
+      "description": "Pullover in Altrosa, Chino in Gedeckte Pflaume, Sneaker in Graumarine und Mütze in Mauve. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Altrosa",
+          "hex": "#C89A9C"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Gedeckte Pflaume",
+          "hex": "#7A5A70"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Mauve",
+          "hex": "#A68597"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-men-office",
+      "season": "soft-summer",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Salbei & Dunkles Taupe",
+      "description": "Hemd in Salbei, Stoffhose in Dunkles Taupe, Blazer in Steinweiß und Schuhe in Graumarine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Salbei",
+          "hex": "#9CAA9A"
+        },
+        {
+          "type": "pants",
+          "colorName": "Dunkles Taupe",
+          "hex": "#5E5655"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Steinweiß",
+          "hex": "#E6E2DC"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        }
+      ]
+    },
+    {
+      "id": "soft-summer-men-evening",
+      "season": "soft-summer",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Mauve & Gedeckte Beere",
+      "description": "T-Shirt in Mauve, Jeans in Gedeckte Beere, Mantel in Gedeckte Himbeere und Stiefel in Graumarine. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Mauve",
+          "hex": "#A68597"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Gedeckte Beere",
+          "hex": "#8A4E62"
+        },
+        {
+          "type": "coat",
+          "colorName": "Gedeckte Himbeere",
+          "hex": "#A9586E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Graumarine",
+          "hex": "#44516A"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-women-casual",
+      "season": "soft-autumn",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Gedeckter Lachs & Weiches Mokka",
+      "description": "T-Shirt in Gedeckter Lachs, Jeans in Weiches Mokka, Sneaker in Weiches Mokka und Tasche in Khaki. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Gedeckter Lachs",
+          "hex": "#D49A82"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        },
+        {
+          "type": "bag",
+          "colorName": "Khaki",
+          "hex": "#8F8A62"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-women-office",
+      "season": "soft-autumn",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Gedeckter Pfirsich & Weicher Kaffee",
+      "description": "Bluse in Gedeckter Pfirsich, Stoffhose in Weicher Kaffee, Blazer in Gedecktes Camel und Schuhe in Weiches Mokka. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Gedeckter Pfirsich",
+          "hex": "#E0B49A"
+        },
+        {
+          "type": "pants",
+          "colorName": "Weicher Kaffee",
+          "hex": "#7A5F4B"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Gedecktes Camel",
+          "hex": "#B49773"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-women-evening",
+      "season": "soft-autumn",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Warmes Taupe & Warmes Graumarine",
+      "description": "Kleid in Warmes Taupe, Mantel in Warmes Graumarine, Stiefel in Weiches Mokka und Tasche in Gedeckter Lachs. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Warmes Taupe",
+          "hex": "#A69986"
+        },
+        {
+          "type": "coat",
+          "colorName": "Warmes Graumarine",
+          "hex": "#4E5866"
+        },
+        {
+          "type": "boots",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        },
+        {
+          "type": "bag",
+          "colorName": "Gedeckter Lachs",
+          "hex": "#D49A82"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-men-casual",
+      "season": "soft-autumn",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Warmes Salbei & Weiches Mittelbraun",
+      "description": "Pullover in Warmes Salbei, Chino in Weiches Mittelbraun, Sneaker in Weiches Mokka und Mütze in Gedeckter Lachs. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Warmes Salbei",
+          "hex": "#9DA37E"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Weiches Mittelbraun",
+          "hex": "#8A6E55"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Gedeckter Lachs",
+          "hex": "#D49A82"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-men-office",
+      "season": "soft-autumn",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Weicher Senf & Khaki",
+      "description": "Hemd in Weicher Senf, Stoffhose in Khaki, Blazer in Ecru und Schuhe in Weiches Mokka. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Weicher Senf",
+          "hex": "#C4A55A"
+        },
+        {
+          "type": "pants",
+          "colorName": "Khaki",
+          "hex": "#8F8A62"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Ecru",
+          "hex": "#E5D8BF"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        }
+      ]
+    },
+    {
+      "id": "soft-autumn-men-evening",
+      "season": "soft-autumn",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Weicher Senf & Weiches Moos",
+      "description": "T-Shirt in Weicher Senf, Jeans in Weiches Moos, Mantel in Warmes Salbei und Stiefel in Weiches Mokka. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Weicher Senf",
+          "hex": "#C4A55A"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Weiches Moos",
+          "hex": "#6E7350"
+        },
+        {
+          "type": "coat",
+          "colorName": "Warmes Salbei",
+          "hex": "#9DA37E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Weiches Mokka",
+          "hex": "#6B5A4C"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-women-casual",
+      "season": "warm-autumn",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Rostrot & Warmes Grau",
+      "description": "T-Shirt in Rostrot, Jeans in Warmes Grau, Sneaker in Warmes Grau und Tasche in Khaki. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Rostrot",
+          "hex": "#A65C3D"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        },
+        {
+          "type": "bag",
+          "colorName": "Khaki",
+          "hex": "#8F8A62"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-women-office",
+      "season": "warm-autumn",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Senfgelb & Braun",
+      "description": "Bluse in Senfgelb, Stoffhose in Braun, Blazer in Kürbis und Schuhe in Warmes Grau. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Senfgelb",
+          "hex": "#C49A2C"
+        },
+        {
+          "type": "pants",
+          "colorName": "Braun",
+          "hex": "#72533E"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Kürbis",
+          "hex": "#C86A2A"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-women-evening",
+      "season": "warm-autumn",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Warmes Taupe & Marineblau",
+      "description": "Kleid in Warmes Taupe, Mantel in Marineblau, Stiefel in Warmes Grau und Tasche in Rostrot. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Warmes Taupe",
+          "hex": "#A69986"
+        },
+        {
+          "type": "coat",
+          "colorName": "Marineblau",
+          "hex": "#263346"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        },
+        {
+          "type": "bag",
+          "colorName": "Rostrot",
+          "hex": "#A65C3D"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-men-casual",
+      "season": "warm-autumn",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Camel & Olivgrün",
+      "description": "Pullover in Camel, Chino in Olivgrün, Sneaker in Warmes Grau und Mütze in Cognac. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Camel",
+          "hex": "#B18A5E"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Olivgrün",
+          "hex": "#656749"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Cognac",
+          "hex": "#A36132"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-men-office",
+      "season": "warm-autumn",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Senfgelb & Khaki",
+      "description": "Hemd in Senfgelb, Stoffhose in Khaki, Blazer in Warmes Elfenbein und Schuhe in Warmes Grau. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Senfgelb",
+          "hex": "#C49A2C"
+        },
+        {
+          "type": "pants",
+          "colorName": "Khaki",
+          "hex": "#8F8A62"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Warmes Elfenbein",
+          "hex": "#EFE3C8"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        }
+      ]
+    },
+    {
+      "id": "warm-autumn-men-evening",
+      "season": "warm-autumn",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Senfgelb & Olivgrün",
+      "description": "T-Shirt in Senfgelb, Jeans in Olivgrün, Mantel in Khaki und Stiefel in Warmes Grau. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Senfgelb",
+          "hex": "#C49A2C"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Olivgrün",
+          "hex": "#656749"
+        },
+        {
+          "type": "coat",
+          "colorName": "Khaki",
+          "hex": "#8F8A62"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Grau",
+          "hex": "#77736B"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-women-casual",
+      "season": "deep-autumn",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Burgund & Warmes Anthrazit",
+      "description": "T-Shirt in Burgund, Jeans in Warmes Anthrazit, Sneaker in Warmes Anthrazit und Tasche in Dunkles Oliv. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Burgund",
+          "hex": "#7B2D3A"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        },
+        {
+          "type": "bag",
+          "colorName": "Dunkles Oliv",
+          "hex": "#4A4A2E"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-women-office",
+      "season": "deep-autumn",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Tiefes Camel & Mahagoni",
+      "description": "Bluse in Tiefes Camel, Stoffhose in Mahagoni, Blazer in Ziegelrot und Schuhe in Warmes Anthrazit. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Tiefes Camel",
+          "hex": "#9E7447"
+        },
+        {
+          "type": "pants",
+          "colorName": "Mahagoni",
+          "hex": "#6A3324"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Ziegelrot",
+          "hex": "#A0472E"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-women-evening",
+      "season": "deep-autumn",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Cremeweiß & Warmes Indigo",
+      "description": "Kleid in Cremeweiß, Mantel in Warmes Indigo, Stiefel in Warmes Anthrazit und Tasche in Burgund. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Cremeweiß",
+          "hex": "#F1E6D0"
+        },
+        {
+          "type": "coat",
+          "colorName": "Warmes Indigo",
+          "hex": "#2D3A55"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        },
+        {
+          "type": "bag",
+          "colorName": "Burgund",
+          "hex": "#7B2D3A"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-men-casual",
+      "season": "deep-autumn",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Tiefes Camel & Tiefes Smaragd",
+      "description": "Pullover in Tiefes Camel, Chino in Tiefes Smaragd, Sneaker in Warmes Anthrazit und Mütze in Burgund. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Tiefes Camel",
+          "hex": "#9E7447"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Tiefes Smaragd",
+          "hex": "#1E5B47"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Burgund",
+          "hex": "#7B2D3A"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-men-office",
+      "season": "deep-autumn",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Goldocker & Dunkles Oliv",
+      "description": "Hemd in Goldocker, Stoffhose in Dunkles Oliv, Blazer in Ecru und Schuhe in Warmes Anthrazit. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Goldocker",
+          "hex": "#B8862E"
+        },
+        {
+          "type": "pants",
+          "colorName": "Dunkles Oliv",
+          "hex": "#4A4A2E"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Ecru",
+          "hex": "#E3D4B8"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        }
+      ]
+    },
+    {
+      "id": "deep-autumn-men-evening",
+      "season": "deep-autumn",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Goldocker & Tiefes Cognac",
+      "description": "T-Shirt in Goldocker, Jeans in Tiefes Cognac, Mantel in Tiefes Camel und Stiefel in Warmes Anthrazit. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Goldocker",
+          "hex": "#B8862E"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Tiefes Cognac",
+          "hex": "#8E4E24"
+        },
+        {
+          "type": "coat",
+          "colorName": "Tiefes Camel",
+          "hex": "#9E7447"
+        },
+        {
+          "type": "boots",
+          "colorName": "Warmes Anthrazit",
+          "hex": "#3A3633"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-women-casual",
+      "season": "deep-winter",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Kirschrot & Schwarz",
+      "description": "T-Shirt in Kirschrot, Jeans in Schwarz, Sneaker in Schwarz und Tasche in Tiefes Marine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Kirschrot",
+          "hex": "#B3122E"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Tiefes Marine",
+          "hex": "#1B2440"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-women-office",
+      "season": "deep-winter",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Echtrot & Dunkles Mahagoni",
+      "description": "Bluse in Echtrot, Stoffhose in Dunkles Mahagoni, Blazer in Tiefes Fuchsia und Schuhe in Schwarz. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Echtrot",
+          "hex": "#C8102E"
+        },
+        {
+          "type": "pants",
+          "colorName": "Dunkles Mahagoni",
+          "hex": "#4A2228"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Tiefes Fuchsia",
+          "hex": "#A3185E"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-women-evening",
+      "season": "deep-winter",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Tiefe Beere & Kühles Flaschengrün",
+      "description": "Kleid in Tiefe Beere, Mantel in Kühles Flaschengrün, Stiefel in Schwarz und Tasche in Kirschrot. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Tiefe Beere",
+          "hex": "#7A1A45"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kühles Flaschengrün",
+          "hex": "#10483C"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Kirschrot",
+          "hex": "#B3122E"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-men-casual",
+      "season": "deep-winter",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Amethyst & Tiefes Marine",
+      "description": "Pullover in Amethyst, Chino in Tiefes Marine, Sneaker in Schwarz und Mütze in Kirschrot. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Amethyst",
+          "hex": "#6A3D8C"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Tiefes Marine",
+          "hex": "#1B2440"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Kirschrot",
+          "hex": "#B3122E"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-men-office",
+      "season": "deep-winter",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Amethyst & Tiefes Marine",
+      "description": "Hemd in Amethyst, Stoffhose in Tiefes Marine, Blazer in Dunkelgrau und Schuhe in Schwarz. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Amethyst",
+          "hex": "#6A3D8C"
+        },
+        {
+          "type": "pants",
+          "colorName": "Tiefes Marine",
+          "hex": "#1B2440"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Dunkelgrau",
+          "hex": "#4A4C52"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "deep-winter-men-evening",
+      "season": "deep-winter",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Smaragd & Kühles Tannengrün",
+      "description": "T-Shirt in Smaragd, Jeans in Kühles Tannengrün, Mantel in Kiefer und Stiefel in Schwarz. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Smaragd",
+          "hex": "#0E7C5B"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Kühles Tannengrün",
+          "hex": "#133B32"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kiefer",
+          "hex": "#1E4D45"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-women-casual",
+      "season": "cool-winter",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Königsblau & Schwarz",
+      "description": "T-Shirt in Königsblau, Jeans in Schwarz, Sneaker in Schwarz und Tasche in Marine. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Königsblau",
+          "hex": "#2C4FA3"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Marine",
+          "hex": "#1F2D5A"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-women-office",
+      "season": "cool-winter",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Kühles Pink & Kühles Beerenrot",
+      "description": "Bluse in Kühles Pink, Stoffhose in Kühles Beerenrot, Blazer in Himbeere und Schuhe in Schwarz. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Kühles Pink",
+          "hex": "#D9337A"
+        },
+        {
+          "type": "pants",
+          "colorName": "Kühles Beerenrot",
+          "hex": "#7A1F4E"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Himbeere",
+          "hex": "#C2185B"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-women-evening",
+      "season": "cool-winter",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Kühles Petrol & Kühles Kirschrot",
+      "description": "Kleid in Kühles Petrol, Mantel in Kühles Kirschrot, Stiefel in Schwarz und Tasche in Königsblau. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Kühles Petrol",
+          "hex": "#00756F"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kühles Kirschrot",
+          "hex": "#B0153F"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Königsblau",
+          "hex": "#2C4FA3"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-men-casual",
+      "season": "cool-winter",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Fuchsia & Marine",
+      "description": "Pullover in Fuchsia, Chino in Marine, Sneaker in Schwarz und Mütze in Königsblau. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Fuchsia",
+          "hex": "#C1317A"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Marine",
+          "hex": "#1F2D5A"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Königsblau",
+          "hex": "#2C4FA3"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-men-office",
+      "season": "cool-winter",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Smaragd & Marine",
+      "description": "Hemd in Smaragd, Stoffhose in Marine, Blazer in Silbergrau und Schuhe in Schwarz. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Smaragd",
+          "hex": "#009473"
+        },
+        {
+          "type": "pants",
+          "colorName": "Marine",
+          "hex": "#1F2D5A"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Silbergrau",
+          "hex": "#B9BCC1"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "cool-winter-men-evening",
+      "season": "cool-winter",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Ton in Ton: Smaragd & Kühle Kiefer",
+      "description": "T-Shirt in Smaragd, Jeans in Kühle Kiefer, Mantel in Kühle Jade und Stiefel in Schwarz. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Smaragd",
+          "hex": "#009473"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Kühle Kiefer",
+          "hex": "#1B5E57"
+        },
+        {
+          "type": "coat",
+          "colorName": "Kühle Jade",
+          "hex": "#2E8B7A"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-women-casual",
+      "season": "clear-winter",
+      "gender": "women",
+      "occasion": "casual",
+      "title": "Ruhig mit Farbtupfer: Leuchtendes Pink & Schwarz",
+      "description": "T-Shirt in Leuchtendes Pink, Jeans in Schwarz, Sneaker in Schwarz und Tasche in Anthrazit. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Leuchtendes Pink",
+          "hex": "#E0218A"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Anthrazit",
+          "hex": "#2F3035"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-women-office",
+      "season": "clear-winter",
+      "gender": "women",
+      "occasion": "office",
+      "title": "Ton in Ton: Klare Wassermelone & Kirschrot",
+      "description": "Bluse in Klare Wassermelone, Stoffhose in Kirschrot, Blazer in Echtrot und Schuhe in Schwarz. Abstufungen einer Farbe wirken edel und ruhig.",
+      "rule": "tonal",
+      "items": [
+        {
+          "type": "blouse",
+          "colorName": "Klare Wassermelone",
+          "hex": "#F0466E"
+        },
+        {
+          "type": "pants",
+          "colorName": "Kirschrot",
+          "hex": "#B3122E"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Echtrot",
+          "hex": "#D2042D"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-women-evening",
+      "season": "clear-winter",
+      "gender": "women",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Kühles Zitronengelb & Tiefes Indigo",
+      "description": "Kleid in Kühles Zitronengelb, Mantel in Tiefes Indigo, Stiefel in Schwarz und Tasche in Leuchtendes Pink. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "dress",
+          "colorName": "Kühles Zitronengelb",
+          "hex": "#F4EA3B"
+        },
+        {
+          "type": "coat",
+          "colorName": "Tiefes Indigo",
+          "hex": "#2D2A6E"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "bag",
+          "colorName": "Leuchtendes Pink",
+          "hex": "#E0218A"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-men-casual",
+      "season": "clear-winter",
+      "gender": "men",
+      "occasion": "casual",
+      "title": "Farbnachbarn: Leuchtendes Pink & Klares Marine",
+      "description": "Pullover in Leuchtendes Pink, Chino in Klares Marine, Sneaker in Schwarz und Mütze in Kobaltblau. Nachbarfarben im Farbkreis wirken harmonisch und trotzdem lebendig.",
+      "rule": "analog",
+      "items": [
+        {
+          "type": "sweater",
+          "colorName": "Leuchtendes Pink",
+          "hex": "#E0218A"
+        },
+        {
+          "type": "chinos",
+          "colorName": "Klares Marine",
+          "hex": "#1F2E6E"
+        },
+        {
+          "type": "sneakers",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "beanie",
+          "colorName": "Kobaltblau",
+          "hex": "#0047AB"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-men-office",
+      "season": "clear-winter",
+      "gender": "men",
+      "occasion": "office",
+      "title": "Ruhig mit Farbtupfer: Kühles Zitronengelb & Anthrazit",
+      "description": "Hemd in Kühles Zitronengelb, Stoffhose in Anthrazit, Blazer in Kühles Hellgrau und Schuhe in Schwarz. Die ruhige Basis lässt die Akzentfarbe nah am Gesicht leuchten.",
+      "rule": "neutralAccent",
+      "items": [
+        {
+          "type": "shirt",
+          "colorName": "Kühles Zitronengelb",
+          "hex": "#F4EA3B"
+        },
+        {
+          "type": "pants",
+          "colorName": "Anthrazit",
+          "hex": "#2F3035"
+        },
+        {
+          "type": "blazer",
+          "colorName": "Kühles Hellgrau",
+          "hex": "#C4C7CC"
+        },
+        {
+          "type": "shoes",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "clear-winter-men-evening",
+      "season": "clear-winter",
+      "gender": "men",
+      "occasion": "evening",
+      "title": "Mutiger Kontrast: Eisminze & Schwarz",
+      "description": "T-Shirt in Eisminze, Jeans in Schwarz, Mantel in Eisrosa und Stiefel in Schwarz. Gegensätze beleben sich – ein ruhiger Ton hält sie zusammen.",
+      "rule": "complementary",
+      "items": [
+        {
+          "type": "t-shirt",
+          "colorName": "Eisminze",
+          "hex": "#CFEDE4"
+        },
+        {
+          "type": "jeans",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        },
+        {
+          "type": "coat",
+          "colorName": "Eisrosa",
+          "hex": "#F5D3E4"
+        },
+        {
+          "type": "boots",
+          "colorName": "Schwarz",
+          "hex": "#111111"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4951 @@
+{
+  "$schema": "./schemas/products.schema.json",
+  "_info": "⚠ BEISPIELDATEN: Hex-Werte, Preise und Links sind PLATZHALTER (placeholder: true). Bitte mit den echten Produktseiten abgleichen und dann placeholder entfernen. seasonTypes = Farbtypen, für die das Produkt kuratiert empfohlen wird; die App prüft zusätzlich selbst per Farbabstand (ΔE2000). gender: women | men | unisex.",
+  "products": [
+    {
+      "id": "cs-classic-organic-tee-unisex-optical-white",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Optical White",
+      "hex": "#F4F2EC",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Optical%20White",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-winter",
+        "light-spring",
+        "light-summer",
+        "soft-summer",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-ivory-white",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Ivory White",
+      "hex": "#EFE6D2",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Ivory%20White",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-deep-black",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Deep%20Black",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-navy-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Navy%20Blue",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-heather-grey",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Heather Grey",
+      "hex": "#A7A7A5",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Heather%20Grey",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-burgundy",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Burgundy",
+      "hex": "#6B2234",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Burgundy",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-seaweed-green",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Seaweed Green",
+      "hex": "#55613F",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Seaweed%20Green",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-lavender",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Lavender",
+      "hex": "#B8A9D4",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Lavender",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-faded-pink",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Faded Pink",
+      "hex": "#E8B9B9",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Faded%20Pink",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-ocean-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Ocean Blue",
+      "hex": "#2D6E93",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Ocean%20Blue",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-sky-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Sky Blue",
+      "hex": "#9EC3E3",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Sky%20Blue",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-coral-orange",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Coral Orange",
+      "hex": "#F0805E",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Coral%20Orange",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-rust-red",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Rust Red",
+      "hex": "#A24B2D",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Rust%20Red",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "soft-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-emerald-green",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Emerald Green",
+      "hex": "#0B7A5B",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Emerald%20Green",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-burned-yellow",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Burned Yellow",
+      "hex": "#C59A2F",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Burned%20Yellow",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-cobalt-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Cobalt Blue",
+      "hex": "#1F4FD1",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Cobalt%20Blue",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-light-mint",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Light Mint",
+      "hex": "#B6E0C8",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Light%20Mint",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-lemon-yellow",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Lemon Yellow",
+      "hex": "#F4E27A",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Lemon%20Yellow",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-apricot",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Apricot",
+      "hex": "#F7B57A",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Apricot",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-tee-unisex-aqua",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Tee",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "unisex",
+      "colorName": "Aqua",
+      "hex": "#5CC6C0",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Tee%20Aqua",
+      "priceEUR": 30,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "light-summer",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-oyster-grey",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Oyster Grey",
+      "hex": "#B9B3A8",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Oyster%20Grey",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-navy-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Navy%20Blue",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-dusty-olive",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Dusty%20Olive",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-purple-jam",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Purple Jam",
+      "hex": "#5B2D55",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Purple%20Jam",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-royal-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Royal Blue",
+      "hex": "#2346B5",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Royal%20Blue",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-rust-red",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Rust Red",
+      "hex": "#A24B2D",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Rust%20Red",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "soft-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-desert-sand",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Desert Sand",
+      "hex": "#D3BE9C",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Desert%20Sand",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-stone-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Stone Blue",
+      "hex": "#7D93A8",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Stone%20Blue",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-raspberry-pink",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Raspberry Pink",
+      "hex": "#C83A74",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Raspberry%20Pink",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-summer",
+        "cool-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-organic-hoodie-unisex-forest-green",
+      "brand": "colorful-standard",
+      "name": "Classic Organic Hoodie",
+      "category": "top",
+      "type": "hoodie",
+      "gender": "unisex",
+      "colorName": "Forest Green",
+      "hex": "#2E4B3A",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Organic%20Hoodie%20Forest%20Green",
+      "priceEUR": 85,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-charcoal",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Charcoal",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-navy-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Navy%20Blue",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-burgundy",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Burgundy",
+      "hex": "#6B2234",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Burgundy",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-camel",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Camel",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-dusty-mauve",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Dusty Mauve",
+      "hex": "#A98A99",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Dusty%20Mauve",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-deep-teal",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Deep Teal",
+      "hex": "#145A5A",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Deep%20Teal",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-soft-peach",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Soft Peach",
+      "hex": "#F4BE9D",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Soft%20Peach",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "soft-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-emerald-green",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Emerald Green",
+      "hex": "#0B7A5B",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Emerald%20Green",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-classic-merino-crew-unisex-powder-blue",
+      "brand": "colorful-standard",
+      "name": "Classic Merino Crew",
+      "category": "top",
+      "type": "sweater",
+      "gender": "unisex",
+      "colorName": "Powder Blue",
+      "hex": "#BFD2E6",
+      "url": "https://colorfulstandard.com/search?q=Classic%20Merino%20Crew%20Powder%20Blue",
+      "priceEUR": 110,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-heather-grey",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Heather Grey",
+      "hex": "#A7A7A5",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Heather%20Grey",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-navy-blue",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Navy%20Blue",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-deep-black",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Deep%20Black",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-dusty-olive",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Dusty%20Olive",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-warm-taupe",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Warm Taupe",
+      "hex": "#9C8B78",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Warm%20Taupe",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-sweatpants-unisex-chocolate",
+      "brand": "colorful-standard",
+      "name": "Organic Sweatpants",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "unisex",
+      "colorName": "Chocolate",
+      "hex": "#4E3326",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Sweatpants%20Chocolate",
+      "priceEUR": 75,
+      "tags": [
+        "bio",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-coral-orange",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Coral Orange",
+      "hex": "#F0805E",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Coral%20Orange",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-emerald-green",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Emerald Green",
+      "hex": "#0B7A5B",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Emerald%20Green",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-burned-yellow",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Burned Yellow",
+      "hex": "#C59A2F",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Burned%20Yellow",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-lavender",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Lavender",
+      "hex": "#B8A9D4",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Lavender",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-navy-blue",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Navy%20Blue",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-burgundy",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Burgundy",
+      "hex": "#6B2234",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Burgundy",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-true-red",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "True Red",
+      "hex": "#C8102E",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20True%20Red",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-merino-beanie-unisex-sky-blue",
+      "brand": "colorful-standard",
+      "name": "Merino Beanie",
+      "category": "accessory",
+      "type": "beanie",
+      "gender": "unisex",
+      "colorName": "Sky Blue",
+      "hex": "#9EC3E3",
+      "url": "https://colorfulstandard.com/search?q=Merino%20Beanie%20Sky%20Blue",
+      "priceEUR": 35,
+      "tags": [
+        "merino"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-oversized-shirt-unisex-ivory-white",
+      "brand": "colorful-standard",
+      "name": "Organic Oversized Shirt",
+      "category": "top",
+      "type": "shirt",
+      "gender": "unisex",
+      "colorName": "Ivory White",
+      "hex": "#EFE6D2",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Oversized%20Shirt%20Ivory%20White",
+      "priceEUR": 70,
+      "tags": [
+        "bio"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-oversized-shirt-unisex-sky-blue",
+      "brand": "colorful-standard",
+      "name": "Organic Oversized Shirt",
+      "category": "top",
+      "type": "shirt",
+      "gender": "unisex",
+      "colorName": "Sky Blue",
+      "hex": "#9EC3E3",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Oversized%20Shirt%20Sky%20Blue",
+      "priceEUR": 70,
+      "tags": [
+        "bio"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-oversized-shirt-unisex-sage-green",
+      "brand": "colorful-standard",
+      "name": "Organic Oversized Shirt",
+      "category": "top",
+      "type": "shirt",
+      "gender": "unisex",
+      "colorName": "Sage Green",
+      "hex": "#9DA88A",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Oversized%20Shirt%20Sage%20Green",
+      "priceEUR": 70,
+      "tags": [
+        "bio"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-oversized-shirt-unisex-faded-pink",
+      "brand": "colorful-standard",
+      "name": "Organic Oversized Shirt",
+      "category": "top",
+      "type": "shirt",
+      "gender": "unisex",
+      "colorName": "Faded Pink",
+      "hex": "#E8B9B9",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Oversized%20Shirt%20Faded%20Pink",
+      "priceEUR": 70,
+      "tags": [
+        "bio"
+      ],
+      "seasonTypes": [
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "cs-organic-oversized-shirt-unisex-stone-blue",
+      "brand": "colorful-standard",
+      "name": "Organic Oversized Shirt",
+      "category": "top",
+      "type": "shirt",
+      "gender": "unisex",
+      "colorName": "Stone Blue",
+      "hex": "#7D93A8",
+      "url": "https://colorfulstandard.com/search?q=Organic%20Oversized%20Shirt%20Stone%20Blue",
+      "priceEUR": 70,
+      "tags": [
+        "bio"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-straight-fit-damen-mid-blue-denim",
+      "brand": "armedangels",
+      "name": "Jeans Straight Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "women",
+      "colorName": "Mid Blue Denim",
+      "hex": "#5C7FA6",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Straight%20Fit%20Mid%20Blue%20Denim",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "soft-summer",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-straight-fit-damen-light-blue-denim",
+      "brand": "armedangels",
+      "name": "Jeans Straight Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "women",
+      "colorName": "Light Blue Denim",
+      "hex": "#93AECB",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Straight%20Fit%20Light%20Blue%20Denim",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-straight-fit-damen-dark-blue-denim",
+      "brand": "armedangels",
+      "name": "Jeans Straight Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "women",
+      "colorName": "Dark Blue Denim",
+      "hex": "#2C3A55",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Straight%20Fit%20Dark%20Blue%20Denim",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-straight-fit-damen-ecru",
+      "brand": "armedangels",
+      "name": "Jeans Straight Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "women",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Straight%20Fit%20Ecru",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-straight-fit-damen-deep-black",
+      "brand": "armedangels",
+      "name": "Jeans Straight Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Straight%20Fit%20Deep%20Black",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-regular-fit-herren-mid-blue-denim",
+      "brand": "armedangels",
+      "name": "Jeans Regular Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "men",
+      "colorName": "Mid Blue Denim",
+      "hex": "#5C7FA6",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Regular%20Fit%20Mid%20Blue%20Denim",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "soft-summer",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-regular-fit-herren-dark-blue-denim",
+      "brand": "armedangels",
+      "name": "Jeans Regular Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "men",
+      "colorName": "Dark Blue Denim",
+      "hex": "#2C3A55",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Regular%20Fit%20Dark%20Blue%20Denim",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-regular-fit-herren-deep-black",
+      "brand": "armedangels",
+      "name": "Jeans Regular Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "men",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Regular%20Fit%20Deep%20Black",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-jeans-regular-fit-herren-indigo",
+      "brand": "armedangels",
+      "name": "Jeans Regular Fit",
+      "category": "bottom",
+      "type": "jeans",
+      "gender": "men",
+      "colorName": "Indigo",
+      "hex": "#2E3A63",
+      "url": "https://www.armedangels.com/de-de/search?q=Jeans%20Regular%20Fit%20Indigo",
+      "priceEUR": 120,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-terracotta",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Terracotta",
+      "hex": "#B5603C",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Terracotta",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-sage-green",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Sage Green",
+      "hex": "#9DA88A",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Sage%20Green",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-navy-blue",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Navy%20Blue",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-ecru",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Ecru",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-powder-blue",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Powder Blue",
+      "hex": "#BFD2E6",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Powder%20Blue",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-deep-black",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Deep%20Black",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-leinenkleid-midi-damen-plum",
+      "brand": "armedangels",
+      "name": "Leinenkleid Midi",
+      "category": "dress",
+      "type": "dress",
+      "gender": "women",
+      "colorName": "Plum",
+      "hex": "#6E3A5E",
+      "url": "https://www.armedangels.com/de-de/search?q=Leinenkleid%20Midi%20Plum",
+      "priceEUR": 140,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-camel",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Camel",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-ecru",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Ecru",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-wine-red",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Wine Red",
+      "hex": "#5E1F2E",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Wine%20Red",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-stone-blue",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Stone Blue",
+      "hex": "#7D93A8",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Stone%20Blue",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-dusty-olive",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Dusty%20Olive",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-apricot",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Apricot",
+      "hex": "#F7B57A",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Apricot",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-wolle-damen-greige",
+      "brand": "armedangels",
+      "name": "Strickpullover Wolle",
+      "category": "top",
+      "type": "sweater",
+      "gender": "women",
+      "colorName": "Greige",
+      "hex": "#B4ADA7",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Wolle%20Greige",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-navy-blue",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Navy%20Blue",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-forest-green",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Forest Green",
+      "hex": "#2E4B3A",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Forest%20Green",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-dark-brown",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Dark Brown",
+      "hex": "#4A3426",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Dark%20Brown",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-oyster-grey",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Oyster Grey",
+      "hex": "#B9B3A8",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Oyster%20Grey",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-rust-red",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Rust Red",
+      "hex": "#A24B2D",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Rust%20Red",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "soft-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-strickpullover-rundhals-herren-charcoal",
+      "brand": "armedangels",
+      "name": "Strickpullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.armedangels.com/de-de/search?q=Strickpullover%20Rundhals%20Charcoal",
+      "priceEUR": 130,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-hemd-leinen-mix-herren-white",
+      "brand": "armedangels",
+      "name": "Hemd Leinen-Mix",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "White",
+      "hex": "#FFFFFF",
+      "url": "https://www.armedangels.com/de-de/search?q=Hemd%20Leinen-Mix%20White",
+      "priceEUR": 90,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-hemd-leinen-mix-herren-sky-blue",
+      "brand": "armedangels",
+      "name": "Hemd Leinen-Mix",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Sky Blue",
+      "hex": "#9EC3E3",
+      "url": "https://www.armedangels.com/de-de/search?q=Hemd%20Leinen-Mix%20Sky%20Blue",
+      "priceEUR": 90,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-hemd-leinen-mix-herren-desert-sand",
+      "brand": "armedangels",
+      "name": "Hemd Leinen-Mix",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Desert Sand",
+      "hex": "#D3BE9C",
+      "url": "https://www.armedangels.com/de-de/search?q=Hemd%20Leinen-Mix%20Desert%20Sand",
+      "priceEUR": 90,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-hemd-leinen-mix-herren-dusty-olive",
+      "brand": "armedangels",
+      "name": "Hemd Leinen-Mix",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.armedangels.com/de-de/search?q=Hemd%20Leinen-Mix%20Dusty%20Olive",
+      "priceEUR": 90,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-hemd-leinen-mix-herren-terracotta",
+      "brand": "armedangels",
+      "name": "Hemd Leinen-Mix",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Terracotta",
+      "hex": "#B5603C",
+      "url": "https://www.armedangels.com/de-de/search?q=Hemd%20Leinen-Mix%20Terracotta",
+      "priceEUR": 90,
+      "tags": [
+        "leinen",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-ivory-white",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Ivory White",
+      "hex": "#EFE6D2",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Ivory%20White",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-dusty-mauve",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Dusty Mauve",
+      "hex": "#A98A99",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Dusty%20Mauve",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-emerald-green",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Emerald Green",
+      "hex": "#0B7A5B",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Emerald%20Green",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-soft-peach",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Soft Peach",
+      "hex": "#F4BE9D",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Soft%20Peach",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "soft-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-cobalt-blue",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Cobalt Blue",
+      "hex": "#1F4FD1",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Cobalt%20Blue",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-bluse-tencel-damen-wine-red",
+      "brand": "armedangels",
+      "name": "Bluse Tencel",
+      "category": "top",
+      "type": "blouse",
+      "gender": "women",
+      "colorName": "Wine Red",
+      "hex": "#5E1F2E",
+      "url": "https://www.armedangels.com/de-de/search?q=Bluse%20Tencel%20Wine%20Red",
+      "priceEUR": 90,
+      "tags": [
+        "tencel",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-midirock-damen-camel",
+      "brand": "armedangels",
+      "name": "Midirock",
+      "category": "bottom",
+      "type": "skirt",
+      "gender": "women",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.armedangels.com/de-de/search?q=Midirock%20Camel",
+      "priceEUR": 100,
+      "tags": [
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-midirock-damen-deep-black",
+      "brand": "armedangels",
+      "name": "Midirock",
+      "category": "bottom",
+      "type": "skirt",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.armedangels.com/de-de/search?q=Midirock%20Deep%20Black",
+      "priceEUR": 100,
+      "tags": [
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-midirock-damen-dusty-olive",
+      "brand": "armedangels",
+      "name": "Midirock",
+      "category": "bottom",
+      "type": "skirt",
+      "gender": "women",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.armedangels.com/de-de/search?q=Midirock%20Dusty%20Olive",
+      "priceEUR": 100,
+      "tags": [
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-midirock-damen-navy-blue",
+      "brand": "armedangels",
+      "name": "Midirock",
+      "category": "bottom",
+      "type": "skirt",
+      "gender": "women",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.armedangels.com/de-de/search?q=Midirock%20Navy%20Blue",
+      "priceEUR": 100,
+      "tags": [
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-midirock-damen-burgundy",
+      "brand": "armedangels",
+      "name": "Midirock",
+      "category": "bottom",
+      "type": "skirt",
+      "gender": "women",
+      "colorName": "Burgundy",
+      "hex": "#6B2234",
+      "url": "https://www.armedangels.com/de-de/search?q=Midirock%20Burgundy",
+      "priceEUR": 100,
+      "tags": [
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-chino-slim-herren-desert-sand",
+      "brand": "armedangels",
+      "name": "Chino Slim",
+      "category": "bottom",
+      "type": "chinos",
+      "gender": "men",
+      "colorName": "Desert Sand",
+      "hex": "#D3BE9C",
+      "url": "https://www.armedangels.com/de-de/search?q=Chino%20Slim%20Desert%20Sand",
+      "priceEUR": 100,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-chino-slim-herren-khaki",
+      "brand": "armedangels",
+      "name": "Chino Slim",
+      "category": "bottom",
+      "type": "chinos",
+      "gender": "men",
+      "colorName": "Khaki",
+      "hex": "#A39566",
+      "url": "https://www.armedangels.com/de-de/search?q=Chino%20Slim%20Khaki",
+      "priceEUR": 100,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-chino-slim-herren-navy-blue",
+      "brand": "armedangels",
+      "name": "Chino Slim",
+      "category": "bottom",
+      "type": "chinos",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.armedangels.com/de-de/search?q=Chino%20Slim%20Navy%20Blue",
+      "priceEUR": 100,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-chino-slim-herren-dusty-olive",
+      "brand": "armedangels",
+      "name": "Chino Slim",
+      "category": "bottom",
+      "type": "chinos",
+      "gender": "men",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.armedangels.com/de-de/search?q=Chino%20Slim%20Dusty%20Olive",
+      "priceEUR": 100,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-chino-slim-herren-dark-brown",
+      "brand": "armedangels",
+      "name": "Chino Slim",
+      "category": "bottom",
+      "type": "chinos",
+      "gender": "men",
+      "colorName": "Dark Brown",
+      "hex": "#4A3426",
+      "url": "https://www.armedangels.com/de-de/search?q=Chino%20Slim%20Dark%20Brown",
+      "priceEUR": 100,
+      "tags": [
+        "bio",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-damen-camel",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "women",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Camel",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-damen-charcoal",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "women",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Charcoal",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-damen-greige",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "women",
+      "colorName": "Greige",
+      "hex": "#B4ADA7",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Greige",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-damen-forest-green",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "women",
+      "colorName": "Forest Green",
+      "hex": "#2E4B3A",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Forest%20Green",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-damen-deep-black",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Deep%20Black",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-herren-navy-blue",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Navy%20Blue",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-herren-charcoal",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "men",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Charcoal",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-herren-camel",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "men",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Camel",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "aa-wollmantel-herren-dark-brown",
+      "brand": "armedangels",
+      "name": "Wollmantel",
+      "category": "jacket",
+      "type": "coat",
+      "gender": "men",
+      "colorName": "Dark Brown",
+      "hex": "#4A3426",
+      "url": "https://www.armedangels.com/de-de/search?q=Wollmantel%20Dark%20Brown",
+      "priceEUR": 330,
+      "tags": [
+        "wolle",
+        "fair"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-deep-black",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Deep%20Black",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-navy-blue",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Navy%20Blue",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-dusty-olive",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Dusty%20Olive",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-desert-sand",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Desert Sand",
+      "hex": "#D3BE9C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Desert%20Sand",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-wine-red",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Wine Red",
+      "hex": "#5E1F2E",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Wine%20Red",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-powder-blue",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Powder Blue",
+      "hex": "#BFD2E6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Powder%20Blue",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-damen-cobalt-blue",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "women",
+      "colorName": "Cobalt Blue",
+      "hex": "#1F4FD1",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Cobalt%20Blue",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-deep-black",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Deep%20Black",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-navy-blue",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Navy%20Blue",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-dusty-olive",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Dusty%20Olive",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-charcoal",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Charcoal",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-dark-brown",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Dark Brown",
+      "hex": "#4A3426",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Dark%20Brown",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-ultra-light-down-jacke-herren-royal-blue",
+      "brand": "uniqlo",
+      "name": "Ultra Light Down Jacke",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "men",
+      "colorName": "Royal Blue",
+      "hex": "#2346B5",
+      "url": "https://www.uniqlo.com/de/de/search?q=Ultra%20Light%20Down%20Jacke%20Royal%20Blue",
+      "priceEUR": 80,
+      "tags": [
+        "basic",
+        "leicht"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-blouson-unisex-khaki",
+      "brand": "uniqlo",
+      "name": "Blouson",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "unisex",
+      "colorName": "Khaki",
+      "hex": "#A39566",
+      "url": "https://www.uniqlo.com/de/de/search?q=Blouson%20Khaki",
+      "priceEUR": 60,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-blouson-unisex-navy-blue",
+      "brand": "uniqlo",
+      "name": "Blouson",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Blouson%20Navy%20Blue",
+      "priceEUR": 60,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-blouson-unisex-ecru",
+      "brand": "uniqlo",
+      "name": "Blouson",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "unisex",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Blouson%20Ecru",
+      "priceEUR": 60,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-blouson-unisex-deep-black",
+      "brand": "uniqlo",
+      "name": "Blouson",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Blouson%20Deep%20Black",
+      "priceEUR": 60,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-blouson-unisex-cognac",
+      "brand": "uniqlo",
+      "name": "Blouson",
+      "category": "jacket",
+      "type": "jacket",
+      "gender": "unisex",
+      "colorName": "Cognac",
+      "hex": "#8E4F2A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Blouson%20Cognac",
+      "priceEUR": 60,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-navy-blue",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Navy%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-charcoal",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Charcoal",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-burgundy",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Burgundy",
+      "hex": "#6B2234",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Burgundy",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-forest-green",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Forest Green",
+      "hex": "#2E4B3A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Forest%20Green",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-camel",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Camel",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-powder-blue",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Powder Blue",
+      "hex": "#BFD2E6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Powder%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-pullover-rundhals-herren-oyster-grey",
+      "brand": "uniqlo",
+      "name": "Merino Pullover Rundhals",
+      "category": "top",
+      "type": "sweater",
+      "gender": "men",
+      "colorName": "Oyster Grey",
+      "hex": "#B9B3A8",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Pullover%20Rundhals%20Oyster%20Grey",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-ecru",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Ecru",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-deep-black",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Deep%20Black",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-lavender",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Lavender",
+      "hex": "#B8A9D4",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Lavender",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-sage-green",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Sage Green",
+      "hex": "#9DA88A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Sage%20Green",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-true-red",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "True Red",
+      "hex": "#C8102E",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20True%20Red",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-camel",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Camel",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-merino-cardigan-damen-faded-pink",
+      "brand": "uniqlo",
+      "name": "Merino Cardigan",
+      "category": "top",
+      "type": "cardigan",
+      "gender": "women",
+      "colorName": "Faded Pink",
+      "hex": "#E8B9B9",
+      "url": "https://www.uniqlo.com/de/de/search?q=Merino%20Cardigan%20Faded%20Pink",
+      "priceEUR": 40,
+      "tags": [
+        "merino",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-oxford-hemd-herren-white",
+      "brand": "uniqlo",
+      "name": "Oxford Hemd",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "White",
+      "hex": "#FFFFFF",
+      "url": "https://www.uniqlo.com/de/de/search?q=Oxford%20Hemd%20White",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-oxford-hemd-herren-sky-blue",
+      "brand": "uniqlo",
+      "name": "Oxford Hemd",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Sky Blue",
+      "hex": "#9EC3E3",
+      "url": "https://www.uniqlo.com/de/de/search?q=Oxford%20Hemd%20Sky%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-oxford-hemd-herren-powder-blue",
+      "brand": "uniqlo",
+      "name": "Oxford Hemd",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Powder Blue",
+      "hex": "#BFD2E6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Oxford%20Hemd%20Powder%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-oxford-hemd-herren-faded-pink",
+      "brand": "uniqlo",
+      "name": "Oxford Hemd",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Faded Pink",
+      "hex": "#E8B9B9",
+      "url": "https://www.uniqlo.com/de/de/search?q=Oxford%20Hemd%20Faded%20Pink",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-oxford-hemd-herren-ecru",
+      "brand": "uniqlo",
+      "name": "Oxford Hemd",
+      "category": "top",
+      "type": "shirt",
+      "gender": "men",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Oxford%20Hemd%20Ecru",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-deep-black",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Deep%20Black",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-navy-blue",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Navy%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-greige",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Greige",
+      "hex": "#B4ADA7",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Greige",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-chocolate",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Chocolate",
+      "hex": "#4E3326",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Chocolate",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-dusty-olive",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Dusty%20Olive",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-damen-camel",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "women",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Camel",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-herren-deep-black",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "men",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Deep%20Black",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-herren-navy-blue",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "men",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Navy%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-herren-charcoal",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "men",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Charcoal",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-smart-ankle-hose-herren-khaki",
+      "brand": "uniqlo",
+      "name": "Smart Ankle Hose",
+      "category": "bottom",
+      "type": "pants",
+      "gender": "men",
+      "colorName": "Khaki",
+      "hex": "#A39566",
+      "url": "https://www.uniqlo.com/de/de/search?q=Smart%20Ankle%20Hose%20Khaki",
+      "priceEUR": 40,
+      "tags": [
+        "büro",
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-white",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "White",
+      "hex": "#FFFFFF",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20White",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-winter",
+        "light-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-deep-black",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20Deep%20Black",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-ivory-white",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "Ivory White",
+      "hex": "#EFE6D2",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20Ivory%20White",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-navy-blue",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20Navy%20Blue",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-true-red",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "True Red",
+      "hex": "#C8102E",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20True%20Red",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-soft-peach",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "Soft Peach",
+      "hex": "#F4BE9D",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20Soft%20Peach",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "light-spring",
+        "soft-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-supima-cotton-t-shirt-damen-sage-green",
+      "brand": "uniqlo",
+      "name": "Supima Cotton T-Shirt",
+      "category": "top",
+      "type": "t-shirt",
+      "gender": "women",
+      "colorName": "Sage Green",
+      "hex": "#9DA88A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Supima%20Cotton%20T-Shirt%20Sage%20Green",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "soft-autumn",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-heattech-schal-unisex-camel",
+      "brand": "uniqlo",
+      "name": "Heattech Schal",
+      "category": "accessory",
+      "type": "scarf",
+      "gender": "unisex",
+      "colorName": "Camel",
+      "hex": "#B88A5A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Heattech%20Schal%20Camel",
+      "priceEUR": 20,
+      "tags": [
+        "winter"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-heattech-schal-unisex-charcoal",
+      "brand": "uniqlo",
+      "name": "Heattech Schal",
+      "category": "accessory",
+      "type": "scarf",
+      "gender": "unisex",
+      "colorName": "Charcoal",
+      "hex": "#3D3E42",
+      "url": "https://www.uniqlo.com/de/de/search?q=Heattech%20Schal%20Charcoal",
+      "priceEUR": 20,
+      "tags": [
+        "winter"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-heattech-schal-unisex-wine-red",
+      "brand": "uniqlo",
+      "name": "Heattech Schal",
+      "category": "accessory",
+      "type": "scarf",
+      "gender": "unisex",
+      "colorName": "Wine Red",
+      "hex": "#5E1F2E",
+      "url": "https://www.uniqlo.com/de/de/search?q=Heattech%20Schal%20Wine%20Red",
+      "priceEUR": 20,
+      "tags": [
+        "winter"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-heattech-schal-unisex-stone-blue",
+      "brand": "uniqlo",
+      "name": "Heattech Schal",
+      "category": "accessory",
+      "type": "scarf",
+      "gender": "unisex",
+      "colorName": "Stone Blue",
+      "hex": "#7D93A8",
+      "url": "https://www.uniqlo.com/de/de/search?q=Heattech%20Schal%20Stone%20Blue",
+      "priceEUR": 20,
+      "tags": [
+        "winter"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-spring",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-heattech-schal-unisex-forest-green",
+      "brand": "uniqlo",
+      "name": "Heattech Schal",
+      "category": "accessory",
+      "type": "scarf",
+      "gender": "unisex",
+      "colorName": "Forest Green",
+      "hex": "#2E4B3A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Heattech%20Schal%20Forest%20Green",
+      "priceEUR": 20,
+      "tags": [
+        "winter"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-lederguertel-unisex-cognac",
+      "brand": "uniqlo",
+      "name": "Ledergürtel",
+      "category": "accessory",
+      "type": "belt",
+      "gender": "unisex",
+      "colorName": "Cognac",
+      "hex": "#8E4F2A",
+      "url": "https://www.uniqlo.com/de/de/search?q=Lederg%C3%BCrtel%20Cognac",
+      "priceEUR": 30,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-lederguertel-unisex-deep-black",
+      "brand": "uniqlo",
+      "name": "Ledergürtel",
+      "category": "accessory",
+      "type": "belt",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Lederg%C3%BCrtel%20Deep%20Black",
+      "priceEUR": 30,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-lederguertel-unisex-dark-brown",
+      "brand": "uniqlo",
+      "name": "Ledergürtel",
+      "category": "accessory",
+      "type": "belt",
+      "gender": "unisex",
+      "colorName": "Dark Brown",
+      "hex": "#4A3426",
+      "url": "https://www.uniqlo.com/de/de/search?q=Lederg%C3%BCrtel%20Dark%20Brown",
+      "priceEUR": 30,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-canvas-sneaker-unisex-optical-white",
+      "brand": "uniqlo",
+      "name": "Canvas Sneaker",
+      "category": "shoes",
+      "type": "sneakers",
+      "gender": "unisex",
+      "colorName": "Optical White",
+      "hex": "#F4F2EC",
+      "url": "https://www.uniqlo.com/de/de/search?q=Canvas%20Sneaker%20Optical%20White",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "clear-winter",
+        "cool-summer",
+        "cool-winter",
+        "deep-winter",
+        "light-spring",
+        "light-summer",
+        "soft-summer",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-canvas-sneaker-unisex-ecru",
+      "brand": "uniqlo",
+      "name": "Canvas Sneaker",
+      "category": "shoes",
+      "type": "sneakers",
+      "gender": "unisex",
+      "colorName": "Ecru",
+      "hex": "#E6DCC6",
+      "url": "https://www.uniqlo.com/de/de/search?q=Canvas%20Sneaker%20Ecru",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "soft-summer",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-canvas-sneaker-unisex-deep-black",
+      "brand": "uniqlo",
+      "name": "Canvas Sneaker",
+      "category": "shoes",
+      "type": "sneakers",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Canvas%20Sneaker%20Deep%20Black",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-canvas-sneaker-unisex-navy-blue",
+      "brand": "uniqlo",
+      "name": "Canvas Sneaker",
+      "category": "shoes",
+      "type": "sneakers",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Canvas%20Sneaker%20Navy%20Blue",
+      "priceEUR": 40,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-round-mini-schultertasche-unisex-deep-black",
+      "brand": "uniqlo",
+      "name": "Round Mini Schultertasche",
+      "category": "accessory",
+      "type": "bag",
+      "gender": "unisex",
+      "colorName": "Deep Black",
+      "hex": "#1B1B1C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Round%20Mini%20Schultertasche%20Deep%20Black",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-winter",
+        "cool-winter",
+        "deep-winter"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-round-mini-schultertasche-unisex-dusty-olive",
+      "brand": "uniqlo",
+      "name": "Round Mini Schultertasche",
+      "category": "accessory",
+      "type": "bag",
+      "gender": "unisex",
+      "colorName": "Dusty Olive",
+      "hex": "#7A7650",
+      "url": "https://www.uniqlo.com/de/de/search?q=Round%20Mini%20Schultertasche%20Dusty%20Olive",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "deep-autumn",
+        "soft-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-round-mini-schultertasche-unisex-desert-sand",
+      "brand": "uniqlo",
+      "name": "Round Mini Schultertasche",
+      "category": "accessory",
+      "type": "bag",
+      "gender": "unisex",
+      "colorName": "Desert Sand",
+      "hex": "#D3BE9C",
+      "url": "https://www.uniqlo.com/de/de/search?q=Round%20Mini%20Schultertasche%20Desert%20Sand",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "clear-spring",
+        "deep-autumn",
+        "light-spring",
+        "soft-autumn",
+        "warm-autumn",
+        "warm-spring"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-round-mini-schultertasche-unisex-lavender",
+      "brand": "uniqlo",
+      "name": "Round Mini Schultertasche",
+      "category": "accessory",
+      "type": "bag",
+      "gender": "unisex",
+      "colorName": "Lavender",
+      "hex": "#B8A9D4",
+      "url": "https://www.uniqlo.com/de/de/search?q=Round%20Mini%20Schultertasche%20Lavender",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "light-summer",
+        "soft-summer"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    },
+    {
+      "id": "uq-round-mini-schultertasche-unisex-navy-blue",
+      "brand": "uniqlo",
+      "name": "Round Mini Schultertasche",
+      "category": "accessory",
+      "type": "bag",
+      "gender": "unisex",
+      "colorName": "Navy Blue",
+      "hex": "#2B3450",
+      "url": "https://www.uniqlo.com/de/de/search?q=Round%20Mini%20Schultertasche%20Navy%20Blue",
+      "priceEUR": 15,
+      "tags": [
+        "basic"
+      ],
+      "seasonTypes": [
+        "cool-summer",
+        "cool-winter",
+        "deep-autumn",
+        "deep-winter",
+        "warm-autumn"
+      ],
+      "placeholder": {
+        "hex": true,
+        "url": true,
+        "price": true
+      }
+    }
+  ]
+}

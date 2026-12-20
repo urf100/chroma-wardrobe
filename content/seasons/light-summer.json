@@ -1,0 +1,316 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "light-summer",
+  "family": "summer",
+  "name": "Heller Sommer",
+  "tagline": "Hell, luftig und kühl.",
+  "description": "Du strahlst in hellen, kühlen und etwas pudrigen Farben. Stell dir einen Sommerhimmel mit Schleierwolken vor: alles ist leicht, sanft und frisch. Sehr dunkle oder grelle Farben dominieren dich schnell.",
+  "nature": [
+    "Lavendelfeld im Dunst",
+    "Hortensien",
+    "Meer an einem bewölkten Morgen",
+    "Flieder"
+  ],
+  "dimensions": {
+    "undertone": -1,
+    "lightness": 2,
+    "intensity": -0.5,
+    "contrast": -1
+  },
+  "primaryDimension": "lightness",
+  "neighbors": [
+    "cool-summer",
+    "light-spring"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Taubenblau",
+        "hex": "#7D8FA6"
+      },
+      {
+        "name": "Helles Graublau",
+        "hex": "#9AAABD"
+      },
+      {
+        "name": "Kühles Hellgrau",
+        "hex": "#BFC3C8"
+      },
+      {
+        "name": "Rauchblau",
+        "hex": "#8A9DB0"
+      },
+      {
+        "name": "Kühles Mittelgrau",
+        "hex": "#8D9198"
+      },
+      {
+        "name": "Weiches Marine",
+        "hex": "#4E5F7E"
+      },
+      {
+        "name": "Rosé-Taupe",
+        "hex": "#B9A7A5"
+      },
+      {
+        "name": "Taubengrau",
+        "hex": "#9A9CA3"
+      },
+      {
+        "name": "Kühles Graubeige",
+        "hex": "#C9C2BB"
+      },
+      {
+        "name": "Weichweiß",
+        "hex": "#F4F4F2"
+      },
+      {
+        "name": "Puderrosa",
+        "hex": "#E8C4CC"
+      },
+      {
+        "name": "Rosé",
+        "hex": "#E5A9B6"
+      },
+      {
+        "name": "Lavendel",
+        "hex": "#B9A8D6"
+      },
+      {
+        "name": "Flieder",
+        "hex": "#C6A9D1"
+      },
+      {
+        "name": "Himmelblau",
+        "hex": "#9EC3E6"
+      },
+      {
+        "name": "Kühles Mint",
+        "hex": "#A9D9CF"
+      },
+      {
+        "name": "Weiche Wassermelone",
+        "hex": "#E88A9A"
+      },
+      {
+        "name": "Periwinkle",
+        "hex": "#9AA5DE"
+      },
+      {
+        "name": "Rosébraun",
+        "hex": "#9C7D78"
+      },
+      {
+        "name": "Kühler Kakao",
+        "hex": "#8A746E"
+      },
+      {
+        "name": "Kühles Taupe",
+        "hex": "#8F837F"
+      },
+      {
+        "name": "Kühles Salbei",
+        "hex": "#A3B8AE"
+      },
+      {
+        "name": "Helles Meergrün",
+        "hex": "#7FBFB0"
+      },
+      {
+        "name": "Jadegrau",
+        "hex": "#8FAFA6"
+      },
+      {
+        "name": "Himbeerrosa",
+        "hex": "#D7738E"
+      },
+      {
+        "name": "Weiche Erdbeere",
+        "hex": "#DC6B7F"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Weichweiß",
+        "hex": "#F4F4F2"
+      },
+      {
+        "name": "Kühles Hellgrau",
+        "hex": "#BFC3C8"
+      },
+      {
+        "name": "Rosé-Taupe",
+        "hex": "#B9A7A5"
+      },
+      {
+        "name": "Taubengrau",
+        "hex": "#9A9CA3"
+      },
+      {
+        "name": "Kühles Graubeige",
+        "hex": "#C9C2BB"
+      },
+      {
+        "name": "Weiches Marine",
+        "hex": "#4E5F7E"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Puderrosa",
+        "hex": "#E8C4CC"
+      },
+      {
+        "name": "Rosé",
+        "hex": "#E5A9B6"
+      },
+      {
+        "name": "Lavendel",
+        "hex": "#B9A8D6"
+      },
+      {
+        "name": "Flieder",
+        "hex": "#C6A9D1"
+      },
+      {
+        "name": "Himmelblau",
+        "hex": "#9EC3E6"
+      },
+      {
+        "name": "Kühles Mint",
+        "hex": "#A9D9CF"
+      },
+      {
+        "name": "Weiche Wassermelone",
+        "hex": "#E88A9A"
+      },
+      {
+        "name": "Periwinkle",
+        "hex": "#9AA5DE"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111",
+        "why": "Zu dunkel und schwer für dich."
+      },
+      {
+        "name": "Orange",
+        "hex": "#E8792B",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Senfgelb",
+        "hex": "#C49A2C",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Rostbraun",
+        "hex": "#8B4A2B",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Dunkelbraun",
+        "hex": "#3E2A20",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Olivgrün",
+        "hex": "#656749",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "silver"
+    ],
+    "ok": [
+      "rosegold"
+    ],
+    "avoid": [
+      "gold"
+    ],
+    "tip": "Silber, Weißgold und zartes Roségold. Kräftiges Gelbgold wirkt schnell zu warm."
+  },
+  "contrast": {
+    "level": "niedrig",
+    "tip": "Lieber sanfte Übergänge: Hellgrau mit Puderblau oder Rosé mit Taupe. Schwarz eher weit weg vom Gesicht tragen."
+  },
+  "makeup": "Zartes Rosé, Himbeere in hell, graubraune Wimperntusche, kühle Pastelltöne für die Augen.",
+  "hair": "Aschblond, Perlblond, helles Aschbraun. Goldene oder rote Töne wirken schnell unruhig.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Weiches Marine",
+        "Periwinkle",
+        "Himmelblau"
+      ],
+      "example": "Weiches Marine für die Hose, Periwinkle für Jacke oder Pullover, Himmelblau für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Weiche Erdbeere",
+        "Weiche Wassermelone",
+        "Rosé"
+      ],
+      "example": "Weiche Erdbeere für die Hose, Weiche Wassermelone für Jacke oder Pullover, Rosé für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Himbeerrosa",
+        "Lavendel",
+        "Weiches Marine"
+      ],
+      "example": "Weiches Marine für die Hose, Himbeerrosa für Jacke oder Pullover, Lavendel für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Flieder",
+        "Rosé"
+      ],
+      "example": "Flieder unten, Rosé oben – dazu Schuhe in einem neutralen Ton."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Weichweiß",
+        "Kühles Mint",
+        "Puderrosa"
+      ],
+      "example": "Kühles Mint für die Hose, Puderrosa für Jacke oder Pullover, Weichweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Kühles Hellgrau",
+        "Rosébraun",
+        "Helles Meergrün"
+      ],
+      "example": "Rosébraun für die Hose, Helles Meergrün für Jacke oder Pullover, Kühles Hellgrau für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Weiches Marine",
+        "Weichweiß",
+        "Puderrosa"
+      ],
+      "example": "Hose in Weiches Marine, Shirt in Weichweiß und ein Pullover oder Schal in Puderrosa als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Taubengrau",
+        "Kühles Graubeige",
+        "Flieder"
+      ],
+      "example": "Hose in Taubengrau, Shirt in Kühles Graubeige und ein Pullover oder Schal in Flieder als Hingucker."
+    }
+  ]
+}

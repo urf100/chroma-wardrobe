@@ -1,0 +1,302 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "soft-summer",
+  "family": "summer",
+  "name": "Weicher Sommer",
+  "tagline": "Gedämpft, kühl und harmonisch.",
+  "description": "Du wirkst am besten in weichen, leicht vergrauten Farben mit kühlem Einschlag. Sie sehen an dir edel und ruhig aus. Grelle, leuchtende Farben drängen sich dagegen in den Vordergrund und lassen dich verschwinden.",
+  "nature": [
+    "Nebel über einem See",
+    "Salbei",
+    "verblühte Rosen",
+    "Treibholz am Strand"
+  ],
+  "dimensions": {
+    "undertone": -1,
+    "lightness": 0,
+    "intensity": -2,
+    "contrast": -1
+  },
+  "primaryDimension": "intensity",
+  "neighbors": [
+    "soft-autumn",
+    "cool-summer"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Graumarine",
+        "hex": "#44516A"
+      },
+      {
+        "name": "Kühles Taupe",
+        "hex": "#8F8483"
+      },
+      {
+        "name": "Schiefergrau",
+        "hex": "#6E737A"
+      },
+      {
+        "name": "Graublau",
+        "hex": "#6E8196"
+      },
+      {
+        "name": "Rauchgrau",
+        "hex": "#A3A4A6"
+      },
+      {
+        "name": "Mauvebraun",
+        "hex": "#7F6A6C"
+      },
+      {
+        "name": "Kühles Greige",
+        "hex": "#B4ADA7"
+      },
+      {
+        "name": "Dunkles Taupe",
+        "hex": "#5E5655"
+      },
+      {
+        "name": "Weichweiß",
+        "hex": "#EFEEEA"
+      },
+      {
+        "name": "Steinweiß",
+        "hex": "#E6E2DC"
+      },
+      {
+        "name": "Altrosa",
+        "hex": "#C89A9C"
+      },
+      {
+        "name": "Mauve",
+        "hex": "#A68597"
+      },
+      {
+        "name": "Rauchblau",
+        "hex": "#8A9DB0"
+      },
+      {
+        "name": "Salbei",
+        "hex": "#9CAA9A"
+      },
+      {
+        "name": "Lavendelgrau",
+        "hex": "#A39DB8"
+      },
+      {
+        "name": "Gedeckte Himbeere",
+        "hex": "#A9586E"
+      },
+      {
+        "name": "Gedecktes Seegrün",
+        "hex": "#6E9A90"
+      },
+      {
+        "name": "Gedeckte Pflaume",
+        "hex": "#7A5A70"
+      },
+      {
+        "name": "Gedeckter Kakao",
+        "hex": "#6E5C57"
+      },
+      {
+        "name": "Gedecktes Jeansblau",
+        "hex": "#5D708A"
+      },
+      {
+        "name": "Graugrün",
+        "hex": "#7A8A80"
+      },
+      {
+        "name": "Tannengrau",
+        "hex": "#4F625C"
+      },
+      {
+        "name": "Rosenholz",
+        "hex": "#A97A7F"
+      },
+      {
+        "name": "Gedeckte Beere",
+        "hex": "#8A4E62"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Weichweiß",
+        "hex": "#EFEEEA"
+      },
+      {
+        "name": "Steinweiß",
+        "hex": "#E6E2DC"
+      },
+      {
+        "name": "Rauchgrau",
+        "hex": "#A3A4A6"
+      },
+      {
+        "name": "Kühles Greige",
+        "hex": "#B4ADA7"
+      },
+      {
+        "name": "Kühles Taupe",
+        "hex": "#8F8483"
+      },
+      {
+        "name": "Graumarine",
+        "hex": "#44516A"
+      },
+      {
+        "name": "Dunkles Taupe",
+        "hex": "#5E5655"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Altrosa",
+        "hex": "#C89A9C"
+      },
+      {
+        "name": "Mauve",
+        "hex": "#A68597"
+      },
+      {
+        "name": "Rauchblau",
+        "hex": "#8A9DB0"
+      },
+      {
+        "name": "Salbei",
+        "hex": "#9CAA9A"
+      },
+      {
+        "name": "Lavendelgrau",
+        "hex": "#A39DB8"
+      },
+      {
+        "name": "Gedeckte Himbeere",
+        "hex": "#A9586E"
+      },
+      {
+        "name": "Gedecktes Seegrün",
+        "hex": "#6E9A90"
+      },
+      {
+        "name": "Gedeckte Pflaume",
+        "hex": "#7A5A70"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Leuchtorange",
+        "hex": "#FF7A00",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      },
+      {
+        "name": "Kobaltblau",
+        "hex": "#2B52C4",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      },
+      {
+        "name": "Tomatenrot",
+        "hex": "#D1452F",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      },
+      {
+        "name": "Goldgelb",
+        "hex": "#E0B04A",
+        "why": "Zu warm für deinen kühlen Unterton."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "silver",
+      "rosegold"
+    ],
+    "ok": [
+      "gold"
+    ],
+    "avoid": [],
+    "tip": "Gebürstetes, mattes Silber und Roségold. Alles, was stark glänzt, wirkt schnell zu laut."
+  },
+  "contrast": {
+    "level": "niedrig",
+    "tip": "Ton in Ton ist dein Trumpf: Graublau mit Taupe oder Altrosa mit Steingrau. Harte Kontraste wirken unruhig."
+  },
+  "makeup": "Altrosa, Mauve, Rosenholz, weiche braune oder graue Konturen statt Schwarz.",
+  "hair": "Aschiges Mittelblond bis Aschbraun, sanfte Strähnen. Sehr dunkle oder sehr warme Farben vermeiden.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Gedeckte Beere",
+        "Rosenholz",
+        "Altrosa"
+      ],
+      "example": "Gedeckte Beere für die Hose, Rosenholz für Jacke oder Pullover, Altrosa für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Gedeckte Beere",
+        "Gedeckte Himbeere",
+        "Mauve"
+      ],
+      "example": "Gedeckte Beere für die Hose, Gedeckte Himbeere für Jacke oder Pullover, Mauve für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Altrosa",
+        "Gedeckte Pflaume"
+      ],
+      "example": "Gedeckte Pflaume unten, Altrosa oben – dazu Schuhe in einem neutralen Ton."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Weichweiß",
+        "Mauvebraun",
+        "Gedecktes Seegrün"
+      ],
+      "example": "Mauvebraun für die Hose, Gedecktes Seegrün für Jacke oder Pullover, Weichweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Steinweiß",
+        "Lavendelgrau",
+        "Salbei"
+      ],
+      "example": "Lavendelgrau für die Hose, Salbei für Jacke oder Pullover, Steinweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Graumarine",
+        "Weichweiß",
+        "Altrosa"
+      ],
+      "example": "Hose in Graumarine, Shirt in Weichweiß und ein Pullover oder Schal in Altrosa als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Dunkles Taupe",
+        "Steinweiß",
+        "Salbei"
+      ],
+      "example": "Hose in Dunkles Taupe, Shirt in Steinweiß und ein Pullover oder Schal in Salbei als Hingucker."
+    }
+  ]
+}

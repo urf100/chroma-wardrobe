@@ -1,107 +1,87 @@
-import { expect, test, type Page } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 
-/** Jeder Test startet mit frischer IndexedDB (neuer Browser-Kontext). */
-async function open(page: Page, route = '/') {
-  await page.goto(`/#${route}`);
-  await expect(page.locator('main')).toBeVisible();
+async function onboard(page: Page) {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Weiter' }).click();
+  await page.getByRole('button', { name: 'Weiter' }).click();
+  await page.getByRole('radio', { name: 'Damen' }).click();
 }
 
-test('startet mit dem vorausgefüllten Startprofil', async ({ page }) => {
-  await open(page);
-  await expect(page.getByText('Startprofil mit Beispieldaten – frei bearbeitbar')).toBeVisible();
-  await open(page, '/kleiderschrank');
-  await expect(page.getByRole('button', { name: /AIRism Oversized T-Shirt Weinrot/ })).toBeVisible();
-  await expect(page.getByRole('radio', { name: /Vorhanden \(9\)/ })).toBeVisible();
-  await expect(page.getByRole('radio', { name: /Geplant & Wunsch \(4\)/ })).toBeVisible();
-});
-
-test('legt ein neues Profil an, wechselt Profile und trennt die Daten', async ({ page }) => {
-  await open(page, '/profil');
-  await page.getByRole('button', { name: 'Neues Profil' }).first().click();
-  await page.locator('#new-name').fill('Testperson');
-  await page.getByRole('button', { name: 'Anlegen' }).click();
-  await expect(page.getByText('Profil angelegt und aktiviert.')).toBeVisible();
-  await open(page, '/kleiderschrank');
-  await expect(page.getByText('Dein Kleiderschrank ist noch leer')).toBeVisible();
-
-  // Zurück zum Startprofil
-  await page.getByRole('button', { name: /Profil wechseln/ }).first().click();
-  await page.getByRole('option', { name: /Startprofil/ }).click();
-  await expect(page.getByRole('button', { name: /Dunkelbraune Lederjacke/ })).toBeVisible();
-});
-
-test('fügt ein Kleidungsstück über den geführten Workflow hinzu', async ({ page }) => {
-  await open(page, '/kleiderschrank/neu');
-  await page.getByRole('button', { name: /Jacken & Mäntel/ }).click();
-  await page.getByRole('button', { name: /^Parka$/ }).click();
-  await page.getByRole('radio', { name: 'HEX' }).click();
-  await page.locator('#garment-hex').fill('656749');
-  await page.getByRole('button', { name: 'Weiter', exact: true }).click();
-  await page.locator('#g-brand').fill('Testmarke');
-  await page.getByRole('button', { name: 'Weiter', exact: true }).click();
-  await page.getByRole('button', { name: 'Im Kleiderschrank speichern' }).click();
-  await expect(page.getByText('Diese vorhandenen Teile passen besonders gut dazu:')).toBeVisible();
-  await open(page, '/kleiderschrank');
-  await expect(page.getByRole('button', { name: /Parka Olivgrün/ })).toBeVisible();
-});
-
-test('Outfit-Studio: Beispiel laden, analysieren und speichern', async ({ page }) => {
-  await open(page, '/studio?example=tone-in-tone');
-  await expect(page.getByRole('img', { name: /Outfit Ton-in-Ton/ })).toBeVisible();
-  await page.getByRole('radio', { name: 'Analyse' }).click();
-  await expect(page.getByText('Ein Farbton in mehreren Helligkeitsstufen')).toBeVisible();
-  await page.getByRole('button', { name: 'Speichern' }).click();
-  await expect(page.getByText('Outfit gespeichert.')).toBeVisible();
-  await page.getByRole('radio', { name: /Gespeichert \(1\)/ }).click();
-  await expect(page.getByRole('button', { name: /Ton-in-Ton/ }).last()).toBeVisible();
-});
-
-test('Backup exportieren und wieder importieren', async ({ page }) => {
-  await open(page, '/einstellungen');
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Alle Profile sichern' }).click()]);
-  const path = await download.path();
-  expect(download.suggestedFilename()).toMatch(/^chromawardrobe-backup-full-.*\.json$/);
-  await page.locator('input[type=file][accept*="json"]').setInputFiles(path!);
-  await expect(page.getByText(/Gültiges Backup: 1 Profil/)).toBeVisible();
-  await page.getByRole('button', { name: 'Importieren' }).click();
-  await expect(page.getByText('1 Profil(e) importiert.')).toBeVisible();
-});
-
-test('lehnt ungültige Importdateien ab', async ({ page }) => {
-  await open(page, '/einstellungen');
-  await page.locator('input[type=file][accept*="json"]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"format":"etwas anderes"}') });
-  await expect(page.getByText('Die Datei ist kein ChromaWardrobe-Backup.')).toBeVisible();
-});
-
-test('kein horizontales Scrollen auf zentralen Seiten', async ({ page }) => {
-  for (const r of ['/', '/kleiderschrank', '/studio', '/palette', '/wunschliste', '/empfehlungen', '/akademie/grau-braun', '/farbtyp/warm-autumn']) {
-    await open(page, r);
-    await page.waitForTimeout(300);
-    const [sw, cw] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
-    expect(sw, `Überlauf auf ${r}`).toBeLessThanOrEqual(cw);
+async function doQuiz(page: Page) {
+  await page.getByRole('button', { name: 'Farbtyp bestimmen' }).click();
+  await page.getByRole('button', { name: /Nur Quiz/ }).click();
+  const answers = [/^Sehr hell/, /^Aschblond/, /^Hellblau/, /^Weich und/, /^Eher blau/, /^Ich verbrenne/, /^Silber/, /^Reinweiß/, /^Rosé/, /^Sanftes Rauchblau/, /^Helles Steingrau/, /^Wirkt hart/, /^Zarte Pastell/];
+  for (const a of answers) {
+    await page.getByRole('radio', { name: a }).first().click();
   }
+  await expect(page).toHaveURL(/ergebnis/);
+}
+
+test('Quiz → Ergebnis → Mein Typ → Looks', async ({ page }) => {
+  await onboard(page);
+  await doQuiz(page);
+  await expect(page.getByRole('heading', { name: 'Dein Ergebnis' })).toBeVisible();
+  await expect(page.getByText('Heller Sommer').first()).toBeVisible();
+  await expect(page.getByText(/Dein Unterton wirkt eher kühl, weil/)).toBeVisible();
+  await page.getByRole('button', { name: /Passt! Zeig mir Looks/ }).click();
+  await expect(page.getByRole('heading', { name: 'Looks für dich' })).toBeVisible();
+  await page.locator('a[href*="/outfits/look/"]').first().click();
+  await expect(page.getByRole('heading', { name: 'Die Teile' })).toBeVisible();
 });
 
-test('Farbscanner: Kamera starten, Farbe übernehmen, Kamera beenden', async ({ page, isMobile }) => {
-  test.skip(isMobile, 'Die simulierte Kamera ist nur im Desktop-Projekt konfiguriert.');
-  await open(page, '/scanner');
-  await page.getByRole('radio', { name: 'Kamera (live)' }).click();
-  await page.getByRole('button', { name: 'Kamera starten' }).click();
-  await expect(page.getByRole('button', { name: 'Farbe übernehmen' })).toBeEnabled({ timeout: 10_000 });
-  await page.getByRole('button', { name: 'Farbe übernehmen' }).click();
-  await expect(page.getByRole('button', { name: 'Als Kleidungsstück anlegen' })).toBeVisible();
-  await page.getByRole('button', { name: 'Kamera beenden' }).click();
-  const tracksLive = await page.evaluate(() => {
-    const v = document.querySelector('video') as HTMLVideoElement | null;
-    return !!(v?.srcObject as MediaStream | null)?.getTracks().some((t) => t.readyState === 'live');
+test('Typ manuell wählen und im Shop eine Jacke finden', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Ich kenne meinen Typ schon' }).click();
+  await page.getByRole('link', { name: /Warmer Herbst/ }).click();
+  await page.getByRole('button', { name: 'Als meinen Typ wählen' }).click();
+  await page.getByRole('link', { name: 'Shop', exact: true }).click();
+  await page.getByRole('searchbox').fill('Ich suche eine Jacke');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('heading', { name: 'Farben, nach denen du suchen kannst' })).toBeVisible();
+  await expect(page.getByText(/^\d+ passende Teile$/)).toBeVisible();
+  await expect(page.locator('a[target="_blank"][href*="uniqlo"]').first()).toBeVisible();
+});
+
+test('Kleiderschrank: Teil anlegen und bewerten', async ({ page }) => {
+  await page.goto('./#/typ/info/cool-winter');
+  await page.getByRole('button', { name: 'Als meinen Typ wählen' }).click();
+  await expect(page).toHaveURL(/#\/typ$/);
+  await page.goto('./#/schrank/neu');
+  await page.getByRole('radio', { name: 'Farbwähler' }).click();
+  await page.getByLabel('Hex-Wert').fill('#E07A1F');
+  await expect(page.getByText('Eher nicht').first()).toBeVisible();
+  await expect(page.getByText('So trägst du es trotzdem')).toBeVisible();
+  await page.getByRole('button', { name: 'Speichern' }).click();
+  await expect(page).toHaveURL(/#\/schrank$/);
+  await expect(page.getByText('Grundgarderobe')).toBeVisible();
+});
+
+test('Geteilter Link enthält nur den Typ', async ({ page }) => {
+  await page.goto('./?typ=deep-winter');
+  await expect(page.getByRole('heading', { name: 'Geteilter Farbtyp' })).toBeVisible();
+  await expect(page.getByText('Dunkler Winter').first()).toBeVisible();
+});
+
+for (const path of ['#/start', '#/typ/info/soft-summer', '#/shop', '#/outfits', '#/schrank', '#/lernen', '#/einstellungen', '#/test/selfie']) {
+  test(`Barrierefreiheit (axe): ${path}`, async ({ page }) => {
+    await page.goto('./#/typ/info/soft-summer');
+    await page.getByRole('button', { name: 'Als meinen Typ wählen' }).click();
+    await expect(page).toHaveURL(/#\/typ$/);
+    await page.goto('./' + path);
+    await page.waitForTimeout(600);
+    const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    const serious = r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
+    expect(serious.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(', ')}`)).toEqual([]);
   });
-  expect(tracksLive).toBe(false);
-});
+}
 
-test('mobile Navigation öffnet alle Bereiche', async ({ page, isMobile }) => {
-  test.skip(!isMobile, 'Nur mobil');
-  await open(page);
-  await page.getByRole('button', { name: 'Mehr' }).click();
-  await page.getByRole('dialog', { name: 'Alle Bereiche' }).getByRole('link', { name: 'Farbakademie' }).click();
-  await expect(page.getByRole('heading', { name: 'Farbakademie' })).toBeVisible();
+test('Gesichtserkennung lädt lokal und meldet „kein Gesicht“ bei einem Bild ohne Gesicht', async ({ page }) => {
+  const external: string[] = [];
+  page.on('request', (r) => { if (!r.url().startsWith('http://localhost')) external.push(r.url()); });
+  await page.goto('./#/test/selfie');
+  await page.locator('input[type="file"]:not([capture])').setInputFiles('public/icon-512.png');
+  await expect(page.getByText(/kein Gesicht erkennen/)).toBeVisible({ timeout: 40_000 });
+  // Foto und Modell bleiben lokal: keine Anfragen an fremde Server
+  expect(external).toEqual([]);
 });

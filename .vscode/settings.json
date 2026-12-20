@@ -1,0 +1,9 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["content/seasons/*.json"], "url": "./content/schemas/season.schema.json" },
+    { "fileMatch": ["content/quiz.json"], "url": "./content/schemas/quiz.schema.json" },
+    { "fileMatch": ["content/products.json"], "url": "./content/schemas/products.schema.json" },
+    { "fileMatch": ["content/brands.json"], "url": "./content/schemas/brands.schema.json" },
+    { "fileMatch": ["content/looks.json"], "url": "./content/schemas/looks.schema.json" }
+  ]
+}

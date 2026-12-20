@@ -1,0 +1,307 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "deep-winter",
+  "family": "winter",
+  "name": "Dunkler Winter",
+  "tagline": "Tief, kühl und markant.",
+  "description": "Du strahlst in tiefen, dunklen Farben mit kühlem Einschlag. Schwarz, Tinte und Juwelentöne wirken an dir elegant statt streng. Helle, staubige Pastelltöne verschwinden an dir.",
+  "nature": [
+    "Nachthimmel",
+    "Brombeeren",
+    "Smaragde",
+    "Tinte"
+  ],
+  "dimensions": {
+    "undertone": -1,
+    "lightness": -2,
+    "intensity": 0.5,
+    "contrast": 1.5
+  },
+  "primaryDimension": "lightness",
+  "neighbors": [
+    "cool-winter",
+    "clear-winter"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Kühles Anthrazit",
+        "hex": "#2E3036"
+      },
+      {
+        "name": "Tiefes Marine",
+        "hex": "#1B2440"
+      },
+      {
+        "name": "Kühles Tannengrün",
+        "hex": "#133B32"
+      },
+      {
+        "name": "Kühles Burgund",
+        "hex": "#5A1530"
+      },
+      {
+        "name": "Dunkelgrau",
+        "hex": "#4A4C52"
+      },
+      {
+        "name": "Graphit",
+        "hex": "#3A3A40"
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Kirschrot",
+        "hex": "#B3122E"
+      },
+      {
+        "name": "Smaragd",
+        "hex": "#0E7C5B"
+      },
+      {
+        "name": "Saphir",
+        "hex": "#1F4FA0"
+      },
+      {
+        "name": "Amethyst",
+        "hex": "#6A3D8C"
+      },
+      {
+        "name": "Tiefes Fuchsia",
+        "hex": "#A3185E"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#DCE9F2"
+      },
+      {
+        "name": "Echtrot",
+        "hex": "#C8102E"
+      },
+      {
+        "name": "Kühles Petrol",
+        "hex": "#0B5D6B"
+      },
+      {
+        "name": "Kühles Schwarzbraun",
+        "hex": "#2B1F21"
+      },
+      {
+        "name": "Dunkles Mahagoni",
+        "hex": "#4A2228"
+      },
+      {
+        "name": "Bitterschokolade",
+        "hex": "#3A2A2A"
+      },
+      {
+        "name": "Kühles Flaschengrün",
+        "hex": "#10483C"
+      },
+      {
+        "name": "Kiefer",
+        "hex": "#1E4D45"
+      },
+      {
+        "name": "Tiefe Beere",
+        "hex": "#7A1A45"
+      },
+      {
+        "name": "Eisgrau",
+        "hex": "#E6E9F0"
+      },
+      {
+        "name": "Dunkle Aubergine",
+        "hex": "#3B1F4A"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Kühles Anthrazit",
+        "hex": "#2E3036"
+      },
+      {
+        "name": "Dunkelgrau",
+        "hex": "#4A4C52"
+      },
+      {
+        "name": "Tiefes Marine",
+        "hex": "#1B2440"
+      },
+      {
+        "name": "Graphit",
+        "hex": "#3A3A40"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Kirschrot",
+        "hex": "#B3122E"
+      },
+      {
+        "name": "Smaragd",
+        "hex": "#0E7C5B"
+      },
+      {
+        "name": "Saphir",
+        "hex": "#1F4FA0"
+      },
+      {
+        "name": "Amethyst",
+        "hex": "#6A3D8C"
+      },
+      {
+        "name": "Tiefes Fuchsia",
+        "hex": "#A3185E"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#DCE9F2"
+      },
+      {
+        "name": "Echtrot",
+        "hex": "#C8102E"
+      },
+      {
+        "name": "Kühles Petrol",
+        "hex": "#0B5D6B"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Orange",
+        "hex": "#E8792B",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Camel",
+        "hex": "#B18A5E",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Senfgelb",
+        "hex": "#C49A2C",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Pfirsich",
+        "hex": "#F4C2A1",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Warmes Beige",
+        "hex": "#C7B596",
+        "why": "Zu warm für deinen kühlen Unterton."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "silver"
+    ],
+    "ok": [
+      "gold"
+    ],
+    "avoid": [],
+    "tip": "Silber, Platin, Weißgold, auch dunkles Metall wie Gunmetal."
+  },
+  "contrast": {
+    "level": "hoch",
+    "tip": "Hoher Kontrast steht dir: Schwarz mit Reinweiß oder Tinte mit Smaragd. Nur Beige-in-Beige wirkt an dir fad."
+  },
+  "makeup": "Beerentöne, tiefes Rot, Pflaume, schwarzer Kajal.",
+  "hair": "Dunkelbraun bis Schwarz, kühles Espresso. Goldige Strähnen wirken schnell künstlich.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Dunkles Mahagoni",
+        "Tiefes Fuchsia",
+        "Echtrot"
+      ],
+      "example": "Dunkles Mahagoni für die Hose, Tiefes Fuchsia für Jacke oder Pullover, Echtrot für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kühles Tannengrün",
+        "Kiefer",
+        "Smaragd"
+      ],
+      "example": "Kühles Tannengrün für die Hose, Kiefer für Jacke oder Pullover, Smaragd für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Tiefes Marine",
+        "Amethyst",
+        "Kühles Burgund"
+      ],
+      "example": "Tiefes Marine für die Hose, Kühles Burgund für Jacke oder Pullover, Amethyst für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Saphir",
+        "Dunkle Aubergine",
+        "Kühles Burgund"
+      ],
+      "example": "Dunkle Aubergine für die Hose, Kühles Burgund für Jacke oder Pullover, Saphir für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Reinweiß",
+        "Kühles Flaschengrün",
+        "Tiefe Beere"
+      ],
+      "example": "Kühles Flaschengrün für die Hose, Tiefe Beere für Jacke oder Pullover, Reinweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Schwarz",
+        "Kühles Petrol",
+        "Kirschrot"
+      ],
+      "example": "Schwarz für die Hose, Kühles Petrol für Jacke oder Pullover, Kirschrot für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Schwarz",
+        "Reinweiß",
+        "Kirschrot"
+      ],
+      "example": "Hose in Schwarz, Shirt in Reinweiß und ein Pullover oder Schal in Kirschrot als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Tiefes Marine",
+        "Dunkelgrau",
+        "Amethyst"
+      ],
+      "example": "Hose in Tiefes Marine, Shirt in Dunkelgrau und ein Pullover oder Schal in Amethyst als Hingucker."
+    }
+  ]
+}

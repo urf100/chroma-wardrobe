@@ -7,7 +7,7 @@ name: Deploy GitHub Pages
 
 on:
   push:
-    branches: [main, claude/chromawardrobe-app-i3goso]
+    branches: [main, claude/eloquent-ride-f4thhc]
   workflow_dispatch:
 
 permissions:

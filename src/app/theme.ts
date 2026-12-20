@@ -1,45 +1,34 @@
-import { createContext, createElement, useContext, useEffect, useState, type ReactNode } from 'react';
+/**
+ * Dezente Akzente aus der eigenen Palette: Sobald der Farbtyp feststeht,
+ * übernimmt die Oberfläche eine Akzentfarbe (lesbar gemacht) und einen
+ * sehr hellen Ton für Flächen.
+ */
+import type { Season } from '@/content/schemas';
+import { contrastRatio, ensureContrast, oklch, oklchToHex, readableOn } from '@/domain/color';
 
-export type ThemeChoice = 'light' | 'dark' | 'system';
-const KEY = 'cw-theme';
+const PAPER = '#FAF7F2';
 
-function read(): ThemeChoice {
-  try {
-    const v = localStorage.getItem(KEY);
-    return v === 'light' || v === 'dark' || v === 'system' ? v : 'system';
-  } catch {
-    return 'system';
+export function accentFor(season: Season) {
+  // Die kräftigste Akzentfarbe mittlerer Helligkeit wirkt am schönsten
+  const raw = [...season.palette.accents].sort((a, b) => {
+    const A = oklch(a.hex), B = oklch(b.hex);
+    return B.c - Math.abs(B.l - 0.55) * 0.3 - (A.c - Math.abs(A.l - 0.55) * 0.3);
+  })[0].hex;
+  const accent = ensureContrast(raw, PAPER, 4.5);
+  const r = oklch(raw);
+  const soft = oklchToHex({ l: 0.95, c: Math.min(r.c, 0.04), h: r.h });
+  return { raw, accent, soft, ink: readableOn(accent) };
+}
+
+export function applyAccent(season: Season | undefined) {
+  const root = document.documentElement.style;
+  if (!season) {
+    ['--accent', '--accent-soft', '--accent-raw', '--accent-ink'].forEach((v) => root.removeProperty(v));
+    return;
   }
+  const a = accentFor(season);
+  root.setProperty('--accent', a.accent);
+  root.setProperty('--accent-soft', a.soft);
+  root.setProperty('--accent-raw', a.raw);
+  root.setProperty('--accent-ink', contrastRatio(a.accent, '#FFFFFF') >= 4.5 ? '#FFFFFF' : '#1A1714');
 }
-
-function apply(choice: ThemeChoice) {
-  const dark = choice === 'dark' || (choice === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  document.documentElement.classList.toggle('dark', dark);
-}
-
-function useThemeState(): [ThemeChoice, (t: ThemeChoice) => void] {
-  const [theme, setTheme] = useState<ThemeChoice>(read);
-  useEffect(() => {
-    apply(theme);
-    try {
-      localStorage.setItem(KEY, theme);
-    } catch {
-      /* privater Modus – Einstellung gilt nur für diese Sitzung */
-    }
-    if (theme !== 'system') return;
-    const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const fn = () => apply('system');
-    mq.addEventListener('change', fn);
-    return () => mq.removeEventListener('change', fn);
-  }, [theme]);
-  return [theme, setTheme];
-}
-
-const ThemeCtx = createContext<[ThemeChoice, (t: ThemeChoice) => void]>(['system', () => {}]);
-
-export function ThemeProvider({ children }: { children: ReactNode }) {
-  const value = useThemeState();
-  return createElement(ThemeCtx.Provider, { value }, children);
-}
-
-export const useTheme = () => useContext(ThemeCtx);

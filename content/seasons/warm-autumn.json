@@ -1,0 +1,352 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "warm-autumn",
+  "family": "autumn",
+  "name": "Warmer Herbst",
+  "tagline": "Warm, satt und erdig.",
+  "description": "Du strahlst in warmen, erdigen und satten Farben – wie ein Wald im Oktober. Gewürztöne, Olive und Rost wirken an dir selbstverständlich. Kühle Pastelltöne und reines Schwarz machen dich dagegen schnell blass.",
+  "nature": [
+    "Kürbisfeld",
+    "Zimt und Kurkuma",
+    "Wald im Oktober",
+    "Kastanien"
+  ],
+  "dimensions": {
+    "undertone": 2,
+    "lightness": -0.5,
+    "intensity": -0.5,
+    "contrast": 0
+  },
+  "primaryDimension": "undertone",
+  "neighbors": [
+    "warm-spring",
+    "deep-autumn"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Dunkelbraun",
+        "hex": "#4F382E"
+      },
+      {
+        "name": "Olivgrün",
+        "hex": "#656749"
+      },
+      {
+        "name": "Waldgrün",
+        "hex": "#35483A"
+      },
+      {
+        "name": "Camel",
+        "hex": "#B18A5E"
+      },
+      {
+        "name": "Marineblau",
+        "hex": "#263346"
+      },
+      {
+        "name": "Warmes Grau",
+        "hex": "#77736B"
+      },
+      {
+        "name": "Sandbeige",
+        "hex": "#CBB99C"
+      },
+      {
+        "name": "Warmes Taupe",
+        "hex": "#A69986"
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62"
+      },
+      {
+        "name": "Hellbeige",
+        "hex": "#D7C6AA"
+      },
+      {
+        "name": "Cremeweiß",
+        "hex": "#F3EAD7"
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E5D8BF"
+      },
+      {
+        "name": "Warmes Elfenbein",
+        "hex": "#EFE3C8"
+      },
+      {
+        "name": "Rostrot",
+        "hex": "#A65C3D"
+      },
+      {
+        "name": "Cognac",
+        "hex": "#A36132"
+      },
+      {
+        "name": "Kürbis",
+        "hex": "#C86A2A"
+      },
+      {
+        "name": "Senfgelb",
+        "hex": "#C49A2C"
+      },
+      {
+        "name": "Petrol",
+        "hex": "#3D777E"
+      },
+      {
+        "name": "Gedecktes Tomatenrot",
+        "hex": "#B4483A"
+      },
+      {
+        "name": "Moosgrün",
+        "hex": "#5E6B3A"
+      },
+      {
+        "name": "Terrakotta",
+        "hex": "#B5654A"
+      },
+      {
+        "name": "Ocker",
+        "hex": "#C08A3E"
+      },
+      {
+        "name": "Mittelbraun",
+        "hex": "#89674F"
+      },
+      {
+        "name": "Braun",
+        "hex": "#72533E"
+      },
+      {
+        "name": "Espresso",
+        "hex": "#3D2920"
+      },
+      {
+        "name": "Tabak",
+        "hex": "#7A5634"
+      },
+      {
+        "name": "Dunkelpetrol",
+        "hex": "#22525A"
+      },
+      {
+        "name": "Jeansblau",
+        "hex": "#465B73"
+      },
+      {
+        "name": "Warmes Flaschengrün",
+        "hex": "#2F4A3A"
+      },
+      {
+        "name": "Ziegelrot",
+        "hex": "#A0472E"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Cremeweiß",
+        "hex": "#F3EAD7"
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E5D8BF"
+      },
+      {
+        "name": "Warmes Elfenbein",
+        "hex": "#EFE3C8"
+      },
+      {
+        "name": "Camel",
+        "hex": "#B18A5E"
+      },
+      {
+        "name": "Sandbeige",
+        "hex": "#CBB99C"
+      },
+      {
+        "name": "Warmes Taupe",
+        "hex": "#A69986"
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62"
+      },
+      {
+        "name": "Warmes Grau",
+        "hex": "#77736B"
+      },
+      {
+        "name": "Hellbeige",
+        "hex": "#D7C6AA"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Rostrot",
+        "hex": "#A65C3D"
+      },
+      {
+        "name": "Cognac",
+        "hex": "#A36132"
+      },
+      {
+        "name": "Kürbis",
+        "hex": "#C86A2A"
+      },
+      {
+        "name": "Senfgelb",
+        "hex": "#C49A2C"
+      },
+      {
+        "name": "Petrol",
+        "hex": "#3D777E"
+      },
+      {
+        "name": "Gedecktes Tomatenrot",
+        "hex": "#B4483A"
+      },
+      {
+        "name": "Moosgrün",
+        "hex": "#5E6B3A"
+      },
+      {
+        "name": "Terrakotta",
+        "hex": "#B5654A"
+      },
+      {
+        "name": "Ocker",
+        "hex": "#C08A3E"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Eisblau",
+        "hex": "#DCE9F2",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Pink",
+        "hex": "#E5559B",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C1317A",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FAFAFA",
+        "why": "Reines Weiß wirkt an dir grell – Creme ist sanfter."
+      },
+      {
+        "name": "Kühles Grau",
+        "hex": "#50545D",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Lavendel",
+        "hex": "#B9A8D6",
+        "why": "Zu kühl für deinen warmen Unterton."
+      },
+      {
+        "name": "Kobaltblau",
+        "hex": "#2B52C4",
+        "why": "Zu kühl für deinen warmen Unterton."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold"
+    ],
+    "ok": [],
+    "avoid": [
+      "silver"
+    ],
+    "tip": "Gelbgold, Kupfer, Bronze und Messing. Silber wirkt neben dir oft grau."
+  },
+  "contrast": {
+    "level": "mittel",
+    "tip": "Mittlerer Kontrast: Creme zu Schokobraun oder Senf zu Petrol. Statt Schwarz lieber Dunkelbraun oder Olive."
+  },
+  "makeup": "Terrakotta, Ziegelrot, Bronze, goldene und kupferne Lidschatten.",
+  "hair": "Kupfer, Kastanie, Goldbraun, Schokolade mit warmen Reflexen.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Braun",
+        "Kürbis",
+        "Senfgelb"
+      ],
+      "example": "Braun für die Hose, Kürbis für Jacke oder Pullover, Senfgelb für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Olivgrün",
+        "Khaki",
+        "Senfgelb"
+      ],
+      "example": "Olivgrün für die Hose, Khaki für Jacke oder Pullover, Senfgelb für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Rostrot",
+        "Camel",
+        "Olivgrün"
+      ],
+      "example": "Olivgrün für die Hose, Rostrot für Jacke oder Pullover, Camel für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Gedecktes Tomatenrot",
+        "Ocker",
+        "Olivgrün"
+      ],
+      "example": "Olivgrün für die Hose, Gedecktes Tomatenrot für Jacke oder Pullover, Ocker für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Cremeweiß",
+        "Marineblau",
+        "Warmes Taupe"
+      ],
+      "example": "Marineblau für die Hose, Warmes Taupe für Jacke oder Pullover, Cremeweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Ecru",
+        "Dunkelpetrol",
+        "Ziegelrot"
+      ],
+      "example": "Dunkelpetrol für die Hose, Ziegelrot für Jacke oder Pullover, Ecru für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Warmes Grau",
+        "Cremeweiß",
+        "Rostrot"
+      ],
+      "example": "Hose in Warmes Grau, Shirt in Cremeweiß und ein Pullover oder Schal in Rostrot als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Khaki",
+        "Warmes Elfenbein",
+        "Senfgelb"
+      ],
+      "example": "Hose in Khaki, Shirt in Warmes Elfenbein und ein Pullover oder Schal in Senfgelb als Hingucker."
+    }
+  ]
+}

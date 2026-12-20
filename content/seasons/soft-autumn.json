@@ -1,0 +1,321 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "soft-autumn",
+  "family": "autumn",
+  "name": "Weicher Herbst",
+  "tagline": "Gedämpft, erdig und sanft warm.",
+  "description": "Dir stehen weiche, warme Naturtöne mit wenig Leuchtkraft. Denk an trockenes Herbstlaub im Morgennebel. Knallige und eiskalte Farben drängen sich an dir schnell in den Vordergrund.",
+  "nature": [
+    "Herbstlaub im Nebel",
+    "Olivenhain",
+    "Milchkaffee",
+    "getrocknete Gräser"
+  ],
+  "dimensions": {
+    "undertone": 1,
+    "lightness": 0,
+    "intensity": -2,
+    "contrast": -1
+  },
+  "primaryDimension": "intensity",
+  "neighbors": [
+    "soft-summer",
+    "warm-autumn"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Warmes Taupe",
+        "hex": "#A69986"
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62"
+      },
+      {
+        "name": "Weiches Mittelbraun",
+        "hex": "#8A6E55"
+      },
+      {
+        "name": "Warmes Graugrün",
+        "hex": "#7A7A5E"
+      },
+      {
+        "name": "Weicher Kaffee",
+        "hex": "#7A5F4B"
+      },
+      {
+        "name": "Warmes Graumarine",
+        "hex": "#4E5866"
+      },
+      {
+        "name": "Sandbeige",
+        "hex": "#CBB99C"
+      },
+      {
+        "name": "Warmes Steingrau",
+        "hex": "#8E8A82"
+      },
+      {
+        "name": "Weiches Mokka",
+        "hex": "#6B5A4C"
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E5D8BF"
+      },
+      {
+        "name": "Haferweiß",
+        "hex": "#E9DFCC"
+      },
+      {
+        "name": "Gedeckter Lachs",
+        "hex": "#D49A82"
+      },
+      {
+        "name": "Weiche Terrakotta",
+        "hex": "#B87560"
+      },
+      {
+        "name": "Warmes Salbei",
+        "hex": "#9DA37E"
+      },
+      {
+        "name": "Weicher Senf",
+        "hex": "#C4A55A"
+      },
+      {
+        "name": "Gedecktes Jadegrün",
+        "hex": "#6E9A84"
+      },
+      {
+        "name": "Gedecktes Petrol",
+        "hex": "#5A7F80"
+      },
+      {
+        "name": "Warmes Altrosa",
+        "hex": "#C49384"
+      },
+      {
+        "name": "Gedeckter Pfirsich",
+        "hex": "#E0B49A"
+      },
+      {
+        "name": "Gedecktes Camel",
+        "hex": "#B49773"
+      },
+      {
+        "name": "Milchschokolade",
+        "hex": "#6E5444"
+      },
+      {
+        "name": "Warmes Graublau",
+        "hex": "#6F7E86"
+      },
+      {
+        "name": "Gedecktes Jeansblau",
+        "hex": "#5C6D7E"
+      },
+      {
+        "name": "Weiches Moos",
+        "hex": "#6E7350"
+      },
+      {
+        "name": "Warmes Rosenholz",
+        "hex": "#A9706A"
+      },
+      {
+        "name": "Gedecktes Rostrot",
+        "hex": "#9C5E47"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Ecru",
+        "hex": "#E5D8BF"
+      },
+      {
+        "name": "Haferweiß",
+        "hex": "#E9DFCC"
+      },
+      {
+        "name": "Warmes Taupe",
+        "hex": "#A69986"
+      },
+      {
+        "name": "Sandbeige",
+        "hex": "#CBB99C"
+      },
+      {
+        "name": "Khaki",
+        "hex": "#8F8A62"
+      },
+      {
+        "name": "Warmes Steingrau",
+        "hex": "#8E8A82"
+      },
+      {
+        "name": "Weiches Mokka",
+        "hex": "#6B5A4C"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Gedeckter Lachs",
+        "hex": "#D49A82"
+      },
+      {
+        "name": "Weiche Terrakotta",
+        "hex": "#B87560"
+      },
+      {
+        "name": "Warmes Salbei",
+        "hex": "#9DA37E"
+      },
+      {
+        "name": "Weicher Senf",
+        "hex": "#C4A55A"
+      },
+      {
+        "name": "Gedecktes Jadegrün",
+        "hex": "#6E9A84"
+      },
+      {
+        "name": "Gedecktes Petrol",
+        "hex": "#5A7F80"
+      },
+      {
+        "name": "Warmes Altrosa",
+        "hex": "#C49384"
+      },
+      {
+        "name": "Gedeckter Pfirsich",
+        "hex": "#E0B49A"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111",
+        "why": "Reines Schwarz wirkt an dir hart."
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF",
+        "why": "Reines Weiß wirkt an dir grell – Creme ist sanfter."
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C1317A",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      },
+      {
+        "name": "Kobaltblau",
+        "hex": "#2B52C4",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#DCE9F2",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Signalrot",
+        "hex": "#D32F2F",
+        "why": "Zu grell, es drängt sich vor dein Gesicht."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold"
+    ],
+    "ok": [
+      "rosegold"
+    ],
+    "avoid": [
+      "silver"
+    ],
+    "tip": "Mattes Gold, Bronze und Messing. Stark glänzendes Silber wirkt neben dir hart."
+  },
+  "contrast": {
+    "level": "niedrig",
+    "tip": "Ton in Ton wirkt am besten: Camel mit Olive oder Sand mit Terrakotta. Schwarz-Weiß ist dir meist zu hart."
+  },
+  "makeup": "Pfirsich, Nude mit warmem Unterton, Terrakotta, braune Wimperntusche.",
+  "hair": "Dunkelblond, Hellbraun, Haselnuss mit dezenten Goldreflexen.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Weicher Kaffee",
+        "Gedecktes Camel",
+        "Gedeckter Pfirsich"
+      ],
+      "example": "Weicher Kaffee für die Hose, Gedecktes Camel für Jacke oder Pullover, Gedeckter Pfirsich für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Weiches Moos",
+        "Warmes Salbei",
+        "Weicher Senf"
+      ],
+      "example": "Weiches Moos für die Hose, Warmes Salbei für Jacke oder Pullover, Weicher Senf für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Weiches Mittelbraun",
+        "Warmes Salbei",
+        "Gedecktes Jadegrün"
+      ],
+      "example": "Weiches Mittelbraun für die Hose, Gedecktes Jadegrün für Jacke oder Pullover, Warmes Salbei für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Gedeckter Lachs",
+        "Gedecktes Camel",
+        "Khaki"
+      ],
+      "example": "Khaki für die Hose, Gedecktes Camel für Jacke oder Pullover, Gedeckter Lachs für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Ecru",
+        "Warmes Graumarine",
+        "Warmes Taupe"
+      ],
+      "example": "Warmes Graumarine für die Hose, Warmes Taupe für Jacke oder Pullover, Ecru für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Haferweiß",
+        "Weiches Mokka",
+        "Gedecktes Jeansblau"
+      ],
+      "example": "Weiches Mokka für die Hose, Gedecktes Jeansblau für Jacke oder Pullover, Haferweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Weiches Mokka",
+        "Haferweiß",
+        "Gedeckter Lachs"
+      ],
+      "example": "Hose in Weiches Mokka, Shirt in Haferweiß und ein Pullover oder Schal in Gedeckter Lachs als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Khaki",
+        "Ecru",
+        "Weicher Senf"
+      ],
+      "example": "Hose in Khaki, Shirt in Ecru und ein Pullover oder Schal in Weicher Senf als Hingucker."
+    }
+  ]
+}

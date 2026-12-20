@@ -1,0 +1,314 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "cool-winter",
+  "family": "winter",
+  "name": "Kühler Winter",
+  "tagline": "Kühl, klar und kontrastreich.",
+  "description": "Ein kühler Unterton und deutlicher Kontrast prägen dich. Eisige, klare Farben und kühles Rot bringen dich zum Leuchten. Warme Erdtöne wie Camel oder Senf lassen dich dagegen fahl wirken.",
+  "nature": [
+    "frischer Schnee mit Tannen",
+    "Eisberg",
+    "Granatäpfel",
+    "Saphire"
+  ],
+  "dimensions": {
+    "undertone": -2,
+    "lightness": -0.5,
+    "intensity": 1,
+    "contrast": 1.5
+  },
+  "primaryDimension": "undertone",
+  "neighbors": [
+    "clear-winter",
+    "deep-winter"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Marine",
+        "hex": "#1F2D5A"
+      },
+      {
+        "name": "Kühles Anthrazit",
+        "hex": "#33363D"
+      },
+      {
+        "name": "Kühles Mittelgrau",
+        "hex": "#7A7E87"
+      },
+      {
+        "name": "Eisgrau",
+        "hex": "#D5D9DE"
+      },
+      {
+        "name": "Silbergrau",
+        "hex": "#B9BCC1"
+      },
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Königsblau",
+        "hex": "#2C4FA3"
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C1317A"
+      },
+      {
+        "name": "Kühles Kirschrot",
+        "hex": "#B0153F"
+      },
+      {
+        "name": "Smaragd",
+        "hex": "#009473"
+      },
+      {
+        "name": "Eisrosa",
+        "hex": "#F2D6E3"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#D6E8F5"
+      },
+      {
+        "name": "Violett",
+        "hex": "#5B3E96"
+      },
+      {
+        "name": "Kühles Pink",
+        "hex": "#D9337A"
+      },
+      {
+        "name": "Eisminze",
+        "hex": "#CFEDE4"
+      },
+      {
+        "name": "Kühle Bitterschokolade",
+        "hex": "#3A2A2E"
+      },
+      {
+        "name": "Kühles Taupe",
+        "hex": "#6E6466"
+      },
+      {
+        "name": "Kühle Kiefer",
+        "hex": "#1B5E57"
+      },
+      {
+        "name": "Kühle Jade",
+        "hex": "#2E8B7A"
+      },
+      {
+        "name": "Rubin",
+        "hex": "#9B111E"
+      },
+      {
+        "name": "Himbeere",
+        "hex": "#C2185B"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#C9D7EE"
+      },
+      {
+        "name": "Kühles Beerenrot",
+        "hex": "#7A1F4E"
+      },
+      {
+        "name": "Kühles Petrol",
+        "hex": "#00756F"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Reinweiß",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Schwarz",
+        "hex": "#111111"
+      },
+      {
+        "name": "Kühles Anthrazit",
+        "hex": "#33363D"
+      },
+      {
+        "name": "Kühles Mittelgrau",
+        "hex": "#7A7E87"
+      },
+      {
+        "name": "Silbergrau",
+        "hex": "#B9BCC1"
+      },
+      {
+        "name": "Marine",
+        "hex": "#1F2D5A"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Königsblau",
+        "hex": "#2C4FA3"
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C1317A"
+      },
+      {
+        "name": "Kühles Kirschrot",
+        "hex": "#B0153F"
+      },
+      {
+        "name": "Smaragd",
+        "hex": "#009473"
+      },
+      {
+        "name": "Eisrosa",
+        "hex": "#F2D6E3"
+      },
+      {
+        "name": "Eisblau",
+        "hex": "#D6E8F5"
+      },
+      {
+        "name": "Violett",
+        "hex": "#5B3E96"
+      },
+      {
+        "name": "Kühles Pink",
+        "hex": "#D9337A"
+      },
+      {
+        "name": "Eisminze",
+        "hex": "#CFEDE4"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Orange",
+        "hex": "#E8792B",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Rostrot",
+        "hex": "#A65C3D",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Camel",
+        "hex": "#B18A5E",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Olivgrün",
+        "hex": "#656749",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Senfgelb",
+        "hex": "#C49A2C",
+        "why": "Zu warm für deinen kühlen Unterton."
+      },
+      {
+        "name": "Cremegelb",
+        "hex": "#F3E5B5",
+        "why": "Zu warm für deinen kühlen Unterton."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "silver"
+    ],
+    "ok": [],
+    "avoid": [
+      "gold"
+    ],
+    "tip": "Silber, Weißgold und Platin. Gelbgold wirkt neben dir schnell unpassend."
+  },
+  "contrast": {
+    "level": "hoch",
+    "tip": "Spiel mit Kontrast: Marine mit Reinweiß oder Schwarz mit Eisblau."
+  },
+  "makeup": "Kühles Rot, Fuchsia, Beere, graue und schwarze Konturen.",
+  "hair": "Kühles Dunkelbraun, Schwarz, Silbergrau. Warme Kupfertöne meiden.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kühles Beerenrot",
+        "Himbeere",
+        "Kühles Pink"
+      ],
+      "example": "Kühles Beerenrot für die Hose, Himbeere für Jacke oder Pullover, Kühles Pink für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kühle Kiefer",
+        "Kühle Jade",
+        "Smaragd"
+      ],
+      "example": "Kühle Kiefer für die Hose, Kühle Jade für Jacke oder Pullover, Smaragd für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Marine",
+        "Violett",
+        "Fuchsia"
+      ],
+      "example": "Marine für die Hose, Violett für Jacke oder Pullover, Fuchsia für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Fuchsia",
+        "Rubin"
+      ],
+      "example": "Rubin unten, Fuchsia oben – dazu Schuhe in einem neutralen Ton."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Reinweiß",
+        "Kühles Kirschrot",
+        "Kühles Petrol"
+      ],
+      "example": "Kühles Kirschrot für die Hose, Kühles Petrol für Jacke oder Pullover, Reinweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Schwarz",
+        "Eisrosa",
+        "Eisminze"
+      ],
+      "example": "Schwarz für die Hose, Eisrosa für Jacke oder Pullover, Eisminze für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Schwarz",
+        "Reinweiß",
+        "Königsblau"
+      ],
+      "example": "Hose in Schwarz, Shirt in Reinweiß und ein Pullover oder Schal in Königsblau als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Marine",
+        "Silbergrau",
+        "Smaragd"
+      ],
+      "example": "Hose in Marine, Shirt in Silbergrau und ein Pullover oder Schal in Smaragd als Hingucker."
+    }
+  ]
+}

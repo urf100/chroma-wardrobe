@@ -1,37 +1,69 @@
 /**
- * IndexedDB-Schema (via Dexie).
- *
- * Versionierung: Jede Schemaänderung bekommt eine neue `this.version(n)`.
- * Datenmigrationen laufen in `.upgrade(tx => …)`. Alte Versionen werden NIE
- * entfernt, damit Nutzer mit älteren Datenbanken sauber migriert werden.
- *
- * Beispiel für eine spätere Migration:
- *   this.version(2).stores({ garments: 'id, profileId, …, wearCount' })
- *     .upgrade((tx) => tx.table('garments').toCollection().modify((g) => { g.wearCount = 0; }));
+ * Lokale Datenbank (IndexedDB über Dexie). Nichts verlässt das Gerät.
  */
-import Dexie, { type EntityTable } from 'dexie';
-import type { Garment, Outfit, RecommendationFeedback, SettingEntry, StoredImage, UserProfile } from '@/domain/types';
+import Dexie, { type Table } from 'dexie';
+import type { Gender, SeasonId } from '@/content/schemas';
+import type { QuizAnswers } from '@/domain/typing/scoring';
+import type { WardrobeItem } from '@/domain/wardrobe';
 
-/** Version des Datenformats (für Backups und Migrationen). */
-export const DATA_SCHEMA_VERSION = 1;
+export interface SelfieColors {
+  skin: string;
+  eyes: string | null;
+  hair: string | null;
+  whiteBalanced: boolean;
+}
 
-export class ChromaDB extends Dexie {
-  profiles!: EntityTable<UserProfile, 'id'>;
-  garments!: EntityTable<Garment, 'id'>;
-  outfits!: EntityTable<Outfit, 'id'>;
-  images!: EntityTable<StoredImage, 'id'>;
-  feedback!: EntityTable<RecommendationFeedback, 'id'>;
-  settings!: EntityTable<SettingEntry, 'key'>;
+export interface Profile {
+  /** Aktueller Farbtyp (aus dem Test oder selbst gewählt). */
+  seasonId: SeasonId | null;
+  source: 'quiz' | 'manual' | 'shared' | null;
+  gender: Gender | 'all';
+  onboarded: boolean;
+  answers: QuizAnswers;
+  selfie: SelfieColors | null;
+  testedAt: number | null;
+}
 
-  constructor(name = 'chromawardrobe') {
-    super(name);
+export const DEFAULT_PROFILE: Profile = {
+  seasonId: null,
+  source: null,
+  gender: 'all',
+  onboarded: false,
+  answers: {},
+  selfie: null,
+  testedAt: null,
+};
+
+export interface SavedEntry {
+  id: string; // z. B. "look:warm-autumn-men-casual", "product:uq-…", "outfit:i1+i2"
+  kind: 'look' | 'product' | 'outfit';
+  /** Für Outfits aus dem Schrank: die IDs der Teile. */
+  itemIds?: string[];
+  missing?: { category: string; hex: string; name: string } | null;
+  createdAt: number;
+}
+
+export interface KV { key: string; value: unknown }
+export interface PhotoEntry { id: string; blob: Blob }
+
+class FarbtypDB extends Dexie {
+  kv!: Table<KV, string>;
+  items!: Table<WardrobeItem, string>;
+  saved!: Table<SavedEntry, string>;
+  photos!: Table<PhotoEntry, string>;
+
+  constructor() {
+    super('farbtyp');
     this.version(1).stores({
-      profiles: 'id, name, updatedAt',
-      garments: 'id, profileId, [profileId+ownership], category, subcategory, updatedAt',
-      outfits: 'id, profileId, updatedAt',
-      images: 'id, profileId',
-      feedback: 'id, profileId, [profileId+targetKey]',
-      settings: 'key',
+      kv: 'key',
+      items: 'id, category, createdAt',
+      saved: 'id, kind, createdAt',
+      photos: 'id',
     });
   }
 }
+
+export const db = new FarbtypDB();
+
+export const uid = () =>
+  typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36);

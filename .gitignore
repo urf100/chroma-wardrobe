@@ -5,22 +5,25 @@ dist-ssr/
 *.tsbuildinfo
 coverage/
 
+# Wird bei `npm install` aus node_modules kopiert (scripts/copy-mediapipe.mjs)
+public/mediapipe/
+
 # Testartefakte
 test-results/
 playwright-report/
 blob-report/
 playwright/.cache/
+lighthouse-report*
 
 # Editor / System
 .DS_Store
 .idea/
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
 *.log
 *.local
 
-# Persönliche Daten dürfen niemals ins Repository gelangen
+# Persönliche Daten (Backups) gehören nie ins Repository
 backups/
-*.chromawardrobe.json
-chromawardrobe-backup-*.json
-personal-data/
+farbtyp-backup-*.json
