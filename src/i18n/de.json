@@ -1,0 +1,719 @@
+{
+  "app": {
+    "name": "Farbtyp",
+    "tagline": "Farben, die dir stehen.",
+    "disclaimer": "Die Farbanalyse ist eine Orientierung, keine exakte Wissenschaft. Licht, Kamera und Bildschirm beeinflussen, wie Farben wirken. Vertrau am Ende deinem Spiegel.",
+    "privacy": "Deine Fotos verlassen nie dein Gerät. Die Gesichtserkennung läuft direkt im Browser, es gibt keinen Server und kein Konto.",
+    "placeholderData": "Beispieldaten: Farben, Preise und Links der Produkte sind noch Platzhalter."
+  },
+  "nav": {
+    "type": "Mein Typ",
+    "shop": "Shop",
+    "outfits": "Outfits",
+    "wardrobe": "Schrank",
+    "main": "Hauptnavigation",
+    "back": "Zurück",
+    "close": "Schließen",
+    "settings": "Einstellungen"
+  },
+  "common": {
+    "continue": "Weiter",
+    "start": "Los geht's",
+    "skip": "Überspringen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "done": "Fertig",
+    "all": "Alle",
+    "more": "Mehr",
+    "showAll": "Alle anzeigen",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "retry": "Nochmal versuchen",
+    "unsure": "Weiß ich nicht",
+    "optional": "optional",
+    "hex": "Hex",
+    "saved": "Gemerkt",
+    "save_item": "Merken",
+    "unsave": "Nicht mehr merken",
+    "open": "Öffnen",
+    "loading": "Einen Moment …",
+    "percent": "{n} %",
+    "new": "Neu"
+  },
+  "gender": {
+    "label": "Für wen suchst du?",
+    "women": "Damen",
+    "men": "Herren",
+    "all": "Beides",
+    "unisex": "Unisex"
+  },
+  "onboarding": {
+    "s1_title": "Farben, die dir stehen.",
+    "s1_text": "Finde in zwei Minuten deinen Farbtyp und entdecke Kleidung, in der du frisch und lebendig aussiehst.",
+    "s2_title": "So funktioniert's",
+    "s2_steps": [
+      {
+        "title": "Kurzes Quiz",
+        "text": "13 einfache Fragen. Ohne Fachwissen, mit Bildern."
+      },
+      {
+        "title": "Selfie, wenn du magst",
+        "text": "Die App liest Haut-, Augen- und Haarfarbe. Das Foto bleibt auf deinem Gerät."
+      },
+      {
+        "title": "Passende Teile finden",
+        "text": "Looks, Farbpalette und Vorschläge von Colorful Standard, Armedangels und Uniqlo."
+      }
+    ],
+    "s3_title": "Für wen suchen wir?",
+    "s3_text": "Damit wir dir passende Looks und Produkte zeigen. Du kannst das jederzeit ändern.",
+    "startTest": "Farbtyp bestimmen",
+    "knowType": "Ich kenne meinen Typ schon",
+    "step": "Schritt {n} von 3"
+  },
+  "dimensions": {
+    "undertone": {
+      "label": "Unterton",
+      "neg": "kühl",
+      "pos": "warm",
+      "neutral": "neutral",
+      "explain": "Der Unterton ist der Farbschimmer unter deiner Haut, unabhängig davon, ob sie hell oder dunkel ist. Warm heißt: eher golden, pfirsichfarben. Kühl heißt: eher rosig, bläulich.",
+      "sentence": "Dein Unterton wirkt eher {word}, weil {reasons}.",
+      "w_pos": "warm",
+      "w_neg": "kühl",
+      "w_neutral": "neutral"
+    },
+    "lightness": {
+      "label": "Helligkeit",
+      "neg": "dunkel",
+      "pos": "hell",
+      "neutral": "mittel",
+      "explain": "Wie hell oder dunkel deine Farben insgesamt wirken: Haut, Haare und Augen zusammen.",
+      "sentence": "Insgesamt wirkst du eher {word}, weil {reasons}.",
+      "w_pos": "hell",
+      "w_neg": "dunkel",
+      "w_neutral": "mittelhell"
+    },
+    "intensity": {
+      "label": "Intensität",
+      "neg": "gedämpft",
+      "pos": "klar",
+      "neutral": "mittel",
+      "explain": "Wie kräftig deine Farben sind. Klar heißt: leuchtend wie ein Edelstein. Gedämpft heißt: weich und leicht vergraut, wie bei Nebel.",
+      "sentence": "Dir stehen eher {word} Farben, weil {reasons}.",
+      "w_pos": "klare",
+      "w_neg": "gedämpfte",
+      "w_neutral": "mittelkräftige"
+    },
+    "contrast": {
+      "label": "Kontrast",
+      "neg": "niedrig",
+      "pos": "hoch",
+      "neutral": "mittel",
+      "explain": "Wie stark sich Haut, Haare und Augen voneinander abheben. Dunkles Haar zu heller Haut ist ein hoher Kontrast.",
+      "sentence": "Dein Kontrast ist eher {word}, weil {reasons}.",
+      "w_pos": "hoch",
+      "w_neg": "niedrig",
+      "w_neutral": "mittel"
+    },
+    "sentenceNoReason": "Zu „{label}“ haben wir noch wenige Hinweise. Wir gehen erst einmal von „{word}“ aus."
+  },
+  "families": {
+    "spring": "Frühling",
+    "summer": "Sommer",
+    "autumn": "Herbst",
+    "winter": "Winter"
+  },
+  "metals": {
+    "gold": "Gold",
+    "silver": "Silber",
+    "rosegold": "Roségold"
+  },
+  "rules": {
+    "tonal": {
+      "title": "Ton in Ton",
+      "text": "Mehrere Helligkeiten einer Farbe, zum Beispiel Hellblau, Mittelblau und Marine. Wirkt edel und ruhig."
+    },
+    "analog": {
+      "title": "Farbnachbarn",
+      "text": "Farben, die im Farbkreis nebeneinander liegen, zum Beispiel Gelb, Orange und Rot. Harmonisch und trotzdem lebendig."
+    },
+    "complementary": {
+      "title": "Gegensätze",
+      "text": "Farben, die sich im Farbkreis gegenüberliegen, zum Beispiel Blau und Orange. Sehr lebendig, deshalb am besten mit einem ruhigen Ton dazu."
+    },
+    "neutralAccent": {
+      "title": "Ruhig mit Farbtupfer",
+      "text": "Eine ruhige Basis aus Neutraltönen plus eine Akzentfarbe. Funktioniert immer."
+    }
+  },
+  "occasions": {
+    "casual": "Alltag",
+    "office": "Büro",
+    "evening": "Abend"
+  },
+  "wearSeasons": {
+    "spring": "Frühling",
+    "summer": "Sommer",
+    "autumn": "Herbst",
+    "winter": "Winter"
+  },
+  "fit": {
+    "perfect": "Passt perfekt",
+    "ok": "Okay",
+    "no": "Eher nicht",
+    "perfect_long": "Diese Farbe ist (fast) genau in deiner Palette.",
+    "ok_long": "Nicht ganz deine Palette, aber gut tragbar, vor allem mit passenden Farben kombiniert.",
+    "no_long": "Diese Farbe liegt weit weg von deiner Palette und kann dich blass oder müde wirken lassen.",
+    "closest": "Am nächsten: {name}",
+    "deltaE": "Farbabstand ΔE {n}",
+    "deltaE_explain": "ΔE (Delta E) misst, wie verschieden zwei Farben für das Auge wirken. Unter 7: kaum Unterschied. Über 13: deutlich anders.",
+    "howToWear": "So trägst du es trotzdem",
+    "tips": [
+      "Weit weg vom Gesicht tragen: als Hose, Rock, Schuhe oder Tasche.",
+      "Zwischen Gesicht und Teil eine Palettenfarbe bringen, zum Beispiel einen Schal oder Kragen.",
+      "Mit Farben aus deiner Palette kombinieren, dann fällt es weniger auf."
+    ]
+  },
+  "test": {
+    "title": "Farbtyp bestimmen",
+    "intro": "Zwei Wege, die du kombinieren kannst. Je mehr wir wissen, desto genauer wird das Ergebnis.",
+    "quizTitle": "Quiz",
+    "quizText": "13 Fragen, etwa 2 Minuten.",
+    "selfieTitle": "Selfie dazu",
+    "selfieText": "Macht das Ergebnis genauer. Bleibt auf deinem Gerät.",
+    "withSelfie": "Mit Selfie starten",
+    "quizOnly": "Nur Quiz",
+    "question": "Frage {n} von {total}",
+    "compareHint": "Halte etwas in diesen Farben an dein Gesicht oder stell es dir vor.",
+    "compareWithPhoto": "Vergleiche dein Foto mit beiden Rändern.",
+    "finish": "Ergebnis anzeigen",
+    "resume": "Quiz fortsetzen"
+  },
+  "selfie": {
+    "title": "Selfie-Analyse",
+    "tipsTitle": "Für ein gutes Ergebnis",
+    "tips": [
+      {
+        "title": "Tageslicht",
+        "text": "Stell dich ans Fenster, ohne direkte Sonne. Kein Kunstlicht."
+      },
+      {
+        "title": "Ohne Make-up",
+        "text": "Make-up verändert deinen Hautton."
+      },
+      {
+        "title": "Keine Filter",
+        "text": "Normale Kamera, keine Beauty- oder Farbfilter."
+      },
+      {
+        "title": "Haare sichtbar",
+        "text": "Gesicht gerade in die Kamera, Haare und Stirn im Bild, Brille ab."
+      }
+    ],
+    "paperTip": "Tipp: Halte ein weißes Blatt Papier mit ins Bild. Dann können wir Farbstiche des Lichts herausrechnen.",
+    "takePhoto": "Foto aufnehmen",
+    "choosePhoto": "Foto auswählen",
+    "analyzing": "Gesicht wird erkannt …",
+    "loadingModel": "Gesichtserkennung wird geladen (einmalig ca. 15 MB) …",
+    "noFace": "Wir konnten kein Gesicht erkennen. Versuch es mit einem helleren Foto, auf dem dein Gesicht gerade und gut sichtbar ist.",
+    "error": "Die Gesichtserkennung konnte nicht gestartet werden. Du kannst die Farben auch selbst wählen oder nur das Quiz machen.",
+    "detected": "Das haben wir erkannt",
+    "detectedText": "Stimmt das ungefähr? Tippe auf eine Farbe, um sie zu korrigieren.",
+    "skin": "Haut",
+    "eyes": "Augen",
+    "hair": "Haare",
+    "whiteBalance": "Weißabgleich",
+    "whiteBalanceText": "Tippe im Foto auf das weiße Papier.",
+    "whiteBalanceOn": "Weißabgleich aktiv",
+    "whiteBalanceStart": "Weißes Papier antippen",
+    "whiteBalanceReset": "Weißabgleich entfernen",
+    "pickFromPhoto": "Im Foto antippen",
+    "pickTarget": "Tippe im Foto auf: {part}",
+    "presets": "Oder wähle einen Ton",
+    "custom": "Eigene Farbe",
+    "keepPhoto": "Foto für den Drapier-Test auf diesem Gerät speichern",
+    "useResult": "Weiter zum Quiz",
+    "markers": "Messpunkte: Wangen und Stirn (Haut), Iris (Augen), über der Stirn (Haare)",
+    "lowQuality": "Teile des Fotos sind über- oder unterbelichtet. Das Ergebnis kann ungenau sein."
+  },
+  "result": {
+    "title": "Dein Ergebnis",
+    "youAre": "Du bist wahrscheinlich",
+    "match": "{n} % Übereinstimmung",
+    "neighbor": "Auch möglich: {name}",
+    "neighborText": "Nachbartypen teilen viele Farben. Probier im Drapier-Test aus, welcher dir besser gefällt.",
+    "why": "Warum?",
+    "confidence": {
+      "high": "Ziemlich eindeutig",
+      "medium": "Eher sicher",
+      "low": "Noch unsicher, beantworte mehr Fragen oder mach ein Selfie"
+    },
+    "accept": "Passt! Zeig mir Looks",
+    "drape": "Selbst vergleichen (Drapier-Test)",
+    "change": "Anderen Typ wählen",
+    "otherTypes": "Wahrscheinlichkeiten",
+    "redo": "Test wiederholen"
+  },
+  "type": {
+    "none_title": "Finde deinen Farbtyp",
+    "none_text": "Beantworte ein paar Fragen. Wir zeigen dir danach deine Farben, passende Looks und Teile zum Nachshoppen.",
+    "browse": "Alle 12 Typen ansehen",
+    "yourType": "Dein Farbtyp",
+    "looksTitle": "Looks für dich",
+    "looksMore": "Alle Looks",
+    "paletteTitle": "Deine Farben",
+    "paletteMore": "Ganze Palette",
+    "combineTitle": "So kombinierst du",
+    "detailsTitle": "Gut zu wissen",
+    "metals": "Schmuck & Metalle",
+    "makeup": "Make-up",
+    "hair": "Haarfarbe",
+    "contrast": "Dein Kontrast",
+    "nature": "Wie in der Natur",
+    "tools": "Mehr für dich",
+    "drape": "Drapier-Test",
+    "drapeText": "Dein Foto mit farbigen Rändern",
+    "pass": "Farbpass",
+    "passText": "Als Bild speichern & teilen",
+    "scan": "Einkaufsmodus",
+    "scanText": "Im Laden Farben prüfen",
+    "learn": "Farben verstehen",
+    "learnText": "Farbkreis, Unterton, Kontrast",
+    "redo": "Test neu machen",
+    "change": "Typ ändern",
+    "source_manual": "Selbst gewählt",
+    "source_quiz": "Aus dem Test",
+    "source_shared": "Aus einem geteilten Link",
+    "chooseTitle": "Wähle deinen Typ",
+    "chooseText": "Tippe auf einen Typ, um ihn anzusehen. Mit „Als meinen Typ wählen“ übernimmst du ihn.",
+    "setMine": "Als meinen Typ wählen",
+    "isMine": "Das ist dein Typ",
+    "avoidTitle": "Eher meiden",
+    "neutralsTitle": "Neutraltöne",
+    "accentsTitle": "Akzentfarben",
+    "coreTitle": "Deine Palette",
+    "paletteHint": "Neutraltöne sind deine Basis für Hosen, Mäntel und Schuhe. Akzentfarben bringen Leben ins Outfit, am besten nah am Gesicht.",
+    "tapToCopy": "Tippe auf eine Farbe, um den Hex-Wert zu kopieren."
+  },
+  "drape": {
+    "title": "Drapier-Test",
+    "intro": "Beim Drapieren halten Farbberaterinnen Tücher unter das Gesicht. Hier übernimmt das der Bildschirmrand. Achte darauf: Wirkt deine Haut ebenmäßig und frisch, oder treten Schatten und Rötungen hervor?",
+    "noPhoto": "Für den Drapier-Test brauchen wir ein Foto von dir. Es bleibt auf deinem Gerät.",
+    "set_mine": "Deine Farben",
+    "set_neighbor": "Nachbartyp",
+    "set_avoid": "Eher meiden",
+    "next": "Nächste Farbe",
+    "prev": "Vorherige Farbe",
+    "autoplay": "Automatisch wechseln",
+    "screenTip": "Stell die Bildschirmhelligkeit hoch und schalte Nachtmodus und Blaulichtfilter aus."
+  },
+  "shop": {
+    "title": "Was suchst du?",
+    "subtitle": "Wir zeigen dir nur Teile in deinen Farben.",
+    "searchPlaceholder": "z. B. „grüne Jacke“ oder „Pullover“",
+    "searchLabel": "Suche",
+    "categories": "Kategorien",
+    "needType": "Bestimme zuerst deinen Farbtyp, dann zeigen wir dir passende Teile.",
+    "colorsToLook": "Farben, nach denen du suchen kannst",
+    "colorsToLookText": "Tippe eine Farbe an, um passende Teile zu sehen oder direkt bei den Marken zu suchen.",
+    "searchAt": "Bei {brand} suchen",
+    "searchAtFor": "„{q}“ bei {brand} suchen",
+    "results": "{n} passende Teile",
+    "resultsNone": "Keine passenden Teile gefunden. Probier eine andere Kategorie oder zeig auch „Okay“-Farben.",
+    "filters": "Filter",
+    "brand": "Marke",
+    "maxPrice": "Preis bis",
+    "anyPrice": "Egal",
+    "includeOk": "Auch „Okay“-Farben zeigen",
+    "reset": "Zurücksetzen",
+    "toShop": "Zum Shop",
+    "gapsTitle": "Das fehlt in deinem Schrank",
+    "savedTitle": "Merkliste",
+    "savedEmpty": "Tippe auf das Herz bei einem Teil, um es dir zu merken.",
+    "brandsTitle": "Die Marken",
+    "matchColor": "In deiner Palette: {name}",
+    "forColor": "Teile in {name}",
+    "clearColor": "Farbe entfernen",
+    "picks": "Für dich ausgewählt",
+    "affiliateNote": "Links führen zu den Shops der Marken.",
+    "searchFor": "„{q}“ direkt bei den Marken suchen"
+  },
+  "groups": {
+    "jacket": "Jacken",
+    "coat": "Mäntel",
+    "sweater": "Pullover",
+    "t-shirt": "Shirts",
+    "shirt": "Hemden & Blusen",
+    "pants": "Hosen",
+    "jeans": "Jeans",
+    "dress": "Kleider",
+    "skirt": "Röcke",
+    "shoes": "Schuhe",
+    "accessory": "Accessoires"
+  },
+  "categories": {
+    "top": "Oberteil",
+    "bottom": "Hose & Rock",
+    "dress": "Kleid",
+    "jacket": "Jacke & Mantel",
+    "shoes": "Schuhe",
+    "accessory": "Accessoire"
+  },
+  "categoriesPlural": {
+    "top": "Oberteile",
+    "bottom": "Unterteile",
+    "dress": "Kleider",
+    "jacket": "Jacken",
+    "shoes": "Schuhe",
+    "accessory": "Accessoires"
+  },
+  "types": {
+    "t-shirt": "T-Shirt",
+    "shirt": "Hemd",
+    "blouse": "Bluse",
+    "polo": "Polo",
+    "sweater": "Pullover",
+    "hoodie": "Hoodie",
+    "cardigan": "Cardigan",
+    "pants": "Hose",
+    "jeans": "Jeans",
+    "chinos": "Chino",
+    "shorts": "Shorts",
+    "skirt": "Rock",
+    "dress": "Kleid",
+    "jacket": "Jacke",
+    "coat": "Mantel",
+    "blazer": "Blazer",
+    "vest": "Weste",
+    "sneakers": "Sneaker",
+    "boots": "Stiefel",
+    "shoes": "Schuhe",
+    "scarf": "Schal",
+    "beanie": "Mütze",
+    "cap": "Cap",
+    "bag": "Tasche",
+    "belt": "Gürtel"
+  },
+  "search": {
+    "synonyms": {
+      "coat": [
+        "mantel",
+        "trench",
+        "parka"
+      ],
+      "blazer": [
+        "blazer",
+        "sakko",
+        "jackett"
+      ],
+      "jacket": [
+        "jacke",
+        "daune",
+        "blouson",
+        "steppjacke"
+      ],
+      "hoodie": [
+        "hoodie",
+        "kapuze"
+      ],
+      "cardigan": [
+        "cardigan",
+        "strickjacke"
+      ],
+      "sweater": [
+        "pullover",
+        "pulli",
+        "strick",
+        "sweater",
+        "merino"
+      ],
+      "blouse": [
+        "bluse"
+      ],
+      "shirt": [
+        "hemd",
+        "oxford"
+      ],
+      "t-shirt": [
+        "t-shirt",
+        "tshirt",
+        "shirt",
+        "tee",
+        "top"
+      ],
+      "jeans": [
+        "jeans",
+        "denim"
+      ],
+      "chinos": [
+        "chino"
+      ],
+      "pants": [
+        "hose",
+        "jogger",
+        "sweatpants"
+      ],
+      "skirt": [
+        "rock"
+      ],
+      "dress": [
+        "kleid"
+      ],
+      "sneakers": [
+        "sneaker",
+        "turnschuh"
+      ],
+      "boots": [
+        "stiefel",
+        "boots"
+      ],
+      "shoes": [
+        "schuh"
+      ],
+      "scarf": [
+        "schal",
+        "tuch"
+      ],
+      "beanie": [
+        "mütze",
+        "beanie"
+      ],
+      "bag": [
+        "tasche",
+        "bag"
+      ],
+      "belt": [
+        "gürtel"
+      ]
+    },
+    "colors": {
+      "rot": "#C0392B",
+      "orange": "#E67E22",
+      "gelb": "#F1C40F",
+      "senf": "#C59A2F",
+      "grün": "#2E8B57",
+      "oliv": "#7A7650",
+      "türkis": "#1ABC9C",
+      "petrol": "#145A5A",
+      "blau": "#2E5AAC",
+      "navy": "#2B3450",
+      "marine": "#2B3450",
+      "hellblau": "#9EC3E3",
+      "lila": "#7D4E9E",
+      "flieder": "#B8A9D4",
+      "rosa": "#E8A0B4",
+      "pink": "#E0218A",
+      "bordeaux": "#6B2234",
+      "weinrot": "#5E1F2E",
+      "braun": "#6B4A32",
+      "camel": "#B88A5A",
+      "beige": "#D8C3A5",
+      "creme": "#F0E6D2",
+      "weiß": "#FFFFFF",
+      "weiss": "#FFFFFF",
+      "grau": "#9A9A9A",
+      "anthrazit": "#3D3E42",
+      "schwarz": "#111111",
+      "koralle": "#F0805E",
+      "terrakotta": "#B5603C"
+    }
+  },
+  "outfits": {
+    "title": "Outfits",
+    "tab_looks": "Für dich",
+    "tab_wardrobe": "Mein Schrank",
+    "tab_saved": "Gemerkt",
+    "looksIntro": "Beispiel-Looks in deinen Farben. Tippe auf einen Look, um die Teile nachzushoppen.",
+    "occasion": "Anlass",
+    "season": "Jahreszeit",
+    "anchor": "Lieblingsteil",
+    "anchorNone": "Keins",
+    "generate": "Outfits vorschlagen",
+    "noItems": "Lege ein paar Teile in deinen Schrank, dann stellen wir Outfits daraus zusammen.",
+    "noResults": "Mit diesen Filtern finden wir keine Outfits. Lockere die Filter oder ergänze deinen Schrank.",
+    "missing": "Es fehlt: {item} in {color}",
+    "findMissing": "Passendes Teil finden",
+    "savedEmpty": "Tippe bei einem Look oder Outfit auf das Herz, um es dir zu merken.",
+    "shopItem": "Ähnliches finden",
+    "itemsTitle": "Die Teile",
+    "photoCredit": "Foto: {credit} · {license}",
+    "exampleColors": "Beispielfarben aus deiner Palette",
+    "ruleOf": "Regel: {rule}"
+  },
+  "wardrobe": {
+    "title": "Mein Schrank",
+    "intro": "Erfasse deine Kleidung und sieh sofort, welche Teile dir stehen.",
+    "empty": "Dein Schrank ist noch leer.",
+    "emptyText": "Füge ein paar Lieblingsteile hinzu. Wir bewerten die Farben und schlagen Outfits vor.",
+    "add": "Teil hinzufügen",
+    "count": "{n} Teile",
+    "capsuleTitle": "Grundgarderobe",
+    "capsuleText": "So gut ist dein Schrank mit Basics in deinen Farben abgedeckt.",
+    "capsuleNext": "Bringt dir als Nächstes am meisten:",
+    "capsuleDone": "Super, deine Grundgarderobe ist komplett!",
+    "gap": {
+      "neutral-tops": "Ein neutrales Oberteil in deiner Palette",
+      "neutral-bottoms": "Ein neutrales Unterteil in deiner Palette",
+      "neutral-jacket": "Eine Jacke in einem Neutralton",
+      "neutral-shoes": "Schuhe in einem Neutralton",
+      "accent-tops": "Ein Oberteil in einer Akzentfarbe",
+      "base-tops": "Ein Oberteil in einer deiner Grundfarben",
+      "accent-accessory": "Ein Accessoire als Farbtupfer"
+    },
+    "gapHave": "{have} von {target}",
+    "ratingSummary": "{perfect} perfekt · {ok} okay · {no} eher nicht",
+    "needType": "Bestimme deinen Farbtyp, damit wir deine Teile bewerten können."
+  },
+  "editor": {
+    "titleNew": "Neues Teil",
+    "titleEdit": "Teil bearbeiten",
+    "category": "Was ist es?",
+    "color": "Farbe",
+    "colorPalette": "Palette",
+    "colorPicker": "Farbwähler",
+    "colorPhoto": "Aus Foto",
+    "photo": "Foto",
+    "addPhoto": "Foto hinzufügen",
+    "removePhoto": "Foto entfernen",
+    "photoTap": "Tippe auf das Kleidungsstück, um die Farbe zu übernehmen.",
+    "name": "Name",
+    "namePlaceholder": "z. B. Lieblingspulli",
+    "material": "Material",
+    "materialPlaceholder": "z. B. Baumwolle",
+    "wearSeasons": "Saison",
+    "deleteConfirm": "Dieses Teil wirklich löschen?",
+    "colorName": "Farbname",
+    "hexInput": "Hex-Wert"
+  },
+  "scan": {
+    "title": "Einkaufsmodus",
+    "intro": "Halte die Kamera auf ein Kleidungsstück. Wir sagen dir sofort, ob die Farbe zu dir passt.",
+    "start": "Kamera starten",
+    "stop": "Kamera stoppen",
+    "freeze": "Festhalten",
+    "unfreeze": "Weiter messen",
+    "upload": "Foto statt Kamera",
+    "noCamera": "Die Kamera ist nicht verfügbar. Erlaube den Zugriff in den Browser-Einstellungen oder nutze ein Foto.",
+    "aim": "Ziel auf den Stoff richten",
+    "lightTip": "Licht im Laden ist oft warm oder kühl gefärbt. Das Ergebnis ist eine Orientierung.",
+    "needType": "Bestimme zuerst deinen Farbtyp."
+  },
+  "pass": {
+    "title": "Dein Farbpass",
+    "intro": "Speichere deine Palette als Bild, zum Beispiel für deine Instagram-Story oder zum Einkaufen.",
+    "download": "Bild speichern",
+    "share": "Teilen",
+    "copyLink": "Link kopieren",
+    "linkInfo": "Der Link enthält nur deinen Farbtyp, keine Fotos und keine persönlichen Daten.",
+    "cardTitle": "Mein Farbtyp",
+    "cardFooter": "Erstellt mit Farbtyp",
+    "shareText": "Mein Farbtyp ist {name}. Finde deinen:"
+  },
+  "shared": {
+    "title": "Geteilter Farbtyp",
+    "intro": "Jemand hat diesen Farbtyp mit dir geteilt.",
+    "takeOver": "Das ist auch mein Typ",
+    "doTest": "Meinen eigenen Typ finden"
+  },
+  "learn": {
+    "title": "Farben verstehen",
+    "intro": "Kurze Erklärungen zum Ausprobieren. Ganz ohne Vorwissen.",
+    "wheel": {
+      "title": "Der Farbkreis",
+      "text": "Im Farbkreis sind alle Farbtöne im Kreis angeordnet. Tippe auf eine Farbe: Ihre Nachbarn harmonieren sanft (analog), die gegenüberliegende Farbe bildet einen starken Kontrast (komplementär).",
+      "picked": "Ausgewählt",
+      "analog": "Nachbarn",
+      "complement": "Gegenüber"
+    },
+    "undertone": {
+      "title": "Warm oder kühl?",
+      "text": "Jede Farbe kann wärmer (mehr Gelb) oder kühler (mehr Blau) sein. Schieb den Regler: Das Rot bleibt Rot, wirkt aber ganz anders. Genauso hat auch Haut einen warmen oder kühlen Unterton.",
+      "cool": "kühl",
+      "warm": "warm",
+      "slider": "Temperatur der Farbe"
+    },
+    "contrast": {
+      "title": "Kontrast",
+      "text": "Kontrast heißt: Wie stark heben sich Haar, Haut und Augen voneinander ab? Menschen mit hohem Kontrast tragen kräftige Hell-Dunkel-Kombinationen mühelos. Bei niedrigem Kontrast wirken sanfte Übergänge harmonischer.",
+      "hair": "Haar",
+      "skin": "Haut",
+      "level": "Dein Kontrast: {level}",
+      "low": "niedrig",
+      "medium": "mittel",
+      "high": "hoch"
+    },
+    "lightness": {
+      "title": "Hell, dunkel, klar, gedämpft",
+      "text": "Eine Farbe hat nicht nur einen Farbton, sondern auch eine Helligkeit (hell–dunkel) und eine Intensität (klar–gedämpft). Die 12 Farbtypen unterscheiden sich genau darin.",
+      "light": "hell",
+      "dark": "dunkel",
+      "clear": "klar",
+      "muted": "gedämpft"
+    },
+    "seasons": {
+      "title": "Die 12 Typen",
+      "text": "Vier Jahreszeiten mit je drei Varianten. Frühling und Herbst sind warm, Sommer und Winter kühl. Frühling und Sommer sind eher hell, Herbst und Winter eher tief. Jeder Typ hat ein Hauptmerkmal: hell, warm, kühl, klar, weich oder dunkel."
+    },
+    "glossary": {
+      "title": "Kleines Lexikon",
+      "items": [
+        {
+          "term": "Unterton",
+          "text": "Der Farbschimmer unter der Haut, warm (golden) oder kühl (rosig). Er bleibt gleich, auch wenn du braun wirst."
+        },
+        {
+          "term": "Palette",
+          "text": "Die Farben, die dir am besten stehen. Bei Farbtyp sind es 24 bis 30 Farben pro Typ."
+        },
+        {
+          "term": "Neutraltöne",
+          "text": "Ruhige Basisfarben wie Beige, Grau, Marine oder Braun. Sie lassen sich mit allem kombinieren."
+        },
+        {
+          "term": "Akzentfarben",
+          "text": "Lebendige Farben, die einem Outfit Persönlichkeit geben."
+        },
+        {
+          "term": "Intensität",
+          "text": "Wie kräftig eine Farbe ist: klar und leuchtend oder gedämpft und weich."
+        },
+        {
+          "term": "Drapieren",
+          "text": "Farbige Tücher unter das Gesicht halten und vergleichen, wie die Haut wirkt."
+        },
+        {
+          "term": "ΔE (Delta E)",
+          "text": "Ein Maß dafür, wie unterschiedlich zwei Farben für das menschliche Auge aussehen."
+        }
+      ]
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "profile": "Profil",
+    "data": "Deine Daten",
+    "backupExport": "Backup speichern",
+    "backupExportText": "Speichert Typ, Schrank, Fotos der Kleidung und Gemerktes als Datei, z. B. für einen Gerätewechsel. Selfies sind nicht enthalten.",
+    "backupImport": "Backup laden",
+    "backupImportText": "Ersetzt alle Daten auf diesem Gerät durch das Backup.",
+    "importConfirm": "Alle aktuellen Daten werden durch das Backup ersetzt. Fortfahren?",
+    "importOk": "Backup geladen: {n} Teile.",
+    "importError": "Diese Datei ist kein gültiges Farbtyp-Backup.",
+    "deleteSelfie": "Gespeichertes Selfie löschen",
+    "reset": "Alle Daten löschen",
+    "resetConfirm": "Wirklich alle Daten auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.",
+    "about": "Über Farbtyp",
+    "aboutText": "Farbtyp ist eine kostenlose Web-App ohne Konto, ohne Tracking und ohne Server. Alles, was du eingibst, bleibt in deinem Browser.",
+    "install": "Als App installieren",
+    "installText": "Im Browser-Menü „Zum Startbildschirm hinzufügen“ wählen. Danach funktioniert Farbtyp auch offline.",
+    "replayOnboarding": "Einführung erneut zeigen",
+    "version": "Version {v}"
+  },
+  "errors": {
+    "notFound": "Diese Seite gibt es nicht.",
+    "home": "Zur Startseite"
+  }
+}

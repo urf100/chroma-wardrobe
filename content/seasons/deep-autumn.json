@@ -1,0 +1,321 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "deep-autumn",
+  "family": "autumn",
+  "name": "Dunkler Herbst",
+  "tagline": "Tief, warm und kraftvoll.",
+  "description": "Tiefe, dunkle Farben mit warmem Unterton stehen dir am besten. Sie wirken an dir reich und selbstbewusst. Sehr helle Pastelltöne lassen dich dagegen schnell blass aussehen.",
+  "nature": [
+    "dunkle Schokolade",
+    "Rotwein",
+    "Tannenwald",
+    "Espresso"
+  ],
+  "dimensions": {
+    "undertone": 1,
+    "lightness": -2,
+    "intensity": -0.5,
+    "contrast": 1
+  },
+  "primaryDimension": "lightness",
+  "neighbors": [
+    "warm-autumn",
+    "deep-winter"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Schwarzbraun",
+        "hex": "#2E211C"
+      },
+      {
+        "name": "Espresso",
+        "hex": "#3D2920"
+      },
+      {
+        "name": "Dunkles Oliv",
+        "hex": "#4A4A2E"
+      },
+      {
+        "name": "Warmes Tannengrün",
+        "hex": "#253A30"
+      },
+      {
+        "name": "Dunkles Marine",
+        "hex": "#1F2A3A"
+      },
+      {
+        "name": "Warmes Anthrazit",
+        "hex": "#3A3633"
+      },
+      {
+        "name": "Mokka",
+        "hex": "#6B4F43"
+      },
+      {
+        "name": "Tiefes Camel",
+        "hex": "#9E7447"
+      },
+      {
+        "name": "Dunkles Khaki",
+        "hex": "#6E6646"
+      },
+      {
+        "name": "Cremeweiß",
+        "hex": "#F1E6D0"
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E3D4B8"
+      },
+      {
+        "name": "Burgund",
+        "hex": "#7B2D3A"
+      },
+      {
+        "name": "Ziegelrot",
+        "hex": "#A0472E"
+      },
+      {
+        "name": "Tiefer Kürbis",
+        "hex": "#B85A22"
+      },
+      {
+        "name": "Goldocker",
+        "hex": "#B8862E"
+      },
+      {
+        "name": "Tiefes Petrol",
+        "hex": "#1F5E63"
+      },
+      {
+        "name": "Warme Aubergine",
+        "hex": "#4E2A35"
+      },
+      {
+        "name": "Tiefes Smaragd",
+        "hex": "#1E5B47"
+      },
+      {
+        "name": "Tiefes Tomatenrot",
+        "hex": "#A8322A"
+      },
+      {
+        "name": "Schokobraun",
+        "hex": "#503629"
+      },
+      {
+        "name": "Mahagoni",
+        "hex": "#6A3324"
+      },
+      {
+        "name": "Tiefes Cognac",
+        "hex": "#8E4E24"
+      },
+      {
+        "name": "Dunkeltürkis",
+        "hex": "#1F6F6A"
+      },
+      {
+        "name": "Warmes Indigo",
+        "hex": "#2D3A55"
+      },
+      {
+        "name": "Moosgrün",
+        "hex": "#5E6B3A"
+      },
+      {
+        "name": "Rostrot",
+        "hex": "#A65C3D"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Cremeweiß",
+        "hex": "#F1E6D0"
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E3D4B8"
+      },
+      {
+        "name": "Warmes Anthrazit",
+        "hex": "#3A3633"
+      },
+      {
+        "name": "Mokka",
+        "hex": "#6B4F43"
+      },
+      {
+        "name": "Tiefes Camel",
+        "hex": "#9E7447"
+      },
+      {
+        "name": "Dunkles Oliv",
+        "hex": "#4A4A2E"
+      },
+      {
+        "name": "Dunkles Khaki",
+        "hex": "#6E6646"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Burgund",
+        "hex": "#7B2D3A"
+      },
+      {
+        "name": "Ziegelrot",
+        "hex": "#A0472E"
+      },
+      {
+        "name": "Tiefer Kürbis",
+        "hex": "#B85A22"
+      },
+      {
+        "name": "Goldocker",
+        "hex": "#B8862E"
+      },
+      {
+        "name": "Tiefes Petrol",
+        "hex": "#1F5E63"
+      },
+      {
+        "name": "Warme Aubergine",
+        "hex": "#4E2A35"
+      },
+      {
+        "name": "Tiefes Smaragd",
+        "hex": "#1E5B47"
+      },
+      {
+        "name": "Tiefes Tomatenrot",
+        "hex": "#A8322A"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Pastellrosa",
+        "hex": "#F2C6D2",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Babyblau",
+        "hex": "#BFD9F2",
+        "why": "Zu kühl für deinen warmen Unterton."
+      },
+      {
+        "name": "Lavendel",
+        "hex": "#B9A8D6",
+        "why": "Zu kühl für deinen warmen Unterton."
+      },
+      {
+        "name": "Kühles Hellgrau",
+        "hex": "#C4C7CC",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Neonpink",
+        "hex": "#FF4FA0",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Silbergrau",
+        "hex": "#B9BCC1",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold"
+    ],
+    "ok": [
+      "rosegold"
+    ],
+    "avoid": [
+      "silver"
+    ],
+    "tip": "Kräftiges Gold, Antikgold, Kupfer und Bronze."
+  },
+  "contrast": {
+    "level": "mittel bis hoch",
+    "tip": "Du verträgst Tiefe: Dunkelbraun mit Creme oder Tannengrün mit Senf. Schwarz geht, Espresso ist oft schöner."
+  },
+  "makeup": "Tiefe Rottöne, Mahagoni, Bronze, dunkelbrauner Kajal.",
+  "hair": "Dunkelbraun, Schokolade, Mahagoni, Schwarzbraun mit warmen Reflexen.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Mahagoni",
+        "Ziegelrot",
+        "Tiefes Camel"
+      ],
+      "example": "Mahagoni für die Hose, Ziegelrot für Jacke oder Pullover, Tiefes Camel für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Tiefes Cognac",
+        "Tiefes Camel",
+        "Goldocker"
+      ],
+      "example": "Tiefes Cognac für die Hose, Tiefes Camel für Jacke oder Pullover, Goldocker für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Tiefes Camel",
+        "Moosgrün",
+        "Tiefes Smaragd"
+      ],
+      "example": "Tiefes Smaragd für die Hose, Moosgrün für Jacke oder Pullover, Tiefes Camel für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Burgund",
+        "Tiefes Camel",
+        "Dunkles Khaki"
+      ],
+      "example": "Burgund für die Hose, Dunkles Khaki für Jacke oder Pullover, Tiefes Camel für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Cremeweiß",
+        "Warmes Indigo",
+        "Cremeweiß"
+      ],
+      "example": "Warmes Indigo für die Hose, Cremeweiß für Jacke oder Pullover, Cremeweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Ecru",
+        "Dunkles Marine",
+        "Ecru"
+      ],
+      "example": "Dunkles Marine für die Hose, Ecru für Jacke oder Pullover, Ecru für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Warmes Anthrazit",
+        "Cremeweiß",
+        "Burgund"
+      ],
+      "example": "Hose in Warmes Anthrazit, Shirt in Cremeweiß und ein Pullover oder Schal in Burgund als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Dunkles Oliv",
+        "Ecru",
+        "Goldocker"
+      ],
+      "example": "Hose in Dunkles Oliv, Shirt in Ecru und ein Pullover oder Schal in Goldocker als Hingucker."
+    }
+  ]
+}

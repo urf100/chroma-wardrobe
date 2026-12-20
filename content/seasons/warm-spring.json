@@ -1,0 +1,341 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "warm-spring",
+  "family": "spring",
+  "name": "Warmer Frühling",
+  "tagline": "Golden, lebendig und sonnig.",
+  "description": "Wärme ist dein wichtigstes Merkmal. Farben mit einem goldenen Unterton lassen dich strahlen, als stündest du in der Nachmittagssonne. Kühle, bläuliche Töne wirken an dir eher fahl.",
+  "nature": [
+    "Sonnenblumenfeld",
+    "reife Aprikosen",
+    "frisches Gras nach dem Regen",
+    "Goldfische im Teich"
+  ],
+  "dimensions": {
+    "undertone": 2,
+    "lightness": 0.5,
+    "intensity": 1,
+    "contrast": 0
+  },
+  "primaryDimension": "undertone",
+  "neighbors": [
+    "warm-autumn",
+    "clear-spring"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Camel",
+        "hex": "#C19A6B"
+      },
+      {
+        "name": "Goldbraun",
+        "hex": "#9C6B3C"
+      },
+      {
+        "name": "Warmes Marine",
+        "hex": "#3B5A80"
+      },
+      {
+        "name": "Helles Khaki",
+        "hex": "#B8A57A"
+      },
+      {
+        "name": "Kaffee",
+        "hex": "#8A6446"
+      },
+      {
+        "name": "Helles Oliv",
+        "hex": "#8F8A4E"
+      },
+      {
+        "name": "Hellkhaki",
+        "hex": "#BFAE84"
+      },
+      {
+        "name": "Warmes Grau",
+        "hex": "#A39A88"
+      },
+      {
+        "name": "Sand",
+        "hex": "#D4BD95"
+      },
+      {
+        "name": "Goldbeige",
+        "hex": "#D9B77F"
+      },
+      {
+        "name": "Elfenbein",
+        "hex": "#FAF0DC"
+      },
+      {
+        "name": "Cremeweiß",
+        "hex": "#F4E7CE"
+      },
+      {
+        "name": "Vanille",
+        "hex": "#F2E0B0"
+      },
+      {
+        "name": "Orangekoralle",
+        "hex": "#F26B4A"
+      },
+      {
+        "name": "Mandarine",
+        "hex": "#F5913B"
+      },
+      {
+        "name": "Sonnengelb",
+        "hex": "#F6C443"
+      },
+      {
+        "name": "Grasgrün",
+        "hex": "#6DB33F"
+      },
+      {
+        "name": "Warmes Türkis",
+        "hex": "#2BB3A3"
+      },
+      {
+        "name": "Tomatenrot",
+        "hex": "#E04A33"
+      },
+      {
+        "name": "Pfirsich",
+        "hex": "#F7A879"
+      },
+      {
+        "name": "Aquamarin",
+        "hex": "#4FC4B9"
+      },
+      {
+        "name": "Helles Cognac",
+        "hex": "#B06A35"
+      },
+      {
+        "name": "Karamell",
+        "hex": "#C08347"
+      },
+      {
+        "name": "Warme Kornblume",
+        "hex": "#5E86C8"
+      },
+      {
+        "name": "Aqua",
+        "hex": "#6ACBC2"
+      },
+      {
+        "name": "Türkisblau",
+        "hex": "#1E9CB0"
+      },
+      {
+        "name": "Apfelgrün",
+        "hex": "#9BC94B"
+      },
+      {
+        "name": "Jade",
+        "hex": "#3AA67A"
+      },
+      {
+        "name": "Koralle",
+        "hex": "#F07158"
+      },
+      {
+        "name": "Lachs",
+        "hex": "#F49580"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Elfenbein",
+        "hex": "#FAF0DC"
+      },
+      {
+        "name": "Cremeweiß",
+        "hex": "#F4E7CE"
+      },
+      {
+        "name": "Vanille",
+        "hex": "#F2E0B0"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C19A6B"
+      },
+      {
+        "name": "Hellkhaki",
+        "hex": "#BFAE84"
+      },
+      {
+        "name": "Warmes Grau",
+        "hex": "#A39A88"
+      },
+      {
+        "name": "Sand",
+        "hex": "#D4BD95"
+      },
+      {
+        "name": "Goldbeige",
+        "hex": "#D9B77F"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Orangekoralle",
+        "hex": "#F26B4A"
+      },
+      {
+        "name": "Mandarine",
+        "hex": "#F5913B"
+      },
+      {
+        "name": "Sonnengelb",
+        "hex": "#F6C443"
+      },
+      {
+        "name": "Grasgrün",
+        "hex": "#6DB33F"
+      },
+      {
+        "name": "Warmes Türkis",
+        "hex": "#2BB3A3"
+      },
+      {
+        "name": "Tomatenrot",
+        "hex": "#E04A33"
+      },
+      {
+        "name": "Pfirsich",
+        "hex": "#F7A879"
+      },
+      {
+        "name": "Aquamarin",
+        "hex": "#4FC4B9"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111",
+        "why": "Reines Schwarz wirkt an dir hart."
+      },
+      {
+        "name": "Kühles Grau",
+        "hex": "#6E737D",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Eisrosa",
+        "hex": "#F0D9E5",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Kühles Bordeaux",
+        "hex": "#5D1F35",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Pflaume",
+        "hex": "#4B2B45",
+        "why": "Zu kühl für deinen warmen Unterton."
+      },
+      {
+        "name": "Silbergrau",
+        "hex": "#B9BCC1",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold"
+    ],
+    "ok": [
+      "rosegold"
+    ],
+    "avoid": [
+      "silver"
+    ],
+    "tip": "Gelbgold, Messing und Bronze. Silber und Platin wirken neben dir kühl."
+  },
+  "contrast": {
+    "level": "mittel",
+    "tip": "Ein mittlerer Kontrast passt: Camel zu Türkis oder Creme zu Tomatenrot statt hartem Schwarz-Weiß."
+  },
+  "makeup": "Koralle, warmes Rot und Aprikose, Bronzer mit goldenem Unterton, braune oder olivfarbene Lidschatten.",
+  "hair": "Goldblond, Kupfer, warmes Karamell oder Goldbraun. Aschige, bläuliche Töne meiden.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kaffee",
+        "Mandarine",
+        "Vanille"
+      ],
+      "example": "Kaffee für die Hose, Mandarine für Jacke oder Pullover, Vanille für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Goldbraun",
+        "Hellkhaki",
+        "Vanille"
+      ],
+      "example": "Goldbraun für die Hose, Hellkhaki für Jacke oder Pullover, Vanille für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Camel",
+        "Helles Oliv",
+        "Grasgrün"
+      ],
+      "example": "Helles Oliv für die Hose, Grasgrün für Jacke oder Pullover, Camel für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Camel",
+        "Apfelgrün",
+        "Warmes Türkis"
+      ],
+      "example": "Warmes Türkis für die Hose, Camel für Jacke oder Pullover, Apfelgrün für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Elfenbein",
+        "Tomatenrot",
+        "Türkisblau"
+      ],
+      "example": "Tomatenrot für die Hose, Türkisblau für Jacke oder Pullover, Elfenbein für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Cremeweiß",
+        "Warme Kornblume",
+        "Goldbeige"
+      ],
+      "example": "Warme Kornblume für die Hose, Goldbeige für Jacke oder Pullover, Cremeweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Warmes Grau",
+        "Elfenbein",
+        "Orangekoralle"
+      ],
+      "example": "Hose in Warmes Grau, Shirt in Elfenbein und ein Pullover oder Schal in Orangekoralle als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Camel",
+        "Cremeweiß",
+        "Grasgrün"
+      ],
+      "example": "Hose in Camel, Shirt in Cremeweiß und ein Pullover oder Schal in Grasgrün als Hingucker."
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "light-spring",
+  "family": "spring",
+  "name": "Heller Frühling",
+  "tagline": "Hell, frisch und sanft warm.",
+  "description": "Du wirkst am besten in leichten, hellen Farben mit einem warmen Schimmer. Denk an einen sonnigen Morgen im April: alles ist zart, freundlich und voller Licht. Schwere, sehr dunkle Farben überdecken dich dagegen schnell.",
+  "nature": [
+    "Kirschblüten in der Morgensonne",
+    "Pfirsiche",
+    "junges Birkengrün",
+    "heller Sandstrand"
+  ],
+  "dimensions": {
+    "undertone": 1,
+    "lightness": 2,
+    "intensity": 0.5,
+    "contrast": -1
+  },
+  "primaryDimension": "lightness",
+  "neighbors": [
+    "warm-spring",
+    "light-summer"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Leinen",
+        "hex": "#E6D7BC"
+      },
+      {
+        "name": "Hellcamel",
+        "hex": "#D1AE80"
+      },
+      {
+        "name": "Warmes Hellgrau",
+        "hex": "#BDB4A6"
+      },
+      {
+        "name": "Milchkaffee",
+        "hex": "#B39674"
+      },
+      {
+        "name": "Mittleres Jeansblau",
+        "hex": "#6E8DB8"
+      },
+      {
+        "name": "Hellmarine",
+        "hex": "#4D6A99"
+      },
+      {
+        "name": "Sand",
+        "hex": "#D9C6A5"
+      },
+      {
+        "name": "Hellkhaki",
+        "hex": "#C8BB95"
+      },
+      {
+        "name": "Helles Taupe",
+        "hex": "#B5A591"
+      },
+      {
+        "name": "Elfenbein",
+        "hex": "#FBF4E4"
+      },
+      {
+        "name": "Butterweiß",
+        "hex": "#F7EFCF"
+      },
+      {
+        "name": "Pfirsich",
+        "hex": "#F6B897"
+      },
+      {
+        "name": "Helle Koralle",
+        "hex": "#F59A83"
+      },
+      {
+        "name": "Aprikose",
+        "hex": "#F7B57A"
+      },
+      {
+        "name": "Butterblume",
+        "hex": "#F4D86B"
+      },
+      {
+        "name": "Frühlingsgrün",
+        "hex": "#A8CF7A"
+      },
+      {
+        "name": "Helltürkis",
+        "hex": "#5CC6C0"
+      },
+      {
+        "name": "Klares Hellblau",
+        "hex": "#8EC3EA"
+      },
+      {
+        "name": "Wassermelone",
+        "hex": "#F0727A"
+      },
+      {
+        "name": "Helles Karamell",
+        "hex": "#C99767"
+      },
+      {
+        "name": "Goldbraun",
+        "hex": "#A8784A"
+      },
+      {
+        "name": "Helle Haselnuss",
+        "hex": "#A88C6C"
+      },
+      {
+        "name": "Kornblume",
+        "hex": "#7193D3"
+      },
+      {
+        "name": "Aqua",
+        "hex": "#7FD3CB"
+      },
+      {
+        "name": "Warmes Mint",
+        "hex": "#A7DDB8"
+      },
+      {
+        "name": "Pistazie",
+        "hex": "#BFD38E"
+      },
+      {
+        "name": "Helles Jadegrün",
+        "hex": "#6BBE9F"
+      },
+      {
+        "name": "Lachsrosa",
+        "hex": "#F5A99A"
+      },
+      {
+        "name": "Helles Mohnrot",
+        "hex": "#EE6A55"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Elfenbein",
+        "hex": "#FBF4E4"
+      },
+      {
+        "name": "Butterweiß",
+        "hex": "#F7EFCF"
+      },
+      {
+        "name": "Sand",
+        "hex": "#D9C6A5"
+      },
+      {
+        "name": "Hellkhaki",
+        "hex": "#C8BB95"
+      },
+      {
+        "name": "Warmes Hellgrau",
+        "hex": "#BDB4A6"
+      },
+      {
+        "name": "Helles Taupe",
+        "hex": "#B5A591"
+      },
+      {
+        "name": "Hellcamel",
+        "hex": "#D1AE80"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Pfirsich",
+        "hex": "#F6B897"
+      },
+      {
+        "name": "Helle Koralle",
+        "hex": "#F59A83"
+      },
+      {
+        "name": "Aprikose",
+        "hex": "#F7B57A"
+      },
+      {
+        "name": "Butterblume",
+        "hex": "#F4D86B"
+      },
+      {
+        "name": "Frühlingsgrün",
+        "hex": "#A8CF7A"
+      },
+      {
+        "name": "Helltürkis",
+        "hex": "#5CC6C0"
+      },
+      {
+        "name": "Klares Hellblau",
+        "hex": "#8EC3EA"
+      },
+      {
+        "name": "Wassermelone",
+        "hex": "#F0727A"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Schwarz",
+        "hex": "#111111",
+        "why": "Zu dunkel und schwer für dich."
+      },
+      {
+        "name": "Dunkelbraun",
+        "hex": "#3E2A20",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Bordeaux",
+        "hex": "#5E1A2A",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Tannengrün",
+        "hex": "#1F3A30",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Anthrazit",
+        "hex": "#333336",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      },
+      {
+        "name": "Grelles Fuchsia",
+        "hex": "#D1007A",
+        "why": "Passt nicht zu deinen Farbeigenschaften."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold",
+      "rosegold"
+    ],
+    "ok": [],
+    "avoid": [
+      "silver"
+    ],
+    "tip": "Helles, glänzendes Gold und Roségold. Dunkle, oxidierte Metalle wirken schwer."
+  },
+  "contrast": {
+    "level": "niedrig bis mittel",
+    "tip": "Kombiniere helle Farben miteinander statt Hell gegen Dunkel. Ein Look aus Creme, Pfirsich und Hellblau wirkt harmonischer als Weiß mit Schwarz."
+  },
+  "makeup": "Pfirsich- und Korallentöne für Lippen und Wangen, braune statt schwarzer Wimperntusche, goldener Schimmer statt kühlem Silber.",
+  "hair": "Goldblond, Honig, Erdbeerblond oder helles Karamell. Sehr dunkle oder aschige Töne lassen dich schnell blass wirken.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Goldbraun",
+        "Hellcamel",
+        "Butterblume"
+      ],
+      "example": "Goldbraun für die Hose, Hellcamel für Jacke oder Pullover, Butterblume für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Hellmarine",
+        "Kornblume",
+        "Klares Hellblau"
+      ],
+      "example": "Hellmarine für die Hose, Kornblume für Jacke oder Pullover, Klares Hellblau für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Hellcamel",
+        "Frühlingsgrün",
+        "Aqua"
+      ],
+      "example": "Hellcamel für die Hose, Frühlingsgrün für Jacke oder Pullover, Aqua für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Hellcamel",
+        "Pistazie",
+        "Warmes Mint"
+      ],
+      "example": "Hellcamel für die Hose, Pistazie für Jacke oder Pullover, Warmes Mint für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Elfenbein",
+        "Mittleres Jeansblau",
+        "Helles Taupe"
+      ],
+      "example": "Mittleres Jeansblau für die Hose, Helles Taupe für Jacke oder Pullover, Elfenbein für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Butterweiß",
+        "Wassermelone",
+        "Helltürkis"
+      ],
+      "example": "Wassermelone für die Hose, Helltürkis für Jacke oder Pullover, Butterweiß für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Helles Taupe",
+        "Elfenbein",
+        "Pfirsich"
+      ],
+      "example": "Hose in Helles Taupe, Shirt in Elfenbein und ein Pullover oder Schal in Pfirsich als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Hellcamel",
+        "Butterweiß",
+        "Butterblume"
+      ],
+      "example": "Hose in Hellcamel, Shirt in Butterweiß und ein Pullover oder Schal in Butterblume als Hingucker."
+    }
+  ]
+}

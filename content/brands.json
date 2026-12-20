@@ -1,0 +1,36 @@
+{
+  "$schema": "./schemas/brands.schema.json",
+  "_info": "Marken für die Vorschläge. 'searchUrl': {q} wird durch den Suchbegriff ersetzt. 'affiliateTemplate' (optional): {url} wird durch den Produktlink ersetzt – so lassen sich Affiliate-Links aktivieren, ohne Code zu ändern. Leer lassen = normale Links. ⚠ Alle Links sind PLATZHALTER und müssen geprüft werden (npm run check-links).",
+  "brands": [
+    {
+      "id": "colorful-standard",
+      "name": "Colorful Standard",
+      "description": "Basics aus Bio-Baumwolle und Merino in sehr vielen Farben – ideal, um genau deinen Farbton zu finden.",
+      "homepage": "https://colorfulstandard.com/",
+      "searchUrl": "https://colorfulstandard.com/search?q={q}",
+      "affiliateTemplate": "",
+      "tags": ["bio", "unisex", "basics"],
+      "placeholder": true
+    },
+    {
+      "id": "armedangels",
+      "name": "Armedangels",
+      "description": "Faire Mode aus Köln: Jeans, Strick und Kleider aus Bio-Materialien.",
+      "homepage": "https://www.armedangels.com/de-de",
+      "searchUrl": "https://www.armedangels.com/de-de/search?q={q}",
+      "affiliateTemplate": "",
+      "tags": ["bio", "fair", "fashion"],
+      "placeholder": true
+    },
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo",
+      "description": "Gut gemachte Basics zum fairen Preis – von Merino bis Daunenjacke.",
+      "homepage": "https://www.uniqlo.com/de/de/",
+      "searchUrl": "https://www.uniqlo.com/de/de/search?q={q}",
+      "affiliateTemplate": "",
+      "tags": ["basics", "preiswert"],
+      "placeholder": true
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "string"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "brand": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "top",
+              "bottom",
+              "dress",
+              "jacket",
+              "shoes",
+              "accessory"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "t-shirt",
+              "shirt",
+              "blouse",
+              "polo",
+              "sweater",
+              "hoodie",
+              "cardigan",
+              "pants",
+              "jeans",
+              "chinos",
+              "shorts",
+              "skirt",
+              "dress",
+              "jacket",
+              "coat",
+              "blazer",
+              "vest",
+              "sneakers",
+              "boots",
+              "shoes",
+              "scarf",
+              "beanie",
+              "cap",
+              "bag",
+              "belt"
+            ]
+          },
+          "gender": {
+            "type": "string",
+            "enum": [
+              "women",
+              "men",
+              "unisex"
+            ]
+          },
+          "colorName": {
+            "type": "string"
+          },
+          "hex": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "priceEUR": {
+            "type": "number",
+            "minimum": 0
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "seasonTypes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "light-spring",
+                "warm-spring",
+                "clear-spring",
+                "light-summer",
+                "cool-summer",
+                "soft-summer",
+                "soft-autumn",
+                "warm-autumn",
+                "deep-autumn",
+                "deep-winter",
+                "cool-winter",
+                "clear-winter"
+              ]
+            }
+          },
+          "image": {
+            "type": "string",
+            "format": "uri"
+          },
+          "placeholder": {
+            "type": "object",
+            "properties": {
+              "hex": {
+                "type": "boolean"
+              },
+              "url": {
+                "type": "boolean"
+              },
+              "price": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "hex",
+              "url"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "brand",
+          "name",
+          "category",
+          "type",
+          "gender",
+          "colorName",
+          "hex",
+          "url",
+          "priceEUR",
+          "tags",
+          "seasonTypes"
+        ]
+      }
+    }
+  },
+  "required": [
+    "products"
+  ]
+}

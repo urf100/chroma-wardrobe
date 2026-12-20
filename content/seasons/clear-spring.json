@@ -1,0 +1,316 @@
+{
+  "$schema": "../schemas/season.schema.json",
+  "id": "clear-spring",
+  "family": "spring",
+  "name": "Klarer Frühling",
+  "tagline": "Leuchtend, klar und warm.",
+  "description": "Dich machen klare, leuchtende Farben lebendig. Du kannst kräftige Töne tragen, ohne dass sie dich „anziehen“. Staubige, vergraute Farben dämpfen dagegen deine Ausstrahlung.",
+  "nature": [
+    "tropische Papageien",
+    "Mohnblumen auf einer grünen Wiese",
+    "türkisfarbenes Meer",
+    "frische Limetten"
+  ],
+  "dimensions": {
+    "undertone": 1,
+    "lightness": 0.5,
+    "intensity": 2,
+    "contrast": 1.5
+  },
+  "primaryDimension": "intensity",
+  "neighbors": [
+    "warm-spring",
+    "clear-winter"
+  ],
+  "palette": {
+    "core": [
+      {
+        "name": "Klares Marine",
+        "hex": "#253D73"
+      },
+      {
+        "name": "Warmes Mittelgrau",
+        "hex": "#8C8578"
+      },
+      {
+        "name": "Kaffee",
+        "hex": "#6E4B36"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C2965E"
+      },
+      {
+        "name": "Warmes Anthrazit",
+        "hex": "#3E3B38"
+      },
+      {
+        "name": "Klares Weiß",
+        "hex": "#FBF8F0"
+      },
+      {
+        "name": "Klares Hellbeige",
+        "hex": "#E2CFA8"
+      },
+      {
+        "name": "Elfenbein",
+        "hex": "#F8F0DE"
+      },
+      {
+        "name": "Klares Rot",
+        "hex": "#E8322E"
+      },
+      {
+        "name": "Korallenrot",
+        "hex": "#F2564A"
+      },
+      {
+        "name": "Mango",
+        "hex": "#F7A23B"
+      },
+      {
+        "name": "Zitronengelb",
+        "hex": "#F5D63D"
+      },
+      {
+        "name": "Papageiengrün",
+        "hex": "#3DBA4E"
+      },
+      {
+        "name": "Türkis",
+        "hex": "#13B5B1"
+      },
+      {
+        "name": "Warmes Königsblau",
+        "hex": "#2F6BD8"
+      },
+      {
+        "name": "Warmes Pink",
+        "hex": "#F0557F"
+      },
+      {
+        "name": "Goldbraun",
+        "hex": "#A16A36"
+      },
+      {
+        "name": "Cognac",
+        "hex": "#A85A2A"
+      },
+      {
+        "name": "Klares Himmelblau",
+        "hex": "#4FB0E8"
+      },
+      {
+        "name": "Smaragd",
+        "hex": "#0E9F6E"
+      },
+      {
+        "name": "Limette",
+        "hex": "#A6CE39"
+      },
+      {
+        "name": "Jade",
+        "hex": "#1FA487"
+      },
+      {
+        "name": "Wassermelone",
+        "hex": "#F2546D"
+      },
+      {
+        "name": "Mohnrot",
+        "hex": "#E24A2E"
+      },
+      {
+        "name": "Helles Zitronengelb",
+        "hex": "#FFE9A8"
+      }
+    ],
+    "neutrals": [
+      {
+        "name": "Klares Weiß",
+        "hex": "#FBF8F0"
+      },
+      {
+        "name": "Elfenbein",
+        "hex": "#F8F0DE"
+      },
+      {
+        "name": "Warmes Mittelgrau",
+        "hex": "#8C8578"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C2965E"
+      },
+      {
+        "name": "Klares Hellbeige",
+        "hex": "#E2CFA8"
+      },
+      {
+        "name": "Warmes Anthrazit",
+        "hex": "#3E3B38"
+      },
+      {
+        "name": "Klares Marine",
+        "hex": "#253D73"
+      }
+    ],
+    "accents": [
+      {
+        "name": "Klares Rot",
+        "hex": "#E8322E"
+      },
+      {
+        "name": "Korallenrot",
+        "hex": "#F2564A"
+      },
+      {
+        "name": "Mango",
+        "hex": "#F7A23B"
+      },
+      {
+        "name": "Zitronengelb",
+        "hex": "#F5D63D"
+      },
+      {
+        "name": "Papageiengrün",
+        "hex": "#3DBA4E"
+      },
+      {
+        "name": "Türkis",
+        "hex": "#13B5B1"
+      },
+      {
+        "name": "Warmes Königsblau",
+        "hex": "#2F6BD8"
+      },
+      {
+        "name": "Warmes Pink",
+        "hex": "#F0557F"
+      }
+    ],
+    "avoid": [
+      {
+        "name": "Staubrosa",
+        "hex": "#C9A6A6",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Graubraun",
+        "hex": "#8A7F74",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Gedecktes Salbei",
+        "hex": "#9AA592",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Mauve",
+        "hex": "#9C7F92",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Schmutziges Oliv",
+        "hex": "#6B6A4E",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      },
+      {
+        "name": "Dunkle Pflaume",
+        "hex": "#3E2638",
+        "why": "Zu gedämpft, es nimmt dir Strahlkraft."
+      }
+    ]
+  },
+  "metals": {
+    "best": [
+      "gold"
+    ],
+    "ok": [
+      "silver",
+      "rosegold"
+    ],
+    "avoid": [],
+    "tip": "Glänzendes, poliertes Gold. Auch helles, glänzendes Silber geht – Hauptsache, es glänzt."
+  },
+  "contrast": {
+    "level": "mittel bis hoch",
+    "tip": "Du verträgst Kontrast: Marine mit Weiß oder Türkis mit Koralle. Ganz einfarbige, gedeckte Looks wirken an dir schnell langweilig."
+  },
+  "makeup": "Klares Korallenrot, warmes Pink, schwarze oder dunkelbraune Wimperntusche, kräftiger Lippenstift wirkt natürlich.",
+  "hair": "Goldbraun, warmes Dunkelblond, Kastanie mit Glanz. Wichtig ist Glanz – matte, aschige Töne nehmen dir Strahlkraft.",
+  "combinations": [
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kaffee",
+        "Mango",
+        "Helles Zitronengelb"
+      ],
+      "example": "Kaffee für die Hose, Mango für Jacke oder Pullover, Helles Zitronengelb für das Oberteil darunter."
+    },
+    {
+      "rule": "tonal",
+      "colors": [
+        "Kaffee",
+        "Camel",
+        "Klares Hellbeige"
+      ],
+      "example": "Kaffee für die Hose, Camel für Jacke oder Pullover, Klares Hellbeige für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Kaffee",
+        "Zitronengelb",
+        "Papageiengrün"
+      ],
+      "example": "Kaffee für die Hose, Papageiengrün für Jacke oder Pullover, Zitronengelb für das Oberteil darunter."
+    },
+    {
+      "rule": "analog",
+      "colors": [
+        "Klares Rot",
+        "Klares Hellbeige",
+        "Limette"
+      ],
+      "example": "Klares Rot für die Hose, Limette für Jacke oder Pullover, Klares Hellbeige für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Klares Weiß",
+        "Klares Marine",
+        "Elfenbein"
+      ],
+      "example": "Klares Marine für die Hose, Elfenbein für Jacke oder Pullover, Klares Weiß für das Oberteil darunter."
+    },
+    {
+      "rule": "complementary",
+      "colors": [
+        "Elfenbein",
+        "Wassermelone",
+        "Türkis"
+      ],
+      "example": "Wassermelone für die Hose, Türkis für Jacke oder Pullover, Elfenbein für das Oberteil darunter."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Warmes Anthrazit",
+        "Klares Weiß",
+        "Klares Rot"
+      ],
+      "example": "Hose in Warmes Anthrazit, Shirt in Klares Weiß und ein Pullover oder Schal in Klares Rot als Hingucker."
+    },
+    {
+      "rule": "neutralAccent",
+      "colors": [
+        "Klares Marine",
+        "Elfenbein",
+        "Zitronengelb"
+      ],
+      "example": "Hose in Klares Marine, Shirt in Elfenbein und ein Pullover oder Schal in Zitronengelb als Hingucker."
+    }
+  ]
+}

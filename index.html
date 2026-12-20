@@ -2,23 +2,21 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Farbtyp – Farben, die dir stehen</title>
+    <meta name="description" content="Finde deinen Farbtyp in zwei Minuten und entdecke Kleidung, die dir steht. Kostenlos, ohne Konto – deine Fotos bleiben auf deinem Gerät." />
+    <meta name="theme-color" content="#FAF7F2" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="ChromaWardrobe – persönliche Farbberatung, Kleiderschrank und Outfit-Studio. Alle Daten bleiben lokal in deinem Browser." />
-    <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#151516" media="(prefers-color-scheme: dark)" />
-    <title>ChromaWardrobe</title>
-    <script>
-      // Theme vor dem ersten Rendern setzen, um Aufblitzen zu vermeiden.
-      try {
-        var t = localStorage.getItem('cw-theme') || 'system';
-        var d = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        if (d) document.documentElement.classList.add('dark');
-      } catch (e) {}
-    </script>
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Farbtyp" />
+    <meta property="og:title" content="Farbtyp – Farben, die dir stehen" />
+    <meta property="og:description" content="Finde deinen Farbtyp und Kleidung, die dir steht." />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>Farbtyp benötigt JavaScript.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

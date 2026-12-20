@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "string"
+    },
+    "looks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "season": {
+            "type": "string",
+            "enum": [
+              "light-spring",
+              "warm-spring",
+              "clear-spring",
+              "light-summer",
+              "cool-summer",
+              "soft-summer",
+              "soft-autumn",
+              "warm-autumn",
+              "deep-autumn",
+              "deep-winter",
+              "cool-winter",
+              "clear-winter"
+            ]
+          },
+          "gender": {
+            "type": "string",
+            "enum": [
+              "women",
+              "men",
+              "unisex"
+            ]
+          },
+          "occasion": {
+            "type": "string",
+            "enum": [
+              "casual",
+              "office",
+              "evening"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string",
+            "enum": [
+              "tonal",
+              "analog",
+              "complementary",
+              "neutralAccent"
+            ]
+          },
+          "items": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "t-shirt",
+                    "shirt",
+                    "blouse",
+                    "polo",
+                    "sweater",
+                    "hoodie",
+                    "cardigan",
+                    "pants",
+                    "jeans",
+                    "chinos",
+                    "shorts",
+                    "skirt",
+                    "dress",
+                    "jacket",
+                    "coat",
+                    "blazer",
+                    "vest",
+                    "sneakers",
+                    "boots",
+                    "shoes",
+                    "scarf",
+                    "beanie",
+                    "cap",
+                    "bag",
+                    "belt"
+                  ]
+                },
+                "colorName": {
+                  "type": "string"
+                },
+                "hex": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                }
+              },
+              "required": [
+                "type",
+                "colorName",
+                "hex"
+              ]
+            }
+          },
+          "photo": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "alt": {
+                "type": "string"
+              },
+              "credit": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "license": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "url",
+              "alt",
+              "credit",
+              "source",
+              "license"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "season",
+          "gender",
+          "occasion",
+          "title",
+          "description",
+          "rule",
+          "items"
+        ]
+      }
+    }
+  },
+  "required": [
+    "looks"
+  ]
+}

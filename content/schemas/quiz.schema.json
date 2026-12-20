@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "_info": {
+      "type": "string"
+    },
+    "contrastFromLevels": {
+      "type": "object",
+      "properties": {
+        "weight": {
+          "type": "number"
+        },
+        "lowDiff": {
+          "type": "number"
+        },
+        "highDiff": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "weight",
+        "lowDiff",
+        "highDiff"
+      ]
+    },
+    "questions": {
+      "minItems": 3,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "choice",
+              "compare"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "help": {
+            "type": "string"
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "levelKey": {
+            "type": "string",
+            "enum": [
+              "skin",
+              "hair",
+              "eyes"
+            ]
+          },
+          "answers": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "swatch": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                "swatches": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^#[0-9A-Fa-f]{6}$"
+                  }
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                "level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "effects": {
+                  "type": "object",
+                  "properties": {
+                    "undertone": {
+                      "type": "number",
+                      "minimum": -2,
+                      "maximum": 2
+                    },
+                    "lightness": {
+                      "type": "number",
+                      "minimum": -2,
+                      "maximum": 2
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": -2,
+                      "maximum": 2
+                    },
+                    "contrast": {
+                      "type": "number",
+                      "minimum": -2,
+                      "maximum": 2
+                    }
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "effects",
+                "reason"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "weight",
+          "answers"
+        ]
+      }
+    }
+  },
+  "required": [
+    "contrastFromLevels",
+    "questions"
+  ]
+}
