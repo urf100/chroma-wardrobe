@@ -1,0 +1,54 @@
+name: Hasskommentar-Analyse
+
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths: ['hasskommentar-analyse/**', '.github/workflows/hasskommentar-analyse.yml']
+  pull_request:
+    paths: ['hasskommentar-analyse/**', '.github/workflows/hasskommentar-analyse.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: hasskommentar-analyse
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: hasskommentar-analyse/requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q -n auto tests
+      - name: Startdatei
+        run: python tests/startprobe.py
+        env:
+          PYTHONUTF8: '1'
+
+  rundgang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: hasskommentar-analyse
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt playwright && playwright install --with-deps chromium
+      - run: |
+          python -m hka --ordner "$RUNNER_TEMP/daten" --port 8799 --kein-browser &
+          curl -s --retry 30 --retry-connrefused --retry-delay 1 http://127.0.0.1:8799/api/zustand
+          python tests/e2e.py http://127.0.0.1:8799 "$RUNNER_TEMP/bilder"
